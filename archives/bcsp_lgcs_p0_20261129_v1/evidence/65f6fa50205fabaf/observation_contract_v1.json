@@ -1,0 +1,83 @@
+{
+  "schema": "LGCS-P0-observation-contract-v1",
+  "native_input": {
+    "batch": 1,
+    "points": 8192,
+    "channels": 3,
+    "source": "D_ONLY",
+    "labels_allowed": false
+  },
+  "main_call": 1,
+  "k": 16,
+  "center_num": [
+    512,
+    256
+  ],
+  "norm_groups": 4,
+  "pool_axes": [
+    -1
+  ],
+  "norm_axes": [
+    "channel_group",
+    "center",
+    "neighbor"
+  ],
+  "exact_tie_bitmask": true,
+  "all_centers_ties_top1_top2_margin": true,
+  "strict_second_separately_recorded": true,
+  "full_z_max_centers": 128,
+  "sample_center_hash": "SHA256(case_id|center_input_row)",
+  "required_native": [
+    "actual_KNN_indices",
+    "actual_FPS_parent_rows",
+    "Conv_GroupNorm_hashes",
+    "Memory_F",
+    "Memory_S",
+    "first_coarse",
+    "Q",
+    "P"
+  ],
+  "reference": {
+    "graph": "D_exposed_faces_shared_complete_edges",
+    "affine": "world=voxel@A+origin",
+    "distance_mm": [
+      1,
+      15
+    ],
+    "graph_ratio": 3,
+    "graph_add_mm": 5,
+    "boundary_unknown_mm": 1e-06,
+    "normal_radius_mm": 3,
+    "normal_min_faces": 5,
+    "normal_norm_min": 0.6,
+    "inside_chord_t": [
+      0.1,
+      0.9
+    ],
+    "inside_fraction_min": 0.8,
+    "missing_region": "UNKNOWN_REGION"
+  },
+  "point_only": {
+    "PCA_k": [
+      12,
+      24
+    ],
+    "PCA_normal": "n12",
+    "beta": 3,
+    "radius_mm": 20,
+    "planarity_min": 0.25,
+    "agreement_degrees": 20,
+    "lambda2_min": 1e-06,
+    "ESS_iterations": 40,
+    "ESS_bandwidth_ratio": [
+      0.015625,
+      64
+    ],
+    "ESS_tolerance": "max(.05,.01*ESS_L)",
+    "null_count": 16,
+    "null_prefix": "LGCS-P0-axis-null-v2|",
+    "null_uint64_endianness": "big",
+    "unmatched_main_difference": 0
+  },
+  "runtime_gates_passed": false
+}

@@ -1,0 +1,26 @@
+{
+  "static_only": true,
+  "runtime_branch_not_executed": true,
+  "records": [
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\gpu_preflight_plotting_lazy_v3\\bcsp_artificial_gpu_preflight_v3.py",
+      "sha256": "7e645e4638624bb172567e39291da81edb6b762f0d5628844998d52e5f643291",
+      "enable_branch_line": 272
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\implementation_candidate_v4\\overlay\\models\\Transformer_utils.py",
+      "sha256": "cd562e02755ffd46382cc539cdb361225b844b12e89df9d98741d37238a6bf5f",
+      "functions": {
+        "enable_bcsp_knn": "def enable_bcsp_knn():\n    global _BCSP_KNN_ENABLED\n    _BCSP_KNN_ENABLED = True",
+        "knn_point": "def knn_point(nsample, xyz, new_xyz):\n    if _BCSP_KNN_ENABLED:\n        from tools.bcsp_adapter import torch_knn\n        return torch_knn(nsample, xyz, new_xyz, chunk=256)\n    \"\"\"\n    Input:\n        nsample: max sample number in local region\n        xyz: all points, [B, N, C]\n        new_xyz: query points, [B, S, C]\n    Return:\n        group_idx: grouped points index, [B, S, nsample]\n    \"\"\"\n    sqrdists = square_distance(new_xyz, xyz)\n    _, group_idx = torch.topk(sqrdists, nsample, dim = -1, largest=False, sorted=False)\n    return group_idx"
+      }
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\implementation_candidate_v1\\bcsp_adapter.py",
+      "sha256": "2f7d3050cfb6ac2602cc17a95b860da2204daef2dfa63dab63d233e899b7dd55",
+      "functions": {
+        "torch_knn": "def torch_knn(k, xyz, query, chunk=256):\n    \"\"\"Full-key, query-chunked parent distance formula; no approximate search.\"\"\"\n    import torch\n    _shape_check(k, xyz, query, chunk)\n    if xyz.dtype != query.dtype or xyz.dtype not in (torch.float32,torch.float64) or xyz.device != query.device:\n        raise ValueError('matching device/floating dtype required')\n    if not torch.isfinite(xyz).all().item() or not torch.isfinite(query).all().item():\n        raise ValueError('nonfinite coordinates')\n    if query.shape[1] == 0:\n        return torch.empty((xyz.shape[0],0,k),dtype=torch.long,device=xyz.device)\n    result=[]\n    with torch.no_grad():\n        for start in range(0,query.shape[1],chunk):\n            q=query[:,start:start+chunk]\n            d=-2*torch.matmul(q,xyz.permute(0,2,1))\n            d+=torch.sum(q**2,dim=-1).view(q.shape[0],q.shape[1],1)\n            d+=torch.sum(xyz**2,dim=-1).view(xyz.shape[0],1,xyz.shape[1])\n            result.append(torch.topk(d,k,dim=-1,largest=False,sorted=False)[1])\n    return torch.cat(result,dim=1)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "reference": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_lgcs_p0_20261129_v2\\implementation_freeze_v1\\source_snapshot\\lgcs_reference_v1.py",
+    "bytes": 6310,
+    "sha256": "1ec4aad3a389375f12dccfc3a1ef84d2bd444b696ab9e86f0babe6a4ad34611c"
+  },
+  "entry": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_lgcs_p0_20261129_v2\\pilot_first2_preparation_v1\\final_freeze_v1\\lgcs_pilot2_entry_v1.py",
+    "bytes": 20162,
+    "sha256": "db1aee60b2355173b5863d179881cd11b8f677cd9b3a1c14285c491dc67cdf28"
+  },
+  "extracts": {
+    "build_graph": {
+      "line": 11,
+      "end_line": 50,
+      "source": "def build_graph(D,A,o):\n    s=surface(D); q,axis,sign=s\n    centers,areas,normals=geometry(s,A,o)\n    n=len(q); edges={}; adjacency=[{} for _ in range(n)]\n    fov=q[np.arange(n),axis]==np.where(sign<0,0,np.asarray(D.shape)[axis]-1)\n    uncertain=fov.copy()\n    for i in range(n):\n        a=int(axis[i]); b=(a+1)%3; c=(a+2)%3\n        v=2*q[i].astype(np.int64); v[a]+=sign[i]\n        corners=[]\n        for u,w in [(-1,-1),(-1,1),(1,1),(1,-1)]:\n            p=v.copy(); p[b]+=u; p[c]+=w; corners.append(tuple(p))\n        for j in range(4):\n            key=tuple(sorted((corners[j],corners[(j+1)%4])))\n            edges.setdefault(key,[]).append(i)\n    for key,ids in edges.items():\n        ids=sorted(set(ids))\n        if len(ids)!=2:\n            uncertain[ids]=True\n            continue\n        i,j=ids\n        if fov[i] or fov[j]:\n            uncertain[i]=uncertain[j]=True\n            continue\n        midpoint=(np.asarray(key[0])+np.asarray(key[1]))/4 @ A + o\n        w=float(np.linalg.norm(centers[i]-midpoint)+np.linalg.norm(centers[j]-midpoint))\n        require(w>0 and np.isfinite(w),'positive physical edge weight')\n        adjacency[i][j]=min(adjacency[i].get(j,np.inf),w)\n        adjacency[j][i]=min(adjacency[j].get(i,np.inf),w)\n    components=np.full(n,-1,np.int32)\n    k=0\n    for i in range(n):\n        if components[i]>=0: continue\n        stack=[i]; components[i]=k\n        while stack:\n            u=stack.pop()\n            for v in adjacency[u]:\n                if components[v]<0: components[v]=k; stack.append(v)\n        k+=1\n    return dict(D=D,A=np.asarray(A),o=np.asarray(o),surface=s,centers=centers,areas=areas,normals=normals,adjacency=adjacency,uncertain=uncertain,components=components,normal_cache={})"
+    },
+    "bounded_paths": {
+      "line": 52,
+      "end_line": 61,
+      "source": "def bounded_paths(g,source,radius):\n    dist={source:0.}; heap=[(0.,source)]\n    while heap:\n        d,u=heapq.heappop(heap)\n        if d!=dist[u]: continue\n        for v,w in g['adjacency'][u].items():\n            nd=d+w\n            if nd<=radius+1e-6 and nd<dist.get(v,np.inf):\n                dist[v]=nd; heapq.heappush(heap,(nd,v))\n    return dist"
+    },
+    "reference_normal": {
+      "line": 63,
+      "end_line": 71,
+      "source": "def reference_normal(g,face):\n    if face not in g['normal_cache']:\n        dist=bounded_paths(g,face,3.)\n        ids=np.array(list(dist),np.int64)\n        v=np.average(g['normals'][ids],axis=0,weights=g['areas'][ids])\n        norm=float(np.linalg.norm(v))\n        valid=len(ids)>=5 and norm>=.60 and not g['uncertain'][ids].any()\n        g['normal_cache'][face]=(v/norm if norm>0 else np.zeros(3),bool(valid))\n    return g['normal_cache'][face]"
+    },
+    "classify": {
+      "line": 97,
+      "end_line": 132,
+      "source": "def classify(g,fi,fj,x,y,region_i=None,region_j=None):\n    \"\"\"Conservative proxy; all unknown reasons explicit, disconnected is not H.\"\"\"\n    x=np.asarray(x); y=np.asarray(y); de=float(np.linalg.norm(y-x))\n    base=dict(distance_mm=de,graph_known=False,graph_detour=False,normal_valid=False,opposed_chord=False,inside_fraction=None,region_i=region_i,region_j=region_j)\n    def result(reason,known=False,**more):\n        return dict(base,**dict(reason_code=reason,label_known=known,**more))\n    if de==0: return result('ZERO_DISTANCE',True)\n    if de<1 or de>15: return result('OUT_OF_PROXY_RANGE',True)\n    if min(fi,fj)<0 or max(fi,fj)>=len(g['centers']): return result('MISSING_FACE')\n    if g['uncertain'][fi] or g['uncertain'][fj]: return result('UNKNOWN_TOPOLOGY')\n    if g['components'][fi]!=g['components'][fj]: return result('DIFF_COMPONENT')\n    T=max(3*de,de+5)\n    paths=bounded_paths(g,fi,T)\n    if any(g['uncertain'][u] for u,d in paths.items() if d<=T+1e-6): return result('UNKNOWN_TOPOLOGY')\n    ds=de if fi==fj else np.linalg.norm(x-g['centers'][fi])+paths.get(fj,np.inf)+np.linalg.norm(y-g['centers'][fj])\n    base['graph_known']=True\n    if np.isfinite(ds) and abs(ds-T)<=1e-6: return result('GRAPH_THRESHOLD_BOUNDARY')\n    detour=bool(ds>T)\n    base['graph_detour']=detour\n    ni,vi=reference_normal(g,fi); nj,vj=reference_normal(g,fj)\n    base['normal_valid']=bool(vi and vj)\n    if not detour:\n        if vi and vj and ds<=1.5*de and float(ni@nj)>=np.cos(np.pi/6): return result('K',True)\n        return result('OTHER_KNOWN',True)\n    if region_i is None or region_j is None:\n        return result('UNKNOWN_REGION')\n    if region_i!='E' or region_j!='E': return result('OTHER_KNOWN',True)\n    if not (vi and vj): return result('UNKNOWN_NORMAL')\n    r=(y-x)/de\n    opposed=float(ni@nj)<=-.5 and float(ni@r)<=-.5 and float(nj@r)>=.5\n    base['opposed_chord']=bool(opposed)\n    if not opposed: return result('OTHER_KNOWN',True)\n    fraction=chord_inside(g['D'],g['A'],g['o'],x,y)\n    base['inside_fraction']=fraction\n    if fraction is None: return result('UNKNOWN_CHORD')\n    return result('H_BONE' if fraction>=.80 else 'OTHER_KNOWN',True)"
+    },
+    "entry.reference_pass": {
+      "line": 163,
+      "end_line": 196,
+      "source": "def reference_pass(np,reference,D,A,o,G,provenance,world,trace,check):\n    begun=time.monotonic(); g=reference.build_graph(D,A,o); check(begun)\n    s=g['surface']; xyz,axis,sign=s\n    need(np.array_equal(g['surface'][0],provenance['face_table'][:,:3]),'exact reference face enumeration')\n    other=xyz.copy(); other[np.arange(len(other)),axis]+=sign\n    inside=np.all((other>=0)&(other<np.asarray(G.shape)),axis=1)\n    J=np.zeros(len(other),bool); J[inside]=G[tuple(other[inside].T)]\n    centers=trace.calls[0]['center_input_rows'].numpy(); donors=trace.calls[0]['donor_input_rows'].numpy()\n    face=provenance['face_index']; codes=np.full(donors.shape,-1,np.int16); reasons=[]; reason_ids={}\n    original=reference.bounded_paths\n    try:\n        for i,row in enumerate(centers):\n            if i%16==0: check(begun)\n            source=int(face[row]); cache={}\n            # Reuse a single bounded source search per center, not one per edge.\n            def cached(graph,f,radius):\n                if f==source and radius!=3.:\n                    if 'paths' not in cache: cache['paths']=original(graph,f,45.)\n                    return {k:v for k,v in cache['paths'].items() if v<=radius+1e-6}\n                return original(graph,f,radius)\n            reference.bounded_paths=cached\n            seen=set()\n            for k,col in enumerate(donors[i]):\n                col=int(col)\n                if col==int(row) or col in seen: reason='SELF_OR_DUPLICATE'\n                else:\n                    seen.add(col); fi,fj=source,int(face[col])\n                    v=reference.classify(g,fi,fj,world[row],world[col],region_i='J' if J[fi] else 'E',region_j='J' if J[fj] else 'E')\n                    reason=v['reason_code']\n                if reason not in reason_ids: reason_ids[reason]=len(reasons); reasons.append(reason)\n                codes[i,k]=reason_ids[reason]\n    finally: reference.bounded_paths=original\n    check(begun)\n    return dict(label_codes=codes,reason_names=np.asarray(reasons),J_D=J,graph_faces=len(g['centers']),reference_seconds=time.monotonic()-begun,full_centers=len(centers))"
+    }
+  },
+  "contract_reference": {
+    "graph": "D_exposed_faces_shared_complete_edges",
+    "affine": "world=voxel@A+origin",
+    "distance_mm": [
+      1,
+      15
+    ],
+    "graph_ratio": 3,
+    "graph_add_mm": 5,
+    "boundary_unknown_mm": 1e-06,
+    "normal_radius_mm": 3,
+    "normal_min_faces": 5,
+    "normal_norm_min": 0.6,
+    "inside_chord_t": [
+      0.1,
+      0.9
+    ],
+    "inside_fraction_min": 0.8,
+    "missing_region": "UNKNOWN_REGION"
+  },
+  "code_not_imported_or_executed": true
+}

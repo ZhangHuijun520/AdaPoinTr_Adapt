@@ -1,0 +1,91 @@
+{
+  "source": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_publish_20261104_v2\\models\\AdaPoinTr.py",
+    "bytes": 103347,
+    "sha256": "1f3eb07ad0c3e2f78756682dcb273d745939dc7efda5563c6528915d6d89a1d4"
+  },
+  "configuration": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\first_run_freeze_foldC_8192_v1\\static_training_config_v1.json",
+    "bytes": 2024,
+    "sha256": "86dbbb7b216a932209abd446bdd28408ad5327433834336f2584b087c1b35647"
+  },
+  "calls": [
+    {
+      "call": 1,
+      "centers": 8192,
+      "donors": 8192,
+      "k": 16,
+      "edge_input_channels": 16,
+      "prepool_channels": 32,
+      "prepool_shape": [
+        1,
+        32,
+        8192,
+        16
+      ],
+      "prepool_fp32_bytes": 16777216,
+      "spatial_pool_axis": -1
+    },
+    {
+      "call": 2,
+      "centers": 512,
+      "donors": 8192,
+      "k": 16,
+      "edge_input_channels": 64,
+      "prepool_channels": 64,
+      "prepool_shape": [
+        1,
+        64,
+        512,
+        16
+      ],
+      "prepool_fp32_bytes": 2097152,
+      "spatial_pool_axis": -1
+    },
+    {
+      "call": 3,
+      "centers": 512,
+      "donors": 512,
+      "k": 16,
+      "edge_input_channels": 128,
+      "prepool_channels": 64,
+      "prepool_shape": [
+        1,
+        64,
+        512,
+        16
+      ],
+      "prepool_fp32_bytes": 2097152,
+      "spatial_pool_axis": -1
+    },
+    {
+      "call": 4,
+      "centers": 256,
+      "donors": 512,
+      "k": 16,
+      "edge_input_channels": 128,
+      "prepool_channels": 128,
+      "prepool_shape": [
+        1,
+        128,
+        256,
+        16
+      ],
+      "prepool_fp32_bytes": 2097152,
+      "spatial_pool_axis": -1
+    }
+  ],
+  "main_call": 1,
+  "main_reason": "First physical XYZ KNN followed by actual feature aggregation, before FPS and global SSM.",
+  "first_features": "Conv1d3->8; concat(neighbor-center, center) ->16; Conv2d16->32 -> GroupNorm(4,32) -> LeakyReLU(.2) -> max_K",
+  "norm_coupling": "GroupNorm statistics span each channel group and all centers/neighbor slots within a sample. Nonwinner is not equivalent to no influence.",
+  "row_trace": "Call1 centers and donor indices refer to original input rows; later calls need actual FPS indices composed back to input rows.",
+  "capture_required": [
+    "actual knn_point output and call ordinal",
+    "actual FPS indices; do not recover by coordinate nearest neighbor",
+    "max prepool z, tie mask, top1/top2/margins",
+    "coordinate and feature row identity"
+  ],
+  "static_only": true,
+  "runtime_identity_verified": false
+}

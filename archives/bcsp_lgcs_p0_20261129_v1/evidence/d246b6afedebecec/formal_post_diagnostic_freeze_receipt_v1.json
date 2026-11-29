@@ -1,0 +1,89 @@
+{
+  "status": "FORMAL_READONLY_POST_DIAGNOSTIC_FREEZE_AUDIT_PASS_WITH_DOCUMENTED_EVIDENCE_LIMITS",
+  "request_sha256": "63ed363e1925c2f368c37bb7a79a22d4f33fd374469424577ba44077b68beac0",
+  "all18_downloaded_files_hash_verified": true,
+  "manifest11_members_plus_manifest_and_completion_exact": true,
+  "remote_frozen_assets_rehashed": 68,
+  "complete_forward_started": 6,
+  "complete_forward_completed": 6,
+  "loss": 0,
+  "backward": 0,
+  "optimizer_step": 0,
+  "checkpoint_tensor_map_entries_independently_compared": 416,
+  "state_before_after_matches_frozen_donor": true,
+  "RNG_before_after_equal": true,
+  "launch_exit": {
+    "returncode": 0,
+    "attempts": 1,
+    "timed_out": false
+  },
+  "cases": [
+    {
+      "case_id": "train__031__bilateral",
+      "trace_pair_all_saved_fields_byte_equal": true,
+      "exact_D_rows_reconstructed_from_saved_keys_UV": true,
+      "source_row_FPS_composition_verified": true,
+      "Memory_S_input_row_identity_verified": true,
+      "max_ties_all_centers_and_sample128_verified": true,
+      "reference_centers": 8192,
+      "reference_seconds": 564.8167516449466,
+      "point_weight_defined_centers": 8192,
+      "trace_files": [
+        {
+          "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_lgcs_p0_20261129_v2\\pilot_first2_preparation_v1\\post_diagnostic_freeze_audit_v1\\evidence\\output\\train__031__bilateral_observed1_trace.pt",
+          "bytes": 15380138,
+          "sha256": "739b643dbd30dc91d5b95165e2e747c3c2de021780b1a5d6748bf58c8de1ed5a"
+        },
+        {
+          "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_lgcs_p0_20261129_v2\\pilot_first2_preparation_v1\\post_diagnostic_freeze_audit_v1\\evidence\\output\\train__031__bilateral_observed2_trace.pt",
+          "bytes": 15380138,
+          "sha256": "739b643dbd30dc91d5b95165e2e747c3c2de021780b1a5d6748bf58c8de1ed5a"
+        }
+      ]
+    },
+    {
+      "case_id": "train__025__frontoorbital",
+      "trace_pair_all_saved_fields_byte_equal": true,
+      "exact_D_rows_reconstructed_from_saved_keys_UV": true,
+      "source_row_FPS_composition_verified": true,
+      "Memory_S_input_row_identity_verified": true,
+      "max_ties_all_centers_and_sample128_verified": true,
+      "reference_centers": 8192,
+      "reference_seconds": 582.1880878820084,
+      "point_weight_defined_centers": 8192,
+      "trace_files": [
+        {
+          "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_lgcs_p0_20261129_v2\\pilot_first2_preparation_v1\\post_diagnostic_freeze_audit_v1\\evidence\\output\\train__025__frontoorbital_observed1_trace.pt",
+          "bytes": 15380138,
+          "sha256": "4c71b5a78be100d2ea3ce43a6078f9dee6e65a3b5a798df7e4e38c327359b2b1"
+        },
+        {
+          "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_lgcs_p0_20261129_v2\\pilot_first2_preparation_v1\\post_diagnostic_freeze_audit_v1\\evidence\\output\\train__025__frontoorbital_observed2_trace.pt",
+          "bytes": 15380138,
+          "sha256": "4c71b5a78be100d2ea3ce43a6078f9dee6e65a3b5a798df7e4e38c327359b2b1"
+        }
+      ]
+    }
+  ],
+  "resource_samples": 1845,
+  "sampled_peak": {
+    "rss_bytes": 3149590528,
+    "used_MiB": 716,
+    "output_bytes": 67991394
+  },
+  "minimum_sampled_disk_bytes": 22616735744,
+  "final_output_bytes": 68149444,
+  "processes_exited": true,
+  "server_writes": 0,
+  "new_forward": 0,
+  "new_geometry_computation": false,
+  "scientific_gates_decided": false,
+  "P0A_READY": false,
+  "evidence_limits": [
+    "Unobserved baseline Q/P tensors were not separately serialized; baseline-vs-observed byte equality is attested by hashed worker assertions plus successful event/completion records. Observed1/2 equality independently verified from saved tensors.",
+    "Full prepool z is retained only for fixed128 centers; all-center exact ties/top1/top2/margins retained, not independent reconstruction of every discarded z value.",
+    "GPU peak allocated was checked during runtime but its scalar is not serialized; resource maxima here are monitor samples, not continuous true peaks.",
+    "Per-case reference elapsed is saved; independent wall timestamps for graph start/end are not present.",
+    "No G0-G7/G4S science decision, no direction-null full analysis or candidate GPU kernel timing in this pilot."
+  ]
+}
