@@ -1,0 +1,146 @@
+{
+  "status": "CPU_TRAINING_CONTRACT_PASS_ARTIFICIAL_ONLY_NO_REAL_TRAINING",
+  "checks": [
+    {
+      "check": "01_source_and_no_new_native_path",
+      "status": "PASS",
+      "details": "Frozen actual FC/MLP and adapter; no native forward, runtime shuffle or train() mode path"
+    },
+    {
+      "check": "02_complete_order_and_drop_identity",
+      "status": "PASS",
+      "details": {
+        "exact_steps": 780,
+        "exposures": 6240,
+        "drops": 60,
+        "independent_CPU_generator_torch": "2.5.1"
+      }
+    },
+    {
+      "check": "03_R_entry_matches_shared_contract",
+      "status": "PASS",
+      "details": "Concrete shared manifests accepted; 3900 steps, wrong arm and changed LR rejected"
+    },
+    {
+      "check": "04_training_authorization_not_inherited",
+      "status": "PASS",
+      "details": "Separate new training request required; prior P1 authorization cannot start training"
+    },
+    {
+      "check": "04b_whole_matrix_feasibility",
+      "status": "PASS",
+      "details": "Existing per-arm thresholds retained; full-matrix10h deadline and14GiB conservative storage envelope separately enforced"
+    },
+    {
+      "check": "05_actual_FC_optimizer_and_protected_state",
+      "status": "PASS",
+      "details": "Actual FC AdamW step changes FC, preserves prefix/buffers/RNG/eval; exact one-group settings"
+    },
+    {
+      "check": "06_clip_and_no_781st_update",
+      "status": "PASS",
+      "details": "Actual gradient clipping and strict780 ceiling verified on artificial FC"
+    },
+    {
+      "check": "07_actual_R_loop_order_counters_and_failure",
+      "status": "PASS",
+      "details": {
+        "arm": "R",
+        "artificial_updates": 2,
+        "counts": {
+          "full_forward": 0,
+          "FC_forward": 2,
+          "loss": 2,
+          "backward": 2,
+          "optimizer_step": 2,
+          "autograd_grad": 0,
+          "exposures": 16,
+          "dropped_positions": 0
+        },
+        "no_final_checkpoint_for_partial_run": true
+      }
+    },
+    {
+      "check": "08_matched_H_B_S_monitor_paths",
+      "status": "PASS",
+      "details": [
+        {
+          "arm": "H",
+          "artificial_updates": 2,
+          "counts": {
+            "full_forward": 0,
+            "FC_forward": 2,
+            "loss": 2,
+            "backward": 2,
+            "optimizer_step": 2,
+            "autograd_grad": 2,
+            "exposures": 16,
+            "dropped_positions": 0
+          },
+          "no_final_checkpoint_for_partial_run": true
+        },
+        {
+          "arm": "B",
+          "artificial_updates": 2,
+          "counts": {
+            "full_forward": 0,
+            "FC_forward": 2,
+            "loss": 2,
+            "backward": 2,
+            "optimizer_step": 2,
+            "autograd_grad": 2,
+            "exposures": 16,
+            "dropped_positions": 0
+          },
+          "no_final_checkpoint_for_partial_run": true
+        },
+        {
+          "arm": "S",
+          "artificial_updates": 2,
+          "counts": {
+            "full_forward": 0,
+            "FC_forward": 2,
+            "loss": 2,
+            "backward": 2,
+            "optimizer_step": 2,
+            "autograd_grad": 2,
+            "exposures": 16,
+            "dropped_positions": 0
+          },
+          "no_final_checkpoint_for_partial_run": true
+        }
+      ]
+    },
+    {
+      "check": "09_shared_initial_RNG_guard",
+      "status": "PASS",
+      "details": "Wrong shared RNG stops before optimizer/update"
+    }
+  ],
+  "seconds": 3.7483503999999996,
+  "CUDA_calls": 0,
+  "real_checkpoint_loads": 0,
+  "full_model_forwards": 0,
+  "sources": [
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\sbc_fc_training_core_v1.py",
+      "bytes": 6103,
+      "sha256": "3415330b156fb329ebcb356b84d15ade233ae3373c693b625871237b3dc120ed"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\sbc_R_C_training_entry_v1.py",
+      "bytes": 11255,
+      "sha256": "d45f4d705371bec59e2babb24ad87b07182cabbc7b7f9d667fec9ebd080a52e9"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\verify_R_C_training_cpu_v1.py",
+      "bytes": 11653,
+      "sha256": "87749e026e506417fdc1983448b343d33482c8297ca1957d9c0f17c615bc1d7b"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_isolated_cpu_v1\\bcsp_sbc_train_adapter_v1.py",
+      "bytes": 3260,
+      "sha256": "285e006e6d5c64aeec406da16345e7563934efd5580cb0f06478af1d7202e89f"
+    }
+  ]
+}

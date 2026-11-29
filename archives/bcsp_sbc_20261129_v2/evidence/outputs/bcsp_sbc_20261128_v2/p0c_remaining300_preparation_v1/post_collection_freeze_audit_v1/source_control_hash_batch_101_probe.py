@@ -1,0 +1,14 @@
+import os,socket
+assert (socket.gethostname(),os.getuid())==('shu-common-25721452-notebook-mt93wz-0',1000)
+import json,stat,hashlib
+from pathlib import Path
+rows=[{'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__random_2_8192.npz', 'bytes': 156476, 'sha256': '3d67d686e4aab8622bd9df091c1778a0c2748ef047d3001771eab2e02b58e758'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__bilateral_8192.npz', 'bytes': 156902, 'sha256': 'e6f088b3d89c2d3cce868d2ab3167ba4fd627d408f5e0a8023fb3faf93567af8'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__frontoorbital_8192.npz', 'bytes': 155516, 'sha256': 'de193b5874efe774502ecda1b761efffa6f33877dc53c9357d4f66e109a91afe'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__parietotemporal_8192.npz', 'bytes': 157112, 'sha256': 'aebb0788b415afa99ce62aff30da7d1726712dc76d1018df6ad638a22d1f6e2e'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__random_1_8192.npz', 'bytes': 157316, 'sha256': '4d0ca178324ae4b245bb0235b8df29d8734dfb743546d6dce644ac216e4a74f0'}];out=[]
+for r in rows:
+ p=Path(r['path']);assert not any(x.is_symlink() for x in (p,*p.parents))
+ st=p.lstat();assert stat.S_ISREG(st.st_mode) and st.st_size==r['bytes'],str(p)
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for b in iter(lambda:f.read(1048576),b''):h.update(b)
+ assert h.hexdigest()==r['sha256'],str(p)
+ out.append(dict(r,actual_sha256=h.hexdigest()))
+print(json.dumps(out))

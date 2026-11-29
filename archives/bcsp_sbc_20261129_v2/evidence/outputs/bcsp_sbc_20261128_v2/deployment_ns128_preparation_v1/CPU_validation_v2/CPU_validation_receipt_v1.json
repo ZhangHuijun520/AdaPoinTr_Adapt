@@ -1,0 +1,110 @@
+{
+  "status": "DEPLOYMENT128_TARGETED_CPU_CONTRACT_PASS_NOT_CUDA_OR_LATENCY_PASS",
+  "checks": [
+    {
+      "check": "T01_exact128_fixed_case_schedule",
+      "status": "PASS",
+      "detail": {
+        "warmup": 8,
+        "measured": 120,
+        "fixed_blocks": 12
+      }
+    },
+    {
+      "check": "T02_out_of_order_and129th_call_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "T03_request_authorization_and_count_guards",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "T04_actual_measure_cold_hot_transfer_sync_boundaries",
+      "status": "PASS",
+      "detail": {
+        "cold_CPU_to_GPU": [
+          "sync",
+          "reset",
+          "clock",
+          "transfer",
+          "forward",
+          "sync",
+          "clock"
+        ],
+        "hot_GPU_input": [
+          "transfer",
+          "sync",
+          "reset",
+          "clock",
+          "forward",
+          "sync",
+          "clock"
+        ]
+      }
+    },
+    {
+      "check": "T05_percentiles_all_samples_and_fixed_thresholds",
+      "status": "PASS",
+      "detail": "All30 samples included; original P50/P95/16MiB gates and missing-row rejection"
+    },
+    {
+      "check": "T06_ten_preselected_real_partial_rows_and_bytes",
+      "status": "PASS",
+      "detail": {
+        "real_training_inputs_verified": 10,
+        "GT_read": false
+      }
+    },
+    {
+      "check": "T07_actual_worker_run_full128_toy_calls_state_restoration",
+      "status": "PASS",
+      "detail": {
+        "toy_complete_forward_calls": 128,
+        "CPU_only": true,
+        "real_model_forward_calls": 0,
+        "CUDA_initializations": 0
+      }
+    },
+    {
+      "check": "T08_actual_worker_graph_and_no_timed_hooks",
+      "status": "PASS",
+      "detail": "Actual original construction reused; uninstrumented full model call timed; no new warmup/preflight/FC replay"
+    },
+    {
+      "check": "T09_original_deadline_full_budget_guard",
+      "status": "PASS",
+      "detail": "Full900-second budget must fit original deadline"
+    }
+  ],
+  "passed": 9,
+  "sources": {
+    "sbc_deployment_core_v1.py": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\sbc_deployment_core_v1.py",
+      "bytes": 4238,
+      "sha256": "9aa82c667bba908b8643b50db68465ea82fb2e914cf3a3f19cb8edb713e9c019"
+    },
+    "sbc_deployment_worker_v2.py": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\sbc_deployment_worker_v2.py",
+      "bytes": 9426,
+      "sha256": "abb9eeced1a92adbb6b9f228a34586048b370c41c60bc799c3e8a9f34c3ba6a0"
+    }
+  },
+  "test": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\verify_deployment_cpu_v2.py",
+    "bytes": 10263,
+    "sha256": "337c4e23695b2be1a31ba60ca44b3d9b57dbd8ae62c2409f0e4cc22812edb04c"
+  },
+  "real_training_inputs_hashed": 10,
+  "artificial_worker_complete_forwards": 128,
+  "real_model_forward_calls": 0,
+  "CUDA_initializations": 0,
+  "torch_imported": false,
+  "limitations": [
+    "128-forward scheduler exercised on toy output geometry and fake CUDA operations only",
+    "Timing boundary ordering tested using an injected clock; CPU tests do not establish CUDA performance, memory or model quality",
+    "Historical native construction is reused by exact source binding; no real checkpoint loaded in tests",
+    "No server operations performed in this validation"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "status": "D1_PASS_CONDITIONAL_REPLICATION",
+  "status_scope": "Under explicitly accepted P1 calibration and training/inference device amendments; not a claim that every original unamended condition was met",
+  "timestamp": "2026-11-29T14:26:16.042154+08:00",
+  "G8_deployment_measurement": "PASS_UNDER_ACCEPTED_DEVICE_DEVIATION",
+  "audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\post_measurement_freeze_audit_v1\\formal_post_measurement_freeze_receipt_v1.json",
+    "bytes": 3329,
+    "sha256": "0ff1e600dde0a9d1f841a1ac1f5816a57f87a01b113f2b2ec0646607d3b66651"
+  },
+  "independent_reconstruction": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\post_measurement_freeze_audit_v1\\independent_timing_reconstruction_v1.json",
+    "bytes": 2750,
+    "sha256": "3e1f60900e0c4dc7429e28f88454d0635a2ae4c2a6182c08f930e8db0eb837ed"
+  },
+  "prior_G0_G7_decision": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\cpu_scoring_nrhbs525_preparation_v1\\D1_preregistered_decision_v1\\SBC_D1_preregistered_gate_decision_v1.json",
+    "bytes": 29475,
+    "sha256": "ae4926076f2b40e30e05e16732c706fd1050d7c5b2b7ff24341056e268d51a49"
+  },
+  "original_plan": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\BCSP-SBC_阶段隔离分区带域覆盖监督_正式实验计划_2026-11-28_v2.md",
+    "bytes": 61115,
+    "sha256": "1ef1cfc23a49d5ef2438af0c3d1814826c6d6c16cbe5f782dde90d8bdd36fd02"
+  },
+  "groups": {
+    "cold_CPU_to_GPU": {
+      "N": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.049386655,
+        "P95_seconds": 0.0616801849,
+        "minimum_seconds": 0.04526166,
+        "maximum_seconds": 0.062639915,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199035904,
+        "resident_allocated_bytes_max": 199035904
+      },
+      "S": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.0498362205,
+        "P95_seconds": 0.062290463549999994,
+        "minimum_seconds": 0.045878341,
+        "maximum_seconds": 0.065046123,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199035904,
+        "resident_allocated_bytes_max": 199035904
+      }
+    },
+    "hot_GPU_input": {
+      "N": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.055239713499999996,
+        "P95_seconds": 0.06845660005,
+        "minimum_seconds": 0.044998189,
+        "maximum_seconds": 0.070652089,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199134208,
+        "resident_allocated_bytes_max": 199134208
+      },
+      "S": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.056101785,
+        "P95_seconds": 0.0649996945,
+        "minimum_seconds": 0.04647447,
+        "maximum_seconds": 0.078165503,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199134208,
+        "resident_allocated_bytes_max": 199134208
+      }
+    }
+  },
+  "thresholds_and_results": {
+    "cold_CPU_to_GPU": {
+      "P50": {
+        "actual_ratio": 1.0091029752875549,
+        "maximum": 1.1,
+        "passed": true
+      },
+      "P95": {
+        "actual_ratio": 1.009894241578384,
+        "maximum": 1.15,
+        "passed": true
+      },
+      "peak_allocated": {
+        "extra_bytes": 0,
+        "maximum_extra_bytes": 16777216,
+        "passed": true
+      }
+    },
+    "hot_GPU_input": {
+      "P50": {
+        "actual_ratio": 1.0156060096148039,
+        "maximum": 1.1,
+        "passed": true
+      },
+      "P95": {
+        "actual_ratio": 0.9495022313776157,
+        "maximum": 1.15,
+        "passed": true
+      },
+      "peak_allocated": {
+        "extra_bytes": 0,
+        "maximum_extra_bytes": 16777216,
+        "passed": true
+      }
+    }
+  },
+  "all_deployment_numeric_thresholds_pass": true,
+  "observed_counts": {
+    "forward": 128,
+    "warmup_forward": 8,
+    "measured_forward": 120,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_step": 0,
+    "extra_FC_replay": 0
+  },
+  "state_RNG_and_repeated_output_hash_identity_verified": true,
+  "original_training_to_inference_same_GPU_criterion_met": false,
+  "cross_device_deviation_retained": true,
+  "untouched_prior_record": true,
+  "geometric_conclusion_unchanged": true,
+  "interpretation": "Within this fixed workload, S meets the preregistered overhead limits on both complete-native paths, with zero extra peak allocated memory. This supports bounded deployment overhead, not a new acceleration or hardware-generalization claim.",
+  "next_step": "Prepare original C1 cross-fold replication: first verify frozen C donor seed2026112101, FoldC train labels/caches and same lambda/four-arm FC780 contract. No formula, threshold or hyperparameter changes; training separately authorized.",
+  "limitations": [
+    "Original training-to-inference sameGPU rule remains unmet and is not retroactively markedPASS",
+    "All timing refers to current RTX4090D/driver550.107.02,10 fixed training cases, batch1 and FP32;30 measured samples per path/arm",
+    "Cold means model already loaded, CPU-input transfer included; not process startup, model load or full clinical workflow time",
+    "Model residency switches/load and validation excluded and separately saved; single model onGPU at a time",
+    "SMI maxima are sampled occupancy maxima, not instantaneous hardware peak guarantees",
+    "No cross-fold, second-seed or independent-source replication completed by this measurement; no clinical efficacy claim"
+  ],
+  "new_forward_calls": 0,
+  "new_training_steps": 0,
+  "extra_timing_runs": 0,
+  "replication_execution_authorized": false
+}

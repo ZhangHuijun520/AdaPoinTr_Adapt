@@ -1,0 +1,3635 @@
+{
+  "schema": "bcsp-sbc-p1-cuda-v1",
+  "status": "LOCAL_CANDIDATE_PENDING_READONLY_READINESS",
+  "execution_authorized": false,
+  "training_authorized": false,
+  "parent": {
+    "schema": "bcsp-oasg-seed2-a-d-train-v1",
+    "status": "AWAITING_EXPLICIT_USER_AUTHORIZATION",
+    "execution_authorized": false,
+    "run": {
+      "variant": "A",
+      "fold": "D",
+      "seed": 2026112102
+    },
+    "counts": {
+      "batch": 8,
+      "cases": 315,
+      "sources": 63,
+      "epochs": 100,
+      "batches_per_epoch": 39,
+      "updates": 3900,
+      "exposures": 31200,
+      "drop_slots": 300
+    },
+    "boundary": {
+      "retry": false,
+      "resume": false,
+      "development": false,
+      "BNCal": false
+    },
+    "identity": {
+      "hostname": "shu-common-25721452-notebook-a7jkrj-0",
+      "uid": 1000,
+      "gpu_uuid": "GPU-3fea2502-c54e-30e1-ae67-8696c29238d2",
+      "gpu_name": "NVIDIA GeForce RTX 4090 D",
+      "driver_version": "570.190",
+      "total_MiB": "24564",
+      "python_realpath": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+      "python_version": "3.10.20",
+      "torch_version": "2.4.1+cu118",
+      "numpy_version": "2.2.6",
+      "timm_version": "1.0.27",
+      "torch_cuda_version": "11.8"
+    },
+    "project": "/home/jovyan/adapointr_work/PoinTr",
+    "model_root": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3",
+    "data_root": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1",
+    "output": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1",
+    "site_packages": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages",
+    "resources": {
+      "wall_seconds": 86400,
+      "monitor_interval_seconds": 2,
+      "smi_timeout_seconds": 8,
+      "rss_bytes": 8589934592,
+      "minimum_disk_bytes": 4294967296,
+      "output_bytes": 2147483648,
+      "torch_peak_bytes": 21474836480,
+      "device_used_MiB": 22528,
+      "idle_used_MiB": 256,
+      "minimum_start_free_MiB": 20480
+    },
+    "environment": {
+      "CUDA_VISIBLE_DEVICES": "GPU-3fea2502-c54e-30e1-ae67-8696c29238d2",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_CACHE_DISABLE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "MPLBACKEND": "Agg",
+      "TMPDIR": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/tmp",
+      "XDG_CACHE_HOME": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/cache",
+      "MPLCONFIGDIR": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/mplconfig",
+      "TRITON_CACHE_DIR": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/triton",
+      "HF_HOME": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/hf"
+    },
+    "dependencies": [
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/__init__.py",
+        "bytes": 264,
+        "sha256": "6d3fee6ff8e8ec4dcab0f7af6c7890ff81f3d9319707865f5a651239aee9ae0a"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/modules/mamba_simple.py",
+        "bytes": 11710,
+        "sha256": "a17e4c51b582dc0d4d690a649eba521cd0c1ee3dc8f0473a0967cdc9ec0874e3"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py",
+        "bytes": 20025,
+        "sha256": "543edd077f11c80cccd5c5e2f926420d9105fd238d9e8960e53660cfa234dce8"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d/__init__.py",
+        "bytes": 118,
+        "sha256": "af95401837aff56ae3749c2237eaff7df8c6a4328d7c5cc6a6731287ac27152c"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d/causal_conv1d_interface.py",
+        "bytes": 8850,
+        "sha256": "221f41aa963a8f84683d9c6b2b4bf448692feb963fefcd778fa1b4ed2688c859"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm-2.3.1.dist-info/METADATA",
+        "bytes": 25449,
+        "sha256": "de580cd29b3bf2c8d81240fad9255978be1835884b82ab8e84f17f4ba720effd"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d-1.6.2.post1.dist-info/METADATA",
+        "bytes": 1625,
+        "sha256": "3b4a001f4ad6f856465746601e4b0dda9b2d088bd8e81b6376e4a707fcf4ca7b"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/selective_scan_cuda.cpython-310-x86_64-linux-gnu.so",
+        "bytes": 526135264,
+        "sha256": "5e6a5bfabe7628720631568ec364426e6066da9a9a0946302ebe9fb86f4aa58c"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d_cuda.cpython-310-x86_64-linux-gnu.so",
+        "bytes": 166702752,
+        "sha256": "6ac9c334498773ee337503094d7b5aae4b0f38fa3ba8a0dcd81cca707f48a79a"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/torch/version.py",
+        "bytes": 248,
+        "sha256": "b10649fd636e7404398d608b84a2cacc6645e3952f043b439d4c50c95a26a1b5"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/torch-2.4.1+cu118.dist-info/METADATA",
+        "bytes": 26707,
+        "sha256": "11606497a9792f0d040ad062064ee1c024dde8b10fc38bed361134d0b7ec429a"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/timm-1.0.27.dist-info/METADATA",
+        "bytes": 40196,
+        "sha256": "b6ecaedbcaea5d0d5e431983c3df8e05113a51a2dad062e51dab0500ac6f2bb4"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/numpy-2.2.6.dist-info/METADATA",
+        "bytes": 62026,
+        "sha256": "22d648f53848429464ca643b40d73b49a920d47876fc77c395d4dca4e834904a"
+      }
+    ],
+    "provider": [
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/__init__.py",
+        "exists": true,
+        "bytes": 123,
+        "sha256": "d8a0921aeb90349a0659799a22ccf00ccd31707b226426ff4118eeb65ae0ada2"
+      },
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/pointnet2_utils.py",
+        "exists": true,
+        "bytes": 9943,
+        "sha256": "ec597d77b1215fbc87bdb452b8ce04b85eb0b816d5e39e7696fc792a2f61ea5b"
+      },
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/_ext.cpython-310-x86_64-linux-gnu.so",
+        "exists": true,
+        "bytes": 301640,
+        "sha256": "e70d00108bacba4a905dc011f4b8c4868f06ec2d44d8e322148e2e452578fbb5"
+      },
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/wheelhouse/pointnet2_ops-3.0.0-cp310-cp310-linux_x86_64.whl",
+        "exists": true,
+        "bytes": 123291,
+        "sha256": "530496a0d1d5dea6151a466b7c0874632322223308a7016910fb1bfbaaaab1e5"
+      }
+    ],
+    "implementation": {
+      "encoder": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_mamba_encoder_v1.py",
+        "bytes": 3546,
+        "sha256": "5c5d32ccaead239ca4db542a8041f0f81ac1596e8f5c6519788a879642111bd8"
+      },
+      "factory": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_p1_model_factory_v1.py",
+        "bytes": 4396,
+        "sha256": "59ce47093ce97c217dfe46d7075e460e798fe552adaeec54740c75d84ce405e4"
+      },
+      "lqi_decoder": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_decoder_v1.py",
+        "bytes": 6053,
+        "sha256": "92a52949ec037edd13bac7bfae7395bfafad84c5ffc204e1d178ea1f68507ea8"
+      },
+      "lqi_factory": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_factory_v1.py",
+        "bytes": 3864,
+        "sha256": "56d4cbe89660106f255a0d58e28c7cbaf38374c7788219d5a21779bd97aaf106"
+      },
+      "scq_residual": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_residual_v1.py",
+        "bytes": 3552,
+        "sha256": "2f3a86c5daf7ad00c01dc405b4a3b7011faae06f5766da3dcfe72d645b730404"
+      },
+      "scq_factory": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_factory_v1.py",
+        "bytes": 14176,
+        "sha256": "fe5f7229aa40ba2b7e599c2bea32982f6bb33cf5f1db115b222a581c1d4af1c5"
+      },
+      "prime_entry": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_entry_v1.py",
+        "bytes": 4570,
+        "sha256": "7489645de3adaaf3c6a7e03f9eb79177e0b22810358975ae5d9230f0f2afdefd"
+      },
+      "prime_seeded_parent": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_seeded_parent_v1.py",
+        "bytes": 4461,
+        "sha256": "69bfbf311e6b22e5e09ce45927ac784abfb184a0fd4e6054dff3820a69fa5250"
+      },
+      "preflight_helper": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/bcsp_artificial_gpu_preflight_v3.py",
+        "bytes": 32728,
+        "sha256": "7e645e4638624bb172567e39291da81edb6b762f0d5628844998d52e5f643291"
+      },
+      "oasg_head": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/bcsp_oasg_head_v1.py",
+        "bytes": 2508,
+        "sha256": "ee92fbca3ee04bfde3c2921526bef640ca6151354acfa64029beb84b6c7b5d93"
+      },
+      "oasg_entry": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_b_d_20261124_v1/bcsp_oasg_entry_seed2_v1.py",
+        "bytes": 9891,
+        "sha256": "ef64b942396ab7ba52b3cd7aa4ab41e2b0f77dceda3a6832cd086b4312f3c15f"
+      },
+      "contract": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/bcsp_training_contract_01dt08_v3.py",
+        "bytes": 16531,
+        "sha256": "08a9af361ef0279cfccf27f9d094020501bfcc9859692ca64322d8dd4c7fd499"
+      },
+      "training_runtime": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_foldC_training_20261122_v1/bcsp_scq_prime_runtime_v1.py",
+        "bytes": 11729,
+        "sha256": "09973e15bfebe820f39bed550b809e814a4b14c022b22863946ad25f3c5dd292"
+      }
+    },
+    "module_names": {
+      "encoder": "bcsp_mamba_encoder_v1",
+      "factory": "bcsp_p1_model_factory_v1",
+      "lqi_decoder": "bcsp_lqi_decoder_v1",
+      "lqi_factory": "bcsp_lqi_factory_v1",
+      "scq_residual": "bcsp_scq_residual_v1",
+      "scq_factory": "bcsp_scq_factory_v1",
+      "prime_entry": "bcsp_scq_prime_entry_v1",
+      "prime_seeded_parent": "bcsp_scq_prime_seeded_parent_v1",
+      "oasg_head": "bcsp_oasg_head_v1",
+      "oasg_entry": "bcsp_oasg_entry_seed2_v1",
+      "contract": "bcsp_training_contract_v1",
+      "training_runtime": "bcsp_training_runtime_v1"
+    },
+    "parent_scope": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/evidence/frozen_scope_v3.json",
+      "bytes": 23220,
+      "sha256": "c6edb9bfcf833d2abf98eb18749d03b49a490579d79475e4823750df6a8311e6"
+    },
+    "static_config": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_training_foldc_8192_seed0_v1/static_training_config_v1.json",
+      "bytes": 2024,
+      "sha256": "86dbbb7b216a932209abd446bdd28408ad5327433834336f2584b087c1b35647"
+    },
+    "fold": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/fold_binding.json",
+      "bytes": 35012,
+      "sha256": "cbd96c29002b959e6a05e0ccbf6d57e7a6134e4394f2013472c3944b1a641f90"
+    },
+    "point_manifest": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/manifest_8192.jsonl",
+      "bytes": 427975,
+      "sha256": "f94dbe21cb9e406db49a51f6578496db3228d783f15c07b28e3d8ae234a33758"
+    },
+    "order": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/shared_order_foldD_seed0_v1.json",
+      "bytes": 1248506,
+      "sha256": "4f68edd55912be0dccfb3d2a1cc72e499d3d499a36aa5f3788550145b3095720"
+    },
+    "p2_support": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/oasg_p2_worker_v1.py",
+      "bytes": 13035,
+      "sha256": "1622238a71861c842617733c9d5e1c47a1bb22b02491f0e0a48369997d651dfb"
+    },
+    "p2_receipt": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p3_b_d_20261124_v1/P2_formal_post_CUDA_freeze_receipt_v1.json",
+      "bytes": 4046,
+      "sha256": "3cda2082e6de2de2a3b6557211e4d3fd44bb11e663df98c528aa7c4e1142c79b"
+    },
+    "shared_initial_state_sha256": "44054d598cee5b192f87e17bfeee7ae2eae7afe9681f15d8eb50a6b6525f1ce8",
+    "worker": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/oasg_train_seed2_a_d_v1.py",
+      "bytes": 20936,
+      "sha256": "18941ad63040fcfa082e0db387699a64e09cb80c9f792e722df04f3f87ffffe3"
+    },
+    "launcher": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/launch_oasg_seed2_a_d_once_v1.sh",
+      "bytes": 1405,
+      "sha256": "da5231129fd640d7fc1e744003feaa74f21af96ffbe6456bfb2cb41f5510537a"
+    },
+    "controls": {
+      "request": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/OASG_seed2_A_D_training_execution_request_v1.json",
+      "authorization": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/authorization_v1.json",
+      "runtime": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/runtime_v1.json"
+    },
+    "evidence": {
+      "second_seed_protocol": {
+        "path": "outputs/bcsp_oasg_20261124_v1/OASG_\u7b2c\u4e8c\u79cd\u5b50\u9a8c\u8bc1\u534f\u8bae_zh_v1.md",
+        "bytes": 8144,
+        "sha256": "1bdff41eb567e781b4c786bce84f92f047768e57305a1b881b162177c21df281"
+      },
+      "fresh_reverification_required": true,
+      "seed2_B_formal_freeze": {
+        "path": "outputs/bcsp_oasg_20261124_v1/seed2_training_v1/seed2_B_D_formal_post_training_freeze_receipt_v1.json",
+        "bytes": 7783,
+        "sha256": "ff02807e6935ccb37b60ba3e8078f41de67a9010a7a7093b9aec8114c07fd29a"
+      },
+      "local_cpu_P3": {
+        "path": "outputs/bcsp_oasg_20261124_v1/seed2_training_v1/seed2_A_D_local_P3_receipt_v1.json",
+        "bytes": 1562,
+        "sha256": "ecc1ced763b5e169ee633863daf7c397319a12d530fe60325ed3bd4d87ea7156"
+      },
+      "readiness": {
+        "path": "outputs/bcsp_oasg_20261124_v1/seed2_training_v1/seed2_A_D_readiness_v1.json",
+        "bytes": 1267,
+        "sha256": "12c08bfb9addb3c2bfab5bc637c3f02958ce9b7b0852440d77630cf2a710de71"
+      }
+    },
+    "execution_policy": {
+      "single_attempt": true,
+      "n_input": 8192,
+      "n_output": 8192,
+      "checkpoint": "only_epoch99_step3900",
+      "install_separate_non_overwrite": true,
+      "A_requires_B_freeze": true,
+      "session": "OASG_A_D_2026112102_a7jkrj_v1",
+      "minimum_free_bytes_prelaunch": 6442450944
+    },
+    "initialization": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/OASG_head_init_seed2026112402_v1.bin",
+      "bytes": 7362572,
+      "sha256": "a445481a3400d4c8ef6d07af164d64430d9fc2c9ec30a80f0d339bb5a636966b",
+      "seed": 2026112402
+    },
+    "seed2_cpu_receipt": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_b_d_20261124_v1/seed2_cpu_initialization_receipt_v1.json",
+      "bytes": 2418,
+      "sha256": "8d7bd86957b522f243a5cae9c0067a382c189b9558dea7e2407535fd3bae7fe0"
+    },
+    "paired_B_request_sha256": "8fed49808c23943185b974128b5b4f31223a0daaa02778f296034786e06b9ff5",
+    "paired_B_checkpoint": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_B_D_seed2026112102_a7jkrj_v1/ckpt-last.pth",
+      "bytes": 478810547,
+      "sha256": "16ddf4e86f39a03447a414e46655ede09c9609509e69f8244808a2ab109701b3"
+    },
+    "baseline_receipt": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/seed2_B_D_formal_post_training_freeze_receipt_v1.json",
+      "bytes": 7783,
+      "sha256": "ff02807e6935ccb37b60ba3e8078f41de67a9010a7a7093b9aec8114c07fd29a"
+    }
+  },
+  "identity": {
+    "hostname": "shu-common-25721452-notebook-mt93wz-0",
+    "uid": 1000,
+    "gpu_uuid": "GPU-34a1b996-2bd7-88e6-9dca-164b718caea6",
+    "gpu_name": "NVIDIA GeForce RTX 4090 D",
+    "driver_version": "570.190",
+    "total_MiB": "24564",
+    "python_realpath": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+    "python_version": "3.10.20",
+    "torch_version": "2.4.1+cu118",
+    "numpy_version": "2.2.6",
+    "timm_version": "1.0.27",
+    "torch_cuda_version": "11.8"
+  },
+  "resources": {
+    "wall_seconds": 1800,
+    "monitor_interval_seconds": 2,
+    "smi_timeout_seconds": 8,
+    "rss_bytes": 8589934592,
+    "minimum_disk_bytes": 4294967296,
+    "output_bytes": 2147483648,
+    "torch_peak_bytes": 21474836480,
+    "device_used_MiB": 22000,
+    "idle_used_MiB": 256,
+    "minimum_start_free_MiB": 20480
+  },
+  "install_root": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1",
+  "output": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P1_calibration_mt93wz_v1",
+  "control_paths": [
+    "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/SBC_P1_calibration_execution_request_mt93wz_v1.json",
+    "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/authorization_v1.json",
+    "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/runtime_v1.json"
+  ],
+  "bindings": {
+    "worker": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py",
+      "bytes": 11186,
+      "sha256": "07ced603f66b4a77859d96ec78e95737ca4f169c7ef8a6bf88371756eb6cfd12"
+    },
+    "core": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_core_v1.py",
+      "bytes": 9996,
+      "sha256": "6a0135b1cc077cb7e10ed0dc22e64d8c74c857df77fb6caf239bec5d3a3fd3a7"
+    },
+    "launcher": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_launcher_v1.py",
+      "bytes": 1379,
+      "sha256": "0a2d6db19d0d44b2989eff7d61c1e9d672798bcb5ef264492393593fc2f17ead"
+    },
+    "loss": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py",
+      "bytes": 8447,
+      "sha256": "31260f15cfa03e1936c6b2ae4135d0ac88a5d30dd64fa8bb8d265f97386d662e"
+    },
+    "batches": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/P1_fixed40_batches_v1.json",
+      "bytes": 83191,
+      "sha256": "6b6eeb2e684e1080bbaf5ec25be74eae0571401d4b7fbfc35f33ac654f6a71cb"
+    },
+    "ledger": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/P1_remaining_call_ledger_v1.json",
+      "bytes": 23335,
+      "sha256": "04177af46ea357aa23c3ea7eac56d6f060f472468c0658e88a9a74f43df6292b"
+    },
+    "constructor": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v2/sbc_constructor_adapter_v1.py",
+      "bytes": 2718,
+      "sha256": "caa4acbecb1ced54289b32fe3a28ce9b5d36157941739593124b1007da044594"
+    },
+    "native": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/oasg_sf_native_v2.py",
+      "bytes": 21010,
+      "sha256": "0d1f30ac43fb6b5002429100bafd54e117156f9a40989e153aaf3da4c7c9a3d5"
+    },
+    "capture": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/bcsp_sbc_fc_capture_v3.py",
+      "bytes": 8007,
+      "sha256": "5afd7d5775ca66349e1756abcb17405359c6f7364a1327820c0f953a0231474b"
+    }
+  },
+  "checkpoint": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/ckpt-last.pth",
+    "bytes": 478859115,
+    "sha256": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048"
+  },
+  "chamfer": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/extensions/chamfer_dist/__init__.py",
+    "bytes": 6551,
+    "sha256": "6456934164750c2d326236effe4827dc37c77a7d6d915d3c28fa65a90a9b1c50"
+  },
+  "cases": [
+    {
+      "case_id": "train__000__bilateral",
+      "source_id": "train:000",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__000__bilateral_8192.npz",
+        "bytes": 158057,
+        "sha256": "90f41c3044029658eccde2d7e3f3182b6aac9f2af5fa3977c7d723af95acec98"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__000__bilateral_labels.npz",
+        "bytes": 76134,
+        "sha256": "fabede6e1e970e151f983e3ad17951668fff8e3f49f5399c801bcc4e4b0759a5"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__000__bilateral.npz",
+        "bytes": 504864,
+        "sha256": "06a96832952ddb5c2ab3f43774538f9a83e7186471e70f866f494139b67708fa"
+      },
+      "target_sha256": "f91ddfd26a7418bd8cb77481025dadcb984154a85855f234fd6de530cbafc516",
+      "labels_array_sha256": "e93802e899be1913bffac1c0a6869de27fb59ff9e5b348830d9d39fc1eaad151",
+      "partial_sha256": "1f98b4473120c1aef6af254e1a727915190dae8f3482f0628dcdab52779fae15",
+      "center": [
+        102.20000000000002,
+        98.4,
+        55.2
+      ],
+      "scale": 121.89520088994482,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__000__bilateral_8192.npz",
+        "bytes": 158057,
+        "sha256": "90f41c3044029658eccde2d7e3f3182b6aac9f2af5fa3977c7d723af95acec98"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_pilot15_v1\\train__000__bilateral_labels.npz",
+        "bytes": 76134,
+        "sha256": "fabede6e1e970e151f983e3ad17951668fff8e3f49f5399c801bcc4e4b0759a5"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__017__frontoorbital",
+      "source_id": "train:017",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__017__frontoorbital_8192.npz",
+        "bytes": 156379,
+        "sha256": "a25a69f9fbd84a5f84d1d39227a6dc09dcfcc923dd4a956d4a2ee924a3f70e36"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__017__frontoorbital_labels.npz",
+        "bytes": 72970,
+        "sha256": "4aaa4c0a37dd59a40d024a066d650ba0983757f79dafe226f311a92051ef5a21"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__017__frontoorbital.npz",
+        "bytes": 501654,
+        "sha256": "03357685ffeb9f2fa995c380a92d238fb6842fba3b183281887a0b4abdeaca2d"
+      },
+      "target_sha256": "1e5fd45fe17f126b76332a370ddfd6f06fbe6d0af46db9d9e6dff332f41b25a8",
+      "labels_array_sha256": "19a24e6ff87f801a83f5f6cde00982d4d72cd1ed661ef7c7c61604512fad4847",
+      "partial_sha256": "7c717c6b0766adb787702eda330fd1e46ba4623583bccfbb0786f3421be91737",
+      "center": [
+        101.60000000000001,
+        99.60000000000001,
+        57.400000000000006
+      ],
+      "scale": 126.78501488740694,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__017__frontoorbital_8192.npz",
+        "bytes": 156379,
+        "sha256": "a25a69f9fbd84a5f84d1d39227a6dc09dcfcc923dd4a956d4a2ee924a3f70e36"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__017__frontoorbital_labels.npz",
+        "bytes": 72970,
+        "sha256": "4aaa4c0a37dd59a40d024a066d650ba0983757f79dafe226f311a92051ef5a21"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__028__parietotemporal",
+      "source_id": "train:028",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__028__parietotemporal_8192.npz",
+        "bytes": 157043,
+        "sha256": "7e32a3d2e4298e480969b4d41189fbd9b3a999ba07931208cc06dc910e915eb3"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__028__parietotemporal_labels.npz",
+        "bytes": 73707,
+        "sha256": "250584cd6218edc5b418f7031b14194367ac215fcd416dd7679f9e6d91e58ef2"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__028__parietotemporal.npz",
+        "bytes": 501239,
+        "sha256": "c00e0597ad9e7eaf150a6b999b8845456c2e617abd9f9bc88534c5c6bfdeb0d8"
+      },
+      "target_sha256": "25327ebe8f8931ab93cd032eaafee140fd9d6bd80301e303a834ef5f18122784",
+      "labels_array_sha256": "66bd5c65d42eaa8f4ded4d5bc60c1507eaca27f0a3cb61ac788037dda269b351",
+      "partial_sha256": "61e14efa2c3a49be961afa18363fa5e1b7339978b6fec84c2c5268a4b17134d2",
+      "center": [
+        102.80000000000001,
+        97.8,
+        58.2
+      ],
+      "scale": 130.7819559419418,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__028__parietotemporal_8192.npz",
+        "bytes": 157043,
+        "sha256": "7e32a3d2e4298e480969b4d41189fbd9b3a999ba07931208cc06dc910e915eb3"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__028__parietotemporal_labels.npz",
+        "bytes": 73707,
+        "sha256": "250584cd6218edc5b418f7031b14194367ac215fcd416dd7679f9e6d91e58ef2"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__042__random_1",
+      "source_id": "train:042",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__042__random_1_8192.npz",
+        "bytes": 156501,
+        "sha256": "1e80d57a538ac05215fecf20098700de74d424e9f03bfe56d6238350cc82a76a"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__042__random_1_labels.npz",
+        "bytes": 78500,
+        "sha256": "ea8da99a134e5ed68a52f440407822ec4e637c66dcbfc745845f43d09b4591b2"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__042__random_1.npz",
+        "bytes": 504885,
+        "sha256": "5d7f4aba59a2e37d5795cebf97b27abb4128280ae3d50568418dae09da6b9397"
+      },
+      "target_sha256": "d00f392aacd18dd590edc1e14b23d3818f149e3469a896d395b58fbd5d6c25a5",
+      "labels_array_sha256": "940590d2e36287c76979b8b42df27c710bf098ad363e3f7a55a3fd91e8527000",
+      "partial_sha256": "e59f232fb55113a9b1a42f53a56fb22c1255567be49c6f5ad4824520942c5373",
+      "center": [
+        101.80000000000001,
+        95.00000000000001,
+        57.0
+      ],
+      "scale": 125.02207805023879,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__042__random_1_8192.npz",
+        "bytes": 156501,
+        "sha256": "1e80d57a538ac05215fecf20098700de74d424e9f03bfe56d6238350cc82a76a"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__042__random_1_labels.npz",
+        "bytes": 78500,
+        "sha256": "ea8da99a134e5ed68a52f440407822ec4e637c66dcbfc745845f43d09b4591b2"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__057__random_2",
+      "source_id": "train:057",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__057__random_2_8192.npz",
+        "bytes": 157857,
+        "sha256": "77d8bcf36b895a0a6f2f8fd72c78b579556d874ddf38282c0bbc1873cc7ecd55"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__057__random_2_labels.npz",
+        "bytes": 77521,
+        "sha256": "1aae24daafc66c4abc32716ff3b8cee29a2b86274cf772789da1ee4440fed265"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__057__random_2.npz",
+        "bytes": 504097,
+        "sha256": "15630056fe7870d97ea5b2144a14759ca1b7c7c1ffb164b5215570684c7222cf"
+      },
+      "target_sha256": "a365a5f8c2615aabd4b7da53b8519964aa873ab9022c67efd864f2e7995208a9",
+      "labels_array_sha256": "7d499d559351ee68a9476a9fc894484c40bbbd2c48bf213dc80f1b11f204e91a",
+      "partial_sha256": "2505750e4eb2819cdd6801ed86e949aa4ec7cd0893edbfdcfbcd92db9a8d133e",
+      "center": [
+        100.4,
+        94.60000000000001,
+        55.0
+      ],
+      "scale": 121.99836064472342,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__057__random_2_8192.npz",
+        "bytes": 157857,
+        "sha256": "77d8bcf36b895a0a6f2f8fd72c78b579556d874ddf38282c0bbc1873cc7ecd55"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__057__random_2_labels.npz",
+        "bytes": 77521,
+        "sha256": "1aae24daafc66c4abc32716ff3b8cee29a2b86274cf772789da1ee4440fed265"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__001__bilateral",
+      "source_id": "train:001",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__bilateral_8192.npz",
+        "bytes": 157079,
+        "sha256": "a8afe1793a9338478662b1d9b18df2bedb337dd60c3bf133c1c4284b7a22654e"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__001__bilateral_labels.npz",
+        "bytes": 75386,
+        "sha256": "2c08c6ec4adffd762d8259510cd26a145625f89c33b142d7d6646db7cede76d8"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__001__bilateral.npz",
+        "bytes": 502863,
+        "sha256": "287c70d07817ef33b77e9f5b834f94cefdada2bab9e84e6a8888607c798c2e6b"
+      },
+      "target_sha256": "2ca14612cdfac2ff54aaef87dc8ecc73adef1d1c31076bd5f14c894960e13a9c",
+      "labels_array_sha256": "1f33fca64ec9141e59493ca775dec106db1d2c69b370c7364c1008da209c1d22",
+      "partial_sha256": "25bc9831751d053d65baff74d89f9236582673c1b32f4c559e3c5dcffd39acc2",
+      "center": [
+        100.80000000000001,
+        99.0,
+        54.6
+      ],
+      "scale": 125.20031948841024,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__001__bilateral_8192.npz",
+        "bytes": 157079,
+        "sha256": "a8afe1793a9338478662b1d9b18df2bedb337dd60c3bf133c1c4284b7a22654e"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_pilot15_v1\\train__001__bilateral_labels.npz",
+        "bytes": 75386,
+        "sha256": "2c08c6ec4adffd762d8259510cd26a145625f89c33b142d7d6646db7cede76d8"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__018__frontoorbital",
+      "source_id": "train:018",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__018__frontoorbital_8192.npz",
+        "bytes": 155718,
+        "sha256": "62e992fe877125a3fb1c240a2a4f055e49221c48bd27152a54454e150787dac6"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__018__frontoorbital_labels.npz",
+        "bytes": 72528,
+        "sha256": "403b8133114de7be097378ff49c1399968f8ac136acb06926306c5caedc915bb"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__018__frontoorbital.npz",
+        "bytes": 501836,
+        "sha256": "58550d03786c11c241576e5c1401632ed5dc5facc464d39c40ff135a01343977"
+      },
+      "target_sha256": "caa53f37c71f846179f007033db968aeb5dad7c6cb3c9453bd0f5d2f6b1ce75d",
+      "labels_array_sha256": "fac9ccf711ccb8bbe8b2733fd6d540f837b29293f576e8810f14e07ef7b9a076",
+      "partial_sha256": "0cc076ee7b60deca8111b35c61bf4bb0a5e0248dc7d4562fce1ad93598c73174",
+      "center": [
+        98.80000000000001,
+        99.00000000000001,
+        56.0
+      ],
+      "scale": 124.80144229935806,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__018__frontoorbital_8192.npz",
+        "bytes": 155718,
+        "sha256": "62e992fe877125a3fb1c240a2a4f055e49221c48bd27152a54454e150787dac6"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__018__frontoorbital_labels.npz",
+        "bytes": 72528,
+        "sha256": "403b8133114de7be097378ff49c1399968f8ac136acb06926306c5caedc915bb"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__031__parietotemporal",
+      "source_id": "train:031",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__031__parietotemporal_8192.npz",
+        "bytes": 155732,
+        "sha256": "992c24f2ff3c013b46b9bdc7f3fdcdd1f0ca8f952870ae57893f592f3cb8ecff"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__031__parietotemporal_labels.npz",
+        "bytes": 74509,
+        "sha256": "c0b9553533fa8d8dcc77671bbad4d07a03e70049e8f34476463fed3087a6f7f8"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__031__parietotemporal.npz",
+        "bytes": 499472,
+        "sha256": "da536f645a3e59755379d95ea89bf0d8517181ba07b3dd50ae567eb182149055"
+      },
+      "target_sha256": "9c2bde1955d1f9cc923b10a4dae9570151fbf4fe32e2b51ae84f91d90ad5e3ec",
+      "labels_array_sha256": "b7b44897a79f8757e4379f518c83df2bb2ccdcaa36bdedd55e5d7a8a798b90fd",
+      "partial_sha256": "498fcb39964a0661e94ddb6f59c6833e8cdd885b0e884620c8a96bfdf285cc97",
+      "center": [
+        101.20000000000002,
+        99.0,
+        56.6
+      ],
+      "scale": 130.2634254117402,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__031__parietotemporal_8192.npz",
+        "bytes": 155732,
+        "sha256": "992c24f2ff3c013b46b9bdc7f3fdcdd1f0ca8f952870ae57893f592f3cb8ecff"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__031__parietotemporal_labels.npz",
+        "bytes": 74509,
+        "sha256": "c0b9553533fa8d8dcc77671bbad4d07a03e70049e8f34476463fed3087a6f7f8"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__045__random_1",
+      "source_id": "train:045",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__045__random_1_8192.npz",
+        "bytes": 158059,
+        "sha256": "0845a47d822487e45f143ec495af702b647d96c7332cc3bb74b869cd5b7fe037"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__045__random_1_labels.npz",
+        "bytes": 75667,
+        "sha256": "917112fccb79ce54af2b8afbb21a80d9612d24420e0b43a9f5c62c12b86eab0d"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__045__random_1.npz",
+        "bytes": 505012,
+        "sha256": "e259a9bb25107c055718ff72599910b65b433bf7b77118a55f5b4669d929da41"
+      },
+      "target_sha256": "ecfe934532a8ae904ac045f7a4aadf2c4ff3bb863c928d18581d538a869df38e",
+      "labels_array_sha256": "76655c059dd458f06ce054deba15c8e8913376e3c4c34f1ad636a6d6ea3c2434",
+      "partial_sha256": "60b18c3ca842129e0ed200877ff50365bbb2bfef3f2ba5bc82aa00de367471c6",
+      "center": [
+        99.8,
+        99.2,
+        58.0
+      ],
+      "scale": 133.62589569391108,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__045__random_1_8192.npz",
+        "bytes": 158059,
+        "sha256": "0845a47d822487e45f143ec495af702b647d96c7332cc3bb74b869cd5b7fe037"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__045__random_1_labels.npz",
+        "bytes": 75667,
+        "sha256": "917112fccb79ce54af2b8afbb21a80d9612d24420e0b43a9f5c62c12b86eab0d"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__058__random_2",
+      "source_id": "train:058",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__058__random_2_8192.npz",
+        "bytes": 157740,
+        "sha256": "492e0f24a63a142901657b4a009564b023fcee57ed320880af892b024bc599ae"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__058__random_2_labels.npz",
+        "bytes": 75363,
+        "sha256": "c6f531f47f46e4fb6ad3249a6d5e1b0411d8a17f87b471b6e0cbc76cefff613e"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__058__random_2.npz",
+        "bytes": 504610,
+        "sha256": "f6f38e6e6f835f76033bb0894155e070432bd1332447b8f90ec0070ec459858e"
+      },
+      "target_sha256": "57538c4f0c0c1ef2f9ed0fde2906671689ec38df79b73b033467738af1cb81e3",
+      "labels_array_sha256": "893fae2746d68fb396018ae8d76a3e0afbee15421d5ee091af01a05dcfe740cf",
+      "partial_sha256": "007fad6c52faf6088d4ffd8a70cb782898e2cfe1a6d990a9a8e852334f7bcc39",
+      "center": [
+        101.8,
+        98.0,
+        60.400000000000006
+      ],
+      "scale": 131.80971132659383,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__058__random_2_8192.npz",
+        "bytes": 157740,
+        "sha256": "492e0f24a63a142901657b4a009564b023fcee57ed320880af892b024bc599ae"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__058__random_2_labels.npz",
+        "bytes": 75363,
+        "sha256": "c6f531f47f46e4fb6ad3249a6d5e1b0411d8a17f87b471b6e0cbc76cefff613e"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__002__bilateral",
+      "source_id": "train:002",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__002__bilateral_8192.npz",
+        "bytes": 158217,
+        "sha256": "bc620999c2f1edadf80ec03431a4dd8e85b162818d96f835f1c9544a2d16f6b0"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__002__bilateral_labels.npz",
+        "bytes": 78781,
+        "sha256": "f14dfb97f180f8aca53d88b7682ceb3432a5498096d7491aaf7f2202f4cfbc5f"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__002__bilateral.npz",
+        "bytes": 505912,
+        "sha256": "78eb33449d9ac11a56ff0d3263790eff195ace21a161e1127f7d6b9936fa887f"
+      },
+      "target_sha256": "94d4798d765b444853cd80cd1996cf52e50bcea0c499279e861b153bf0609d7e",
+      "labels_array_sha256": "27d7abdb47a9a4095e2004c5800bd8cb82c69b2eeaa0e3a51535367038bd8cd8",
+      "partial_sha256": "0a924d137d40e33d15a50051e510e70d00945c1385756ee49fac68126ec972b3",
+      "center": [
+        103.20000000000002,
+        101.2,
+        54.6
+      ],
+      "scale": 120.57279958597627,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__002__bilateral_8192.npz",
+        "bytes": 158217,
+        "sha256": "bc620999c2f1edadf80ec03431a4dd8e85b162818d96f835f1c9544a2d16f6b0"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_pilot15_v1\\train__002__bilateral_labels.npz",
+        "bytes": 78781,
+        "sha256": "f14dfb97f180f8aca53d88b7682ceb3432a5498096d7491aaf7f2202f4cfbc5f"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__019__frontoorbital",
+      "source_id": "train:019",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__019__frontoorbital_8192.npz",
+        "bytes": 154995,
+        "sha256": "10b926df86fba34a1639cc531970fe6c50dc0e6c6e550c32e8e13bb40ca42650"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__019__frontoorbital_labels.npz",
+        "bytes": 71896,
+        "sha256": "1e01fce36ef4bd631cf53b8f3bc2906445777c1159018ba1042953ea36b90d35"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__019__frontoorbital.npz",
+        "bytes": 500732,
+        "sha256": "0c6b7d3710286ec451fd05ab183b176466613199754deebd077d46b08da76001"
+      },
+      "target_sha256": "f6dfb62aeff93127cd8da69d7822c4bf8c278340984c7f79594518cbc0933a17",
+      "labels_array_sha256": "4989564544629fd4ce7c9d1e74b8853d85764ef7cc8c5ee811248b1c809c4232",
+      "partial_sha256": "3156ae85f5766f4c77d729db91990755fc78a859558ce1c96ebb9179fa71e7a9",
+      "center": [
+        102.4,
+        96.4,
+        58.2
+      ],
+      "scale": 129.08927143647531,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__019__frontoorbital_8192.npz",
+        "bytes": 154995,
+        "sha256": "10b926df86fba34a1639cc531970fe6c50dc0e6c6e550c32e8e13bb40ca42650"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__019__frontoorbital_labels.npz",
+        "bytes": 71896,
+        "sha256": "1e01fce36ef4bd631cf53b8f3bc2906445777c1159018ba1042953ea36b90d35"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__034__parietotemporal",
+      "source_id": "train:034",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__034__parietotemporal_8192.npz",
+        "bytes": 156845,
+        "sha256": "17832af8497736bb052a592034b9d48467423eaf9b49748cd97e0e6504ad3571"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__034__parietotemporal_labels.npz",
+        "bytes": 75155,
+        "sha256": "4c3011ec06dbd962cb10a046344ba8f8b8b3ad246a02a2570a013001b30dd78e"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__034__parietotemporal.npz",
+        "bytes": 502186,
+        "sha256": "536183ae9cd7463d2407991fd7b54078d0ef4419f97978f396ec0417733f1c70"
+      },
+      "target_sha256": "87a428828696fd567be7bebee45a1efed424f42c0ddf6e2d05f12743b2e3d04f",
+      "labels_array_sha256": "d7c75522dfa1303a23b9e58b922ffeff582e3205765fd65ff08d81971367d5b0",
+      "partial_sha256": "1d1a875882e0f203edf2f6ea7929f70f6155162689908db992500a6bfd3414ac",
+      "center": [
+        98.80000000000001,
+        100.60000000000001,
+        56.800000000000004
+      ],
+      "scale": 126.37737139219189,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__034__parietotemporal_8192.npz",
+        "bytes": 156845,
+        "sha256": "17832af8497736bb052a592034b9d48467423eaf9b49748cd97e0e6504ad3571"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__034__parietotemporal_labels.npz",
+        "bytes": 75155,
+        "sha256": "4c3011ec06dbd962cb10a046344ba8f8b8b3ad246a02a2570a013001b30dd78e"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__047__random_1",
+      "source_id": "train:047",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__random_1_8192.npz",
+        "bytes": 157995,
+        "sha256": "d6887b6b1b04547790777cc2ece471d96148b7987275d60fcb2083d9490dedae"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__047__random_1_labels.npz",
+        "bytes": 76403,
+        "sha256": "5b96339b838ad81c7422cf7a947958a5cf1e161341f1a7ec736837ec48c1d8bf"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__047__random_1.npz",
+        "bytes": 504707,
+        "sha256": "c3fbf3a8821cbd415c227f3c661df88fe471e3114dde68dac5cd03496fd974cf"
+      },
+      "target_sha256": "2bb65a3c5baa0d02669598ed2549d07969ef4c7336746fbf273e43507694fc0c",
+      "labels_array_sha256": "ec84a94ba8314c74f94d0ca4b0a4214bac24606d8da630d8e772d4b7e84e5b9c",
+      "partial_sha256": "897868491a270d989e50d9d8b3c71155f5ca7f3acf394dc48950d9185c783278",
+      "center": [
+        103.2,
+        97.8,
+        56.400000000000006
+      ],
+      "scale": 123.54578098826363,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__047__random_1_8192.npz",
+        "bytes": 157995,
+        "sha256": "d6887b6b1b04547790777cc2ece471d96148b7987275d60fcb2083d9490dedae"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__047__random_1_labels.npz",
+        "bytes": 76403,
+        "sha256": "5b96339b838ad81c7422cf7a947958a5cf1e161341f1a7ec736837ec48c1d8bf"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__061__random_2",
+      "source_id": "train:061",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__061__random_2_8192.npz",
+        "bytes": 156136,
+        "sha256": "f2e2786c928bd6233f4a33206e3fc91091e8f82446755cfc29bfa4eb3b343449"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__061__random_2_labels.npz",
+        "bytes": 76271,
+        "sha256": "a442855ff6361838297b7981e2829b77327fccc792d0763fd892fdd17437543a"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__061__random_2.npz",
+        "bytes": 504157,
+        "sha256": "d43185f0bf15fc2daa4d16c164813e5f9d18b94495ed77058304bd150b9a7860"
+      },
+      "target_sha256": "551280547f7c1999d65057d36206be7a45699ecc5ae14413005af968c41cc11b",
+      "labels_array_sha256": "5846026174e095c7e9bf2c48fce50e63ba83403f4858266e72e7595a6a799e4e",
+      "partial_sha256": "4421cd269e71940c5790e263db2951cb43dce023c87ea8382b69829886e740ba",
+      "center": [
+        99.80000000000001,
+        97.00000000000001,
+        59.0
+      ],
+      "scale": 129.1267594265418,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__061__random_2_8192.npz",
+        "bytes": 156136,
+        "sha256": "f2e2786c928bd6233f4a33206e3fc91091e8f82446755cfc29bfa4eb3b343449"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__061__random_2_labels.npz",
+        "bytes": 76271,
+        "sha256": "a442855ff6361838297b7981e2829b77327fccc792d0763fd892fdd17437543a"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__003__bilateral",
+      "source_id": "train:003",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__bilateral_8192.npz",
+        "bytes": 155825,
+        "sha256": "b2c025c661d3ee44d99898b8a1100749a95a5ad973a72e6850c3ad4234e0c04a"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__003__bilateral_labels.npz",
+        "bytes": 74550,
+        "sha256": "63f687116af7c37c2c694e28f32dbb1305c9faf4f54b96dc3731aa41d923da9e"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__003__bilateral.npz",
+        "bytes": 504905,
+        "sha256": "c10a9144f5e3bc27ba8d6b465803426da5a2de730ce6e1d6a2ee25f472a99fff"
+      },
+      "target_sha256": "f4d5d1edffb515c57baa661fd832d73b6c78d288bf77481172f62d4420a2d8c1",
+      "labels_array_sha256": "1013cfdae9a037a86211d7138d4176437f08636da0fd0c0abebbf7f0f2037166",
+      "partial_sha256": "9dbab0942c1b82706bcfc1b3fabc344bebfad5e8a1102b37799f3e1e5bad04cc",
+      "center": [
+        101.4,
+        89.4,
+        59.400000000000006
+      ],
+      "scale": 129.9838451500801,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__003__bilateral_8192.npz",
+        "bytes": 155825,
+        "sha256": "b2c025c661d3ee44d99898b8a1100749a95a5ad973a72e6850c3ad4234e0c04a"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__003__bilateral_labels.npz",
+        "bytes": 74550,
+        "sha256": "63f687116af7c37c2c694e28f32dbb1305c9faf4f54b96dc3731aa41d923da9e"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__021__frontoorbital",
+      "source_id": "train:021",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__021__frontoorbital_8192.npz",
+        "bytes": 156821,
+        "sha256": "c33703a60b5a46d1c089504c0ccf6202dbb34dc2785b12162a49ef6083e434cf"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__021__frontoorbital_labels.npz",
+        "bytes": 72905,
+        "sha256": "0331ceeb1a3e3dc5c94aaaee49cd6c2d6b863c68a090853db440037dd395d415"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__021__frontoorbital.npz",
+        "bytes": 503318,
+        "sha256": "7d2c5d84c09b70fdb92415a5c4c271ddc1a9df0355b15823d0028c90dfd5073f"
+      },
+      "target_sha256": "38b8af5218eab10e94b17b14f454f9065c560dda2bf23144450dd7b208650e7a",
+      "labels_array_sha256": "008c56627f513dcc72fa9740fd14a1b0fe95a7b7aac0861cd26e1dc7b8c2771c",
+      "partial_sha256": "e15ad76a4ff5e098e982ffe669470b67a35b30bcbaea366c16d8880463a26d8a",
+      "center": [
+        104.80000000000001,
+        90.4,
+        57.400000000000006
+      ],
+      "scale": 122.73173998603622,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__021__frontoorbital_8192.npz",
+        "bytes": 156821,
+        "sha256": "c33703a60b5a46d1c089504c0ccf6202dbb34dc2785b12162a49ef6083e434cf"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__021__frontoorbital_labels.npz",
+        "bytes": 72905,
+        "sha256": "0331ceeb1a3e3dc5c94aaaee49cd6c2d6b863c68a090853db440037dd395d415"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__035__parietotemporal",
+      "source_id": "train:035",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__035__parietotemporal_8192.npz",
+        "bytes": 156948,
+        "sha256": "b1cb11d9b7684de9398b0eef64eb71e43dda3e0cb1e8eeeaffba97a7de567460"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__035__parietotemporal_labels.npz",
+        "bytes": 77920,
+        "sha256": "9cd24d8f80fd72a4a0829ab1dfc730610b33a5c3dfad5a3c4851ccf5a6a85bb2"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__035__parietotemporal.npz",
+        "bytes": 504687,
+        "sha256": "28012a618489ae19856a501a4551e2fa47c4c81f77904f0a05f1f693a373eed2"
+      },
+      "target_sha256": "bb0d122cacf8dedff2181902ed9d04c08d58f207838cff9e3c3d5ee47a8c2eb3",
+      "labels_array_sha256": "b9c5b2f32dc7c85a2623d7c01bb2965c6e5734e8d30262a1b1e097b350906a67",
+      "partial_sha256": "36026e8be70f9eb14e8c6062b06e13c2ce608a3fd80b8433a393656a2da29564",
+      "center": [
+        99.4,
+        102.2,
+        57.800000000000004
+      ],
+      "scale": 131.18338309404893,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__035__parietotemporal_8192.npz",
+        "bytes": 156948,
+        "sha256": "b1cb11d9b7684de9398b0eef64eb71e43dda3e0cb1e8eeeaffba97a7de567460"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__035__parietotemporal_labels.npz",
+        "bytes": 77920,
+        "sha256": "9cd24d8f80fd72a4a0829ab1dfc730610b33a5c3dfad5a3c4851ccf5a6a85bb2"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__049__random_1",
+      "source_id": "train:049",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__049__random_1_8192.npz",
+        "bytes": 158740,
+        "sha256": "69754715149dd880d8d81fa4d60a71f69d84624499628f8731ec4f59966efb43"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__049__random_1_labels.npz",
+        "bytes": 78691,
+        "sha256": "c1a9172f8240244ee47a1cc6308e52573ec448808f477c103a69f8ca96525baf"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__049__random_1.npz",
+        "bytes": 505268,
+        "sha256": "10bedb1d32a0599149a00166b1d18819dff0af4cfb546e03c4ca572e711d1d91"
+      },
+      "target_sha256": "0bc9621ca6ba99131b5e7a06263a746169fe539e5bd949d11fa523bc91dcbc20",
+      "labels_array_sha256": "db667875fe7a1a8279db791a800bfed2d4291153013961283d6ca09bcba056cd",
+      "partial_sha256": "f2687e1038f3cfb8ef30d24f7b8fc227d614589025168cfe3a9165f24f1e5f37",
+      "center": [
+        101.20000000000002,
+        99.4,
+        61.2
+      ],
+      "scale": 137.14882427494592,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__049__random_1_8192.npz",
+        "bytes": 158740,
+        "sha256": "69754715149dd880d8d81fa4d60a71f69d84624499628f8731ec4f59966efb43"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__049__random_1_labels.npz",
+        "bytes": 78691,
+        "sha256": "c1a9172f8240244ee47a1cc6308e52573ec448808f477c103a69f8ca96525baf"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__063__random_2",
+      "source_id": "train:063",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__063__random_2_8192.npz",
+        "bytes": 156980,
+        "sha256": "1a24901f0f9a8a8719633e8785e61d2f58978479860f84007c59232b676c95c2"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__063__random_2_labels.npz",
+        "bytes": 73593,
+        "sha256": "37754af2a52a81e0cc9d4d1c9c878975d7328e96fcb7eb35216a1a80bc9c2a2a"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__063__random_2.npz",
+        "bytes": 502984,
+        "sha256": "5412076e64a00df5d47004c55bbd3411766dac8bc700c939d1271324489172c2"
+      },
+      "target_sha256": "64ecd0db55b5c2963f7d1bcfe65cc3be876f610000f2bb691068e0730725ceba",
+      "labels_array_sha256": "2ecb50369a44183b98d618fa982ad446ce739dfd28d3a5b75520b51ee2799e75",
+      "partial_sha256": "902b74bf83ef2fd19b45b2aceda47ddc6f11b72bbf4d0d82a8cea6f44929cd7b",
+      "center": [
+        102.2,
+        96.4,
+        60.400000000000006
+      ],
+      "scale": 130.82461542079915,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__063__random_2_8192.npz",
+        "bytes": 156980,
+        "sha256": "1a24901f0f9a8a8719633e8785e61d2f58978479860f84007c59232b676c95c2"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__063__random_2_labels.npz",
+        "bytes": 73593,
+        "sha256": "37754af2a52a81e0cc9d4d1c9c878975d7328e96fcb7eb35216a1a80bc9c2a2a"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__006__bilateral",
+      "source_id": "train:006",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__006__bilateral_8192.npz",
+        "bytes": 157387,
+        "sha256": "44ed13250d0c8bf23b7b46f8a6f0d3e514c597b8b9ed38daca46ecb54d630e3d"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__006__bilateral_labels.npz",
+        "bytes": 75669,
+        "sha256": "3d1d94b99a6f48e5254875dfa0c567bc8eca5f217e46d94a3092daeaeb486f0f"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__006__bilateral.npz",
+        "bytes": 504421,
+        "sha256": "cbb49e42e809f91b55dd175acd62af78def733fc8daac6ebe577afefd8391603"
+      },
+      "target_sha256": "d7fca6df91cab95e8aa266ef5ed70510ed0ced8385ccd8fa668384e8733c1d78",
+      "labels_array_sha256": "2d49eb4b7c304ba37a2c9628b1d52f5ba6a8030fcf9bacbf872256dab86bea74",
+      "partial_sha256": "41483441522b16aceb4679f60340451e0a0ee28c64e9388845abadc06179b7c1",
+      "center": [
+        102.80000000000001,
+        97.4,
+        62.800000000000004
+      ],
+      "scale": 133.36641256328372,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__006__bilateral_8192.npz",
+        "bytes": 157387,
+        "sha256": "44ed13250d0c8bf23b7b46f8a6f0d3e514c597b8b9ed38daca46ecb54d630e3d"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__006__bilateral_labels.npz",
+        "bytes": 75669,
+        "sha256": "3d1d94b99a6f48e5254875dfa0c567bc8eca5f217e46d94a3092daeaeb486f0f"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__023__frontoorbital",
+      "source_id": "train:023",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__023__frontoorbital_8192.npz",
+        "bytes": 156008,
+        "sha256": "7ef15137cc576d4e220752f6d2f4abcac68153d029b75a80c9a06338af7c4e9a"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__023__frontoorbital_labels.npz",
+        "bytes": 72431,
+        "sha256": "ec2feb37bd6e99808fe7dc11f875a8e780a368721b6f36af6e27ee17c9674765"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__023__frontoorbital.npz",
+        "bytes": 500827,
+        "sha256": "0b3927ab21fcee8d0408afc6f87fe7d8b5f5ec152ba715d3f1f7959a2a40ec25"
+      },
+      "target_sha256": "99ec27e1164b8f7b51d5c99a594e43a29f6489c3c8e8ccbeaac447a5e678bb12",
+      "labels_array_sha256": "ce41a5407ffb3a1a33307e3ff3ffc319bcdce9d279d1c4c7366510122062544c",
+      "partial_sha256": "ea16d30cf3ac3c392469b58e17802f178b5f0d45cef9f6e28e6238c8ea8cd4bc",
+      "center": [
+        99.4,
+        101.4,
+        59.6
+      ],
+      "scale": 136.97503422156902,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__023__frontoorbital_8192.npz",
+        "bytes": 156008,
+        "sha256": "7ef15137cc576d4e220752f6d2f4abcac68153d029b75a80c9a06338af7c4e9a"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__023__frontoorbital_labels.npz",
+        "bytes": 72431,
+        "sha256": "ec2feb37bd6e99808fe7dc11f875a8e780a368721b6f36af6e27ee17c9674765"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__036__parietotemporal",
+      "source_id": "train:036",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__036__parietotemporal_8192.npz",
+        "bytes": 156163,
+        "sha256": "3c9a61def6968be9276dd00618921045e5e508d78be8cbd538e916739123c8dd"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__036__parietotemporal_labels.npz",
+        "bytes": 76136,
+        "sha256": "3536bd8230a422562db275ba5851de178d887046a201692431cd73c93e998540"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__036__parietotemporal.npz",
+        "bytes": 504630,
+        "sha256": "b4124ea24a6be591349dcee7bce7ff8d815577436a6ea91a92bb49c45e97e0b8"
+      },
+      "target_sha256": "5077a34956bbf2fd790fb42110a88df16677385d2b626a11def5e66ee9f337dc",
+      "labels_array_sha256": "b97d58c2887f7d4a37ac55c4bee9fc4e2b1792db2d59370b4556b8e3ec3df849",
+      "partial_sha256": "b744ab72a0510566c29894dc5f1ac88341eaaaf3a4ea7b13c3f82dc787a68e0d",
+      "center": [
+        99.4,
+        96.60000000000001,
+        59.0
+      ],
+      "scale": 126.58894106516573,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__036__parietotemporal_8192.npz",
+        "bytes": 156163,
+        "sha256": "3c9a61def6968be9276dd00618921045e5e508d78be8cbd538e916739123c8dd"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__036__parietotemporal_labels.npz",
+        "bytes": 76136,
+        "sha256": "3536bd8230a422562db275ba5851de178d887046a201692431cd73c93e998540"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__051__random_1",
+      "source_id": "train:051",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__random_1_8192.npz",
+        "bytes": 157819,
+        "sha256": "f8c9b01eff67a6c39119c29ffeff3fde55faec07fc6b1c09a64aa9adaa238c54"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__051__random_1_labels.npz",
+        "bytes": 77369,
+        "sha256": "e595df65691287e3859e36bc23486b9afd2a30489ba225d703f363abd07389c0"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__051__random_1.npz",
+        "bytes": 503567,
+        "sha256": "13e28e5ffdbcbe181e5526f37dceb7e365afcc5546b493f60494d63e500f8f1b"
+      },
+      "target_sha256": "aa8f278f61db6dd57966025c2785d0970035f2bb684dfc8c3325fe452b14068e",
+      "labels_array_sha256": "c8cb5b7f28143d6f4b2c5d9d903070bbc60f0c244ae88a72fb17c72777a467c0",
+      "partial_sha256": "1b57adf1749df35c537a9e5531173c1dbbf8da6be3f73402dd6b8d6284ed918d",
+      "center": [
+        99.00000000000001,
+        96.0,
+        60.2
+      ],
+      "scale": 133.50805219161876,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__051__random_1_8192.npz",
+        "bytes": 157819,
+        "sha256": "f8c9b01eff67a6c39119c29ffeff3fde55faec07fc6b1c09a64aa9adaa238c54"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__051__random_1_labels.npz",
+        "bytes": 77369,
+        "sha256": "e595df65691287e3859e36bc23486b9afd2a30489ba225d703f363abd07389c0"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__066__random_2",
+      "source_id": "train:066",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__066__random_2_8192.npz",
+        "bytes": 157888,
+        "sha256": "10b6e4a718d0ad7b200b2aaa6eb7b710d1dbf999a5f2c17d67f2031a9c02d4e5"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__066__random_2_labels.npz",
+        "bytes": 76012,
+        "sha256": "a255898daf9e24462371ad422c228ad749b1f6ee101729f52f98bfe2e2f32629"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__066__random_2.npz",
+        "bytes": 504806,
+        "sha256": "39dd624ca9b703d2d8bf48de5bc320c4c9d7ac5b45d611a5c73217630396e2dd"
+      },
+      "target_sha256": "ab5b2dc763c41a0f6a5615256a667b2dd2518c656fbc849bb0103620cd9d4243",
+      "labels_array_sha256": "3dc1a3ed72b7f84737111d37e6d90954e7b936a29d8b7c2a5385e65895a3e6e0",
+      "partial_sha256": "3a395b9ad0cfcb3a7f1857557897b641cd99d02576ce7849e5e38248091f0ac8",
+      "center": [
+        105.4,
+        90.60000000000001,
+        59.2
+      ],
+      "scale": 124.90668516936957,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__066__random_2_8192.npz",
+        "bytes": 157888,
+        "sha256": "10b6e4a718d0ad7b200b2aaa6eb7b710d1dbf999a5f2c17d67f2031a9c02d4e5"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__066__random_2_labels.npz",
+        "bytes": 76012,
+        "sha256": "a255898daf9e24462371ad422c228ad749b1f6ee101729f52f98bfe2e2f32629"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__009__bilateral",
+      "source_id": "train:009",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__009__bilateral_8192.npz",
+        "bytes": 156488,
+        "sha256": "eaddb944645d9cc95a2674824d2c790ae26eea862be95c7184d65d0464901e0b"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__009__bilateral_labels.npz",
+        "bytes": 74850,
+        "sha256": "7f48285a659b7f1a841a8a5b50c8ed2e973c1de773b6c8ba43d42ead2380d382"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__009__bilateral.npz",
+        "bytes": 503760,
+        "sha256": "b8357f7671d372e137b073e8e4106c25fa2bbd2d2fac9fb717ef4b97fe0f057d"
+      },
+      "target_sha256": "383c41c099b22daceb4c7a452a839081f6c2198797081751e122d5d14dd252aa",
+      "labels_array_sha256": "72f81b3f20fbc353ab709834280d34f7b8c55a954384cce879542d5a02158ede",
+      "partial_sha256": "1189ec8fc5be8bc838b245d8cb216b3cf44866922226fb5d143d23aa7c88a394",
+      "center": [
+        102.4,
+        100.0,
+        63.6
+      ],
+      "scale": 140.356688476182,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__009__bilateral_8192.npz",
+        "bytes": 156488,
+        "sha256": "eaddb944645d9cc95a2674824d2c790ae26eea862be95c7184d65d0464901e0b"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__009__bilateral_labels.npz",
+        "bytes": 74850,
+        "sha256": "7f48285a659b7f1a841a8a5b50c8ed2e973c1de773b6c8ba43d42ead2380d382"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__024__frontoorbital",
+      "source_id": "train:024",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__024__frontoorbital_8192.npz",
+        "bytes": 155168,
+        "sha256": "5af52485a13335f94e01ccdc4f8484e9c4445574800eb54fb51fff15bbac6f9e"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__024__frontoorbital_labels.npz",
+        "bytes": 69004,
+        "sha256": "ae23a806d6d54ae4415468638143cec24f73f7e1ebe0fbefae724a27fcf03554"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__024__frontoorbital.npz",
+        "bytes": 501779,
+        "sha256": "299f03ddde854fc9c176dde6d806a2884abf51fdf427476583bc184846bed8e4"
+      },
+      "target_sha256": "2fe6c6c277f37c7577ed9bf51142b3afe01677d9c01850071df2ee074cee5a62",
+      "labels_array_sha256": "4942614de2461ac5d854848845ac23f95cd10180f20e47fbeb440c45a1058fe0",
+      "partial_sha256": "af74cd815669359bbb9b9a95f44dd9d157e3e576ac10d8687bd8f69850e555c6",
+      "center": [
+        101.60000000000001,
+        97.2,
+        57.2
+      ],
+      "scale": 120.959497353453,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__024__frontoorbital_8192.npz",
+        "bytes": 155168,
+        "sha256": "5af52485a13335f94e01ccdc4f8484e9c4445574800eb54fb51fff15bbac6f9e"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__024__frontoorbital_labels.npz",
+        "bytes": 69004,
+        "sha256": "ae23a806d6d54ae4415468638143cec24f73f7e1ebe0fbefae724a27fcf03554"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__038__parietotemporal",
+      "source_id": "train:038",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__038__parietotemporal_8192.npz",
+        "bytes": 156809,
+        "sha256": "333d10c41fccea7cc111cc78bc858c49efa4dabe22c1cba4f303680537bb180b"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__038__parietotemporal_labels.npz",
+        "bytes": 72069,
+        "sha256": "6be9b9e9cd490aac6b71eadef292a43f7f17f76f36f9fbac3a463afc65c5ffa4"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__038__parietotemporal.npz",
+        "bytes": 502067,
+        "sha256": "64b6f1dc001420bc56afb67fcea091956c80b3dd5bb49b11f094fd7d035dfa2f"
+      },
+      "target_sha256": "13cb5bd2c535976aca6190c4a04422ae56876ba6d07fb303d3f9909e271bf659",
+      "labels_array_sha256": "b4a6547f9f33e2d40f7ac3a5be098c04de57cb3ec735856c4641f70335f36b54",
+      "partial_sha256": "b1be6d320d0d45ca5b24f5c72e984d9ff0217dbb84ce0029fa2c7d5cc7055cb6",
+      "center": [
+        100.2,
+        98.8,
+        57.400000000000006
+      ],
+      "scale": 130.32175566650415,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__038__parietotemporal_8192.npz",
+        "bytes": 156809,
+        "sha256": "333d10c41fccea7cc111cc78bc858c49efa4dabe22c1cba4f303680537bb180b"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__038__parietotemporal_labels.npz",
+        "bytes": 72069,
+        "sha256": "6be9b9e9cd490aac6b71eadef292a43f7f17f76f36f9fbac3a463afc65c5ffa4"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__053__random_1",
+      "source_id": "train:053",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__random_1_8192.npz",
+        "bytes": 157316,
+        "sha256": "4d0ca178324ae4b245bb0235b8df29d8734dfb743546d6dce644ac216e4a74f0"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__053__random_1_labels.npz",
+        "bytes": 76915,
+        "sha256": "5a3223cb8d4e3766ea07beb9bde1144f13808f315781cb8578998cdcd7c2cc95"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__053__random_1.npz",
+        "bytes": 503897,
+        "sha256": "c9b7d019656f50b7f7eb7b9242f23333ed25048a7345ababe3c5c8e37d813a69"
+      },
+      "target_sha256": "978489735d63f7caccf8285b084066eedd191ad3f3b44c3c8e9e9089fb4de4d1",
+      "labels_array_sha256": "a7b04d64cd0a3ac4724408acf0090334f558a7c185000ee8a1e423c0f5dc10a2",
+      "partial_sha256": "032f4d1807bf4c5f3b5a88862948544ec7cea5789c44cfb1b678ced723c14768",
+      "center": [
+        101.60000000000001,
+        99.2,
+        55.400000000000006
+      ],
+      "scale": 127.76994951865639,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__053__random_1_8192.npz",
+        "bytes": 157316,
+        "sha256": "4d0ca178324ae4b245bb0235b8df29d8734dfb743546d6dce644ac216e4a74f0"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__053__random_1_labels.npz",
+        "bytes": 76915,
+        "sha256": "5a3223cb8d4e3766ea07beb9bde1144f13808f315781cb8578998cdcd7c2cc95"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__067__random_2",
+      "source_id": "train:067",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__067__random_2_8192.npz",
+        "bytes": 156132,
+        "sha256": "36f3a0f11d6ee300855e2fb2a8e2d40cbcae271f3738e7a2fed16c827ad9c196"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__067__random_2_labels.npz",
+        "bytes": 75794,
+        "sha256": "3fc477696e155ef940409012a7106b533c0e9852bd73a4a6eb7561752b1c1a1b"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__067__random_2.npz",
+        "bytes": 504753,
+        "sha256": "807b290a138996117ee0e0a60efa78d9f39af5269426117368b65c74de705968"
+      },
+      "target_sha256": "1130bb8234b9a008c1062873f9b14fd8a97a0e56258e22b2ef0883ae408175a5",
+      "labels_array_sha256": "396ac3cc85cb0574439324e795262af1fe815bef22dd535ad88a86b56239666d",
+      "partial_sha256": "dc6c0e316ca430326a5b262a433c5e23a34804c10adb32da2b5ca2ff984f03e7",
+      "center": [
+        101.2,
+        95.60000000000001,
+        56.400000000000006
+      ],
+      "scale": 123.40307937810954,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__067__random_2_8192.npz",
+        "bytes": 156132,
+        "sha256": "36f3a0f11d6ee300855e2fb2a8e2d40cbcae271f3738e7a2fed16c827ad9c196"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__067__random_2_labels.npz",
+        "bytes": 75794,
+        "sha256": "3fc477696e155ef940409012a7106b533c0e9852bd73a4a6eb7561752b1c1a1b"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__012__bilateral",
+      "source_id": "train:012",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__bilateral_8192.npz",
+        "bytes": 156796,
+        "sha256": "3d1cd6d7cc4378580ed24f4a0907c05eacfd118cd608ea9a3ca0d9cb2384b5f3"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__012__bilateral_labels.npz",
+        "bytes": 74719,
+        "sha256": "33a711c2a75d322ec2100c1fd7bf478e52d7a7697a486245643066f559214a90"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__012__bilateral.npz",
+        "bytes": 504589,
+        "sha256": "6348792a24ecfd62b53af3372079b5a2872d3deffc50180475082d892a31916f"
+      },
+      "target_sha256": "72b90c6829b0bf9d579b73ac2eb950e42b7ac8ca764d004a7b79a2651953fae7",
+      "labels_array_sha256": "129a78971b13bfe82059aff295014809d3fd8174f2fe37f6b16120df378a542a",
+      "partial_sha256": "7041b53e0201fd007f83ffee2e34522a5b706785f1dcb0a76d75e5cdd864cd08",
+      "center": [
+        101.8,
+        97.8,
+        56.800000000000004
+      ],
+      "scale": 129.42611792061138,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__012__bilateral_8192.npz",
+        "bytes": 156796,
+        "sha256": "3d1cd6d7cc4378580ed24f4a0907c05eacfd118cd608ea9a3ca0d9cb2384b5f3"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__012__bilateral_labels.npz",
+        "bytes": 74719,
+        "sha256": "33a711c2a75d322ec2100c1fd7bf478e52d7a7697a486245643066f559214a90"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__025__frontoorbital",
+      "source_id": "train:025",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__frontoorbital_8192.npz",
+        "bytes": 155819,
+        "sha256": "60d9f24dbd83644072535cf494fb9a0e351eef6e750c1a28cb06bb2a2f24a8c3"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__025__frontoorbital_labels.npz",
+        "bytes": 72252,
+        "sha256": "e5d15d0ff8021653cbba12484fc7a0527c91b414b045b5d78a5b3ae9c12bfc1f"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__025__frontoorbital.npz",
+        "bytes": 500712,
+        "sha256": "6de94bca0c0ce1f0d082b6bd5db4f4900f0b1fe97af24e0efb16b8bc8e089d70"
+      },
+      "target_sha256": "4beb943a1890a362fa03d4f7756beb3da917b35bf58d742bf4da9d6e3030b767",
+      "labels_array_sha256": "087b22ae6828d9e4319fde6e76e7f12ed99da4d0b779114b114f9ed99d0d2d4d",
+      "partial_sha256": "7e24b0db12dd1c5fb823dc2f0d6e9c90c22f6cc18667b149552fe3188a0bece8",
+      "center": [
+        103.60000000000001,
+        92.60000000000001,
+        59.0
+      ],
+      "scale": 120.65587428716432,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__025__frontoorbital_8192.npz",
+        "bytes": 155819,
+        "sha256": "60d9f24dbd83644072535cf494fb9a0e351eef6e750c1a28cb06bb2a2f24a8c3"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__025__frontoorbital_labels.npz",
+        "bytes": 72252,
+        "sha256": "e5d15d0ff8021653cbba12484fc7a0527c91b414b045b5d78a5b3ae9c12bfc1f"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__039__parietotemporal",
+      "source_id": "train:039",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__039__parietotemporal_8192.npz",
+        "bytes": 157523,
+        "sha256": "c3ca06d187078c848ab7d8fa30c8392a26a5ba58eb8ecd314c54ba5d86742783"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__039__parietotemporal_labels.npz",
+        "bytes": 75786,
+        "sha256": "ff6f6c0689d44b91210455760cdc6aa87eaa309fe62ee02c500cd5ef26077abf"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__039__parietotemporal.npz",
+        "bytes": 504172,
+        "sha256": "f976fee5ec3832d57cde31297692b4be75a57cc7067b9bd65e124a873fdc60cb"
+      },
+      "target_sha256": "83574da9aa71bcc46322ac9f5e13677e29b4dd16b98f2d3a878b597cddca7acb",
+      "labels_array_sha256": "61543d9745f024b311af7ecef3da6d21b42026f26428cbda51f99581f6aec8da",
+      "partial_sha256": "cfac8421381db6a50a86ef60ee7fe3a97cbb30e826090d5aa3b2c4529295af72",
+      "center": [
+        103.20000000000002,
+        102.2,
+        57.6
+      ],
+      "scale": 129.22368204009666,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__039__parietotemporal_8192.npz",
+        "bytes": 157523,
+        "sha256": "c3ca06d187078c848ab7d8fa30c8392a26a5ba58eb8ecd314c54ba5d86742783"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__039__parietotemporal_labels.npz",
+        "bytes": 75786,
+        "sha256": "ff6f6c0689d44b91210455760cdc6aa87eaa309fe62ee02c500cd5ef26077abf"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__055__random_1",
+      "source_id": "train:055",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__055__random_1_8192.npz",
+        "bytes": 158374,
+        "sha256": "8178acb0962f8c35c0064816b75c224f51566647445597b99a9f903e3aad83c0"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__055__random_1_labels.npz",
+        "bytes": 78994,
+        "sha256": "343441b97eff23e086c82a449f5f02966efac595b49082bb7bf61d8d6e7d4c59"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__055__random_1.npz",
+        "bytes": 504878,
+        "sha256": "f4de3e143ffbc0a02ca84f189926362fec5034a6d216259f5d32249253e100ac"
+      },
+      "target_sha256": "f1d387dd65b3706e1ba51b3e6f0d5e923db3fbf212c26e56460466a771c100b4",
+      "labels_array_sha256": "c7d29fc8ac4e6e2e974924c7ba1210aa7e4c9b32ed45ae23360fd0e965ca8cc2",
+      "partial_sha256": "c5ca6370941fa7414d423954076e62819dfb488791ee756876512aae06dcf122",
+      "center": [
+        103.0,
+        101.4,
+        57.6
+      ],
+      "scale": 135.70585838496436,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__055__random_1_8192.npz",
+        "bytes": 158374,
+        "sha256": "8178acb0962f8c35c0064816b75c224f51566647445597b99a9f903e3aad83c0"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__055__random_1_labels.npz",
+        "bytes": 78994,
+        "sha256": "343441b97eff23e086c82a449f5f02966efac595b49082bb7bf61d8d6e7d4c59"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__071__random_2",
+      "source_id": "train:071",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__071__random_2_8192.npz",
+        "bytes": 158053,
+        "sha256": "d22a2229751a5229837360c136e0deacb4b80093d388d246835acf15a67556e3"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__071__random_2_labels.npz",
+        "bytes": 77293,
+        "sha256": "b620b2c4dfbb8aa59008d3502d518bcb52a0170a8b939c8b15d42aef86a82319"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__071__random_2.npz",
+        "bytes": 504305,
+        "sha256": "9ba0600878e91545980190d5e1af3e6246db9b15ff06b30af94e8346bd5c578a"
+      },
+      "target_sha256": "68fcefe56c48dd89296c4af262e667e16e327810dad37a311fb55ef02879afe4",
+      "labels_array_sha256": "fdc6ccd482e79514356ea3f294761a092bc84404c0ba9c2d4624b7d9bf801acd",
+      "partial_sha256": "500d764eab53289e22e44befba705ff63c94dcdf45e4227d641abc113afdf2d8",
+      "center": [
+        99.60000000000001,
+        102.60000000000001,
+        56.800000000000004
+      ],
+      "scale": 129.40309115318692,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__071__random_2_8192.npz",
+        "bytes": 158053,
+        "sha256": "d22a2229751a5229837360c136e0deacb4b80093d388d246835acf15a67556e3"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__071__random_2_labels.npz",
+        "bytes": 77293,
+        "sha256": "b620b2c4dfbb8aa59008d3502d518bcb52a0170a8b939c8b15d42aef86a82319"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__013__bilateral",
+      "source_id": "train:013",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__bilateral_8192.npz",
+        "bytes": 157485,
+        "sha256": "39f39ea40e5d89adffd9e04d7c0c3a763f803f1f6a937fe1b01a8916eface4d7"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__013__bilateral_labels.npz",
+        "bytes": 77755,
+        "sha256": "04061689255102b1c2f8385a8f28c21aeaa5fb87922b6f9c9239657a78df3b0a"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__013__bilateral.npz",
+        "bytes": 503644,
+        "sha256": "285d956590c46e7d47580cb41f0010b3b1dd31d2f2324bfc537512f4aab9d80d"
+      },
+      "target_sha256": "9c6a96f67ad0dfef0cafe12d3611c3ea29cfb3655b774c8c82a48493b5e76c4a",
+      "labels_array_sha256": "493cf32ad7331245495f7ae21c5be6542e0a49998efcb8b2d5635901fbec5538",
+      "partial_sha256": "9339f4e2d6eb1db8b4b9492fa0cd148eeaa0a07a83a7b05ef1831e0f4f41524c",
+      "center": [
+        101.20000000000002,
+        99.60000000000001,
+        58.2
+      ],
+      "scale": 128.17753313276083,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__013__bilateral_8192.npz",
+        "bytes": 157485,
+        "sha256": "39f39ea40e5d89adffd9e04d7c0c3a763f803f1f6a937fe1b01a8916eface4d7"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__013__bilateral_labels.npz",
+        "bytes": 77755,
+        "sha256": "04061689255102b1c2f8385a8f28c21aeaa5fb87922b6f9c9239657a78df3b0a"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__026__frontoorbital",
+      "source_id": "train:026",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__frontoorbital_8192.npz",
+        "bytes": 156602,
+        "sha256": "eddf72c9ec37c242de11edb97bb55c3b38ba894fbe57d685b406c96a34619686"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__026__frontoorbital_labels.npz",
+        "bytes": 72641,
+        "sha256": "21581844e0ef5cade28e4da603903d3a8547f1df08761d9ad8c7ba786d32ff58"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__026__frontoorbital.npz",
+        "bytes": 502589,
+        "sha256": "a2fb20b2c23c974463e38e78ef28e218e3c9837821b8e470f4ed2652658e816d"
+      },
+      "target_sha256": "19da3e143de7fa3816446213cb4dd3e61a150b087410396dc5e1cfb2bdf91c9b",
+      "labels_array_sha256": "4db75a877c7d17b93a485111a7ebc9a0766f7b93bd27277594e0776874bf6eba",
+      "partial_sha256": "4cff4e9a2a209b03e862567f043b19b8febfd095a59725eadf28901bc079dde3",
+      "center": [
+        102.2,
+        92.20000000000002,
+        57.6
+      ],
+      "scale": 125.81160518807476,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__026__frontoorbital_8192.npz",
+        "bytes": 156602,
+        "sha256": "eddf72c9ec37c242de11edb97bb55c3b38ba894fbe57d685b406c96a34619686"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__026__frontoorbital_labels.npz",
+        "bytes": 72641,
+        "sha256": "21581844e0ef5cade28e4da603903d3a8547f1df08761d9ad8c7ba786d32ff58"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__041__parietotemporal",
+      "source_id": "train:041",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__041__parietotemporal_8192.npz",
+        "bytes": 157631,
+        "sha256": "6e075945150a0636eb155766452a33ac28e60122242de19d742ef74a250473f2"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__041__parietotemporal_labels.npz",
+        "bytes": 75927,
+        "sha256": "7df7868bb20acf789bad20a1d5476ef1419a1f2fc27207c77e12372534b536a1"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__041__parietotemporal.npz",
+        "bytes": 503421,
+        "sha256": "e0f6a8acf26e160f6f8b9a1bd65c3ca01c6a4bb2cf2b62bdaea654b895ce8298"
+      },
+      "target_sha256": "033b245aed582de48f801866f96a252eaae01f0374d7529f09559d44479b2bcb",
+      "labels_array_sha256": "a3b7069c5a7e1181629bd8ae57ecc069e9c11fc15fbefedc832ae194bee10e07",
+      "partial_sha256": "beef57b73f1e8499f00646ccf80a9530b3c74e6e5c43ea3a7bfd3c3c47e920ed",
+      "center": [
+        100.4,
+        96.0,
+        60.6
+      ],
+      "scale": 133.79461872586654,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__041__parietotemporal_8192.npz",
+        "bytes": 157631,
+        "sha256": "6e075945150a0636eb155766452a33ac28e60122242de19d742ef74a250473f2"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__041__parietotemporal_labels.npz",
+        "bytes": 75927,
+        "sha256": "7df7868bb20acf789bad20a1d5476ef1419a1f2fc27207c77e12372534b536a1"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__056__random_1",
+      "source_id": "train:056",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__056__random_1_8192.npz",
+        "bytes": 158060,
+        "sha256": "42a5a76eef8ea4777741601092678fbd095aa357614f0d2da1dfd5aa12aaef14"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__056__random_1_labels.npz",
+        "bytes": 77647,
+        "sha256": "b5dfcc62b0c5921ebeca66a38fc366691b34591b6aecb8e165f579ed0ad729db"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__056__random_1.npz",
+        "bytes": 505258,
+        "sha256": "ff2c6c8dff21628235ca1bc5ff1cb254f1b3c24add28ffba53f32210eb7143b2"
+      },
+      "target_sha256": "fdae823b4d57ae8856d4dc25d5b34e05167d5748c0f239fde9174cbaaa5cc3f3",
+      "labels_array_sha256": "0f86d8ff65f60948192b2ceeb631ebf566ead45a9da0d28e52a81b350ba1c95b",
+      "partial_sha256": "a7476641074d98a337f7664d3804c434530c2f61ccf56a0e889dfed9cab962a9",
+      "center": [
+        100.80000000000001,
+        99.2,
+        57.800000000000004
+      ],
+      "scale": 130.73714085905354,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__056__random_1_8192.npz",
+        "bytes": 158060,
+        "sha256": "42a5a76eef8ea4777741601092678fbd095aa357614f0d2da1dfd5aa12aaef14"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__056__random_1_labels.npz",
+        "bytes": 77647,
+        "sha256": "b5dfcc62b0c5921ebeca66a38fc366691b34591b6aecb8e165f579ed0ad729db"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__072__random_2",
+      "source_id": "train:072",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__072__random_2_8192.npz",
+        "bytes": 158068,
+        "sha256": "e02966d055a9523065a1bf04baa5106d1950985982c4843e9261727524c02e2f"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__072__random_2_labels.npz",
+        "bytes": 77547,
+        "sha256": "e56bd137d8412b88c482c07581f407c2b1ae643f0f839a3721b8e80315fd534e"
+      },
+      "cache": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__072__random_2.npz",
+        "bytes": 504823,
+        "sha256": "662c96a2193240d6daae9a8333404bc8daaa4130cc7af65dd31d5c9ec0ab87b1"
+      },
+      "target_sha256": "64709345bc7f4c7d9b3187baa1ba6337d693d8ebdcc56085051cb2c35c9f18d1",
+      "labels_array_sha256": "cf256458e24723d3665263a60de682732b84510f86bf191db815c6f3803dc517",
+      "partial_sha256": "b1c8315300a5ce5c60d3a5c8581a0d933ca491be5aa5b3abcd320935c34dcb11",
+      "center": [
+        101.20000000000002,
+        96.6,
+        55.0
+      ],
+      "scale": 124.87017257936341,
+      "local_point": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\real_data_qc_v1\\points\\train__072__random_2_8192.npz",
+        "bytes": 158068,
+        "sha256": "e02966d055a9523065a1bf04baa5106d1950985982c4843e9261727524c02e2f"
+      },
+      "local_label": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\p0b_full315_v1\\train__072__random_2_labels.npz",
+        "bytes": 77547,
+        "sha256": "e56bd137d8412b88c482c07581f407c2b1ae643f0f839a3721b8e80315fd534e"
+      },
+      "prior_frozen_joint_support": true
+    },
+    {
+      "case_id": "train__003__frontoorbital",
+      "source_id": "train:003",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__frontoorbital_8192.npz",
+        "bytes": 153120,
+        "sha256": "898596343e103cce19b82ba01ee9779ed1f3fde7e71737abe77300c33f8def26"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__003__frontoorbital_labels.npz",
+        "bytes": 73535,
+        "sha256": "556aec4a7dc93dae85489f9e87a3a688abc2d193416cf1bb5e26b6906792201b"
+      },
+      "target_sha256": "c4357273ec1a9a07de8ce2f0f9f9ff7f0a874c2c7573d2cf5942aa736c48b4fb",
+      "partial_sha256": "bd3b6c8456eef08984bcfc42888a9d453396652f298ed1daecbb3bc6f4366de1",
+      "labels_array_sha256": "435cf8bb7b03bd3f42f8844014edb62e09b74b3911b98de691efe26f7dab6c7e",
+      "center": [
+        101.4,
+        89.4,
+        59.400000000000006
+      ],
+      "scale": 129.9838451500801,
+      "cache": {
+        "case_id": "train__003__frontoorbital",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__003__frontoorbital.npz",
+        "bytes": 501076,
+        "sha256": "e7fb4f48f026a9fb75a7474aa3f8f9f5222f604a0c0773180103803276b05adc"
+      }
+    },
+    {
+      "case_id": "train__006__frontoorbital",
+      "source_id": "train:006",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__006__frontoorbital_8192.npz",
+        "bytes": 156481,
+        "sha256": "2ac249ac7272d564bb27f5593829b3227c811fbd775ab411486ec84a4a9716d0"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__006__frontoorbital_labels.npz",
+        "bytes": 70100,
+        "sha256": "476780f860acdc0f7146c68c1b5a940c417772ad342b13aaa57e8c7f31933f70"
+      },
+      "target_sha256": "5871e7132c459c3a00deb16c88cfcd0a48cdf6b756cf140e0d39183dffc2a003",
+      "partial_sha256": "0745e1d97f7771e2343d985c29ae47f472f4953f36c65cc4ddc370874fb0da5c",
+      "labels_array_sha256": "e66ad1ded0fe61d15cdcea52122c776a43168fcdae51ea3d9ec916a9c114cc37",
+      "center": [
+        102.80000000000001,
+        97.4,
+        62.800000000000004
+      ],
+      "scale": 133.36641256328372,
+      "cache": {
+        "case_id": "train__006__frontoorbital",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__006__frontoorbital.npz",
+        "bytes": 501719,
+        "sha256": "d266b315ff90f3a59742946964fc6b32493d7a4ca8194d1bba9f63eac8f7fdf8"
+      }
+    },
+    {
+      "case_id": "train__009__frontoorbital",
+      "source_id": "train:009",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__009__frontoorbital_8192.npz",
+        "bytes": 155532,
+        "sha256": "cb2711ff823e7e725d18d9dd369ed08ba2a8ba3550a11ad53788617ec15a3504"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__009__frontoorbital_labels.npz",
+        "bytes": 72479,
+        "sha256": "f8d97b9db603544edf9d49245323acf95d9e7d9b64b367a67c45b3483a7eb174"
+      },
+      "target_sha256": "435c176e9df3d8d54b3a9b2a201ecc081de33ec639da5b4d3aefc5b263730334",
+      "partial_sha256": "dacd3485276d8f39c93d985eb82b06756f0c9f7ae94d321aaab6086d5d7464a6",
+      "labels_array_sha256": "deff0b1bea0b96b8f9601dc051e2f7841abcb1eaa4dbbddf2ecb396bccc6f2c6",
+      "center": [
+        102.4,
+        100.0,
+        63.6
+      ],
+      "scale": 140.356688476182,
+      "cache": {
+        "case_id": "train__009__frontoorbital",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__009__frontoorbital.npz",
+        "bytes": 501829,
+        "sha256": "9324c7a2178ea2b08cb6c276d75ef6c612a1d272ea7ddba72f88ad24df8bc684"
+      }
+    },
+    {
+      "case_id": "train__012__parietotemporal",
+      "source_id": "train:012",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__parietotemporal_8192.npz",
+        "bytes": 156038,
+        "sha256": "0db510a5776ff89c3f9b16e9d6a8783ac17dffe1878093027b255dcb69384cd5"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__012__parietotemporal_labels.npz",
+        "bytes": 74592,
+        "sha256": "0d4ce6ff4772b59a309953c624584c74e634ebd65a2d03fe1e127d96d95e8b9c"
+      },
+      "target_sha256": "57a94bb1a5152a48f749122f193af8125c05e67325b9709bdcc83982c6091a52",
+      "partial_sha256": "4ed4a6a52fad76db3ca60e7a4642391e4a7bd780efb8ab9672772a1ef2f6e7f6",
+      "labels_array_sha256": "6bcf3f687db4a4da44579fe70796ff4a11da4908f73c75e0bcb1bd3eda39df10",
+      "center": [
+        101.8,
+        97.8,
+        61.400000000000006
+      ],
+      "scale": 131.50984754002263,
+      "cache": {
+        "case_id": "train__012__parietotemporal",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__012__parietotemporal.npz",
+        "bytes": 503014,
+        "sha256": "85b0fc330de494865d429dab1076d0ccf6570d5b370f534cd568bcf1bc9e06d0"
+      }
+    },
+    {
+      "case_id": "train__013__parietotemporal",
+      "source_id": "train:013",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__parietotemporal_8192.npz",
+        "bytes": 157205,
+        "sha256": "ce5b56127150dfd47bf27b5307c8609c3f4fe6b79360892f9415b3058a0da2ff"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__013__parietotemporal_labels.npz",
+        "bytes": 72251,
+        "sha256": "c9775f8171daa0424098f5f95760ac198a251e2f34d8b0469f9f0787b272a01f"
+      },
+      "target_sha256": "f702951dfffb2f20f00c04272efa7a42837d7b0d21d533de7008dac435aefaf4",
+      "partial_sha256": "7231df7ab1e52bf3992c6c47ccc73af5b5d4f4b67938066e8499299a558e0da3",
+      "labels_array_sha256": "c2f7541f3f7f60bf1571527b90d64063c213a93dc497bbb8b4eb7c0c7bd75b4d",
+      "center": [
+        101.20000000000002,
+        99.60000000000001,
+        58.2
+      ],
+      "scale": 128.17753313276083,
+      "cache": {
+        "case_id": "train__013__parietotemporal",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__013__parietotemporal.npz",
+        "bytes": 504106,
+        "sha256": "6f744fb6b35e7ccca8535a63ba132e7f529ed2a83f607b4e7c8252759e2e8c4a"
+      }
+    },
+    {
+      "case_id": "train__017__parietotemporal",
+      "source_id": "train:017",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__017__parietotemporal_8192.npz",
+        "bytes": 157403,
+        "sha256": "c179af90f57040bac6222703f2a0e7d82826a4ea21840526982e0a2fb8afbc38"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__017__parietotemporal_labels.npz",
+        "bytes": 76562,
+        "sha256": "63c155d1e82e6a45f2deed242dfb7875565a25ef0607b9d7f2e26f2680c0a263"
+      },
+      "target_sha256": "81ac2d85d71c612c5f1e272a47ae58b07142d7a22d67b800b05ad99149436257",
+      "partial_sha256": "17a8b322bf992cbfc395f40f1aef69c87a9d2071bcd03c7f58d4d489c15f570c",
+      "labels_array_sha256": "a6d67d1c87988c662650fef93aa5f44cdba57625b9bc2b874ebb2dc06199ef41",
+      "center": [
+        99.20000000000002,
+        99.60000000000001,
+        57.400000000000006
+      ],
+      "scale": 125.53708615385337,
+      "cache": {
+        "case_id": "train__017__parietotemporal",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__017__parietotemporal.npz",
+        "bytes": 503514,
+        "sha256": "2d2074cdb360d0c8a3c65c4799bf5b201e40ad3f7af93af68e1528d92b075897"
+      }
+    },
+    {
+      "case_id": "train__018__random_1",
+      "source_id": "train:018",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__018__random_1_8192.npz",
+        "bytes": 158045,
+        "sha256": "82e1271d6b85a185966b3a787efa849f7d708398c3cbad9faa8cdd1c5c453919"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__018__random_1_labels.npz",
+        "bytes": 77079,
+        "sha256": "345519d8ee924ce191cd007ac9feff1fb247fb8ac481b356abf1e8a0150a64c9"
+      },
+      "target_sha256": "055b990a3193f1fed8f355a404fa1de45682fc3cc7bbe964be98cae211d78faa",
+      "partial_sha256": "1682ea5d28dbecd35311985e8a5cfeb609a971cf8cd4a3f216bd6a414665d845",
+      "labels_array_sha256": "6d83a0a945bd5d164002e46c116089028cc01fd0dde78281238ddfd9288b0d20",
+      "center": [
+        98.80000000000001,
+        99.00000000000001,
+        55.6
+      ],
+      "scale": 124.6224698840462,
+      "cache": {
+        "case_id": "train__018__random_1",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__018__random_1.npz",
+        "bytes": 505259,
+        "sha256": "14dc63390704d10e58929707293f17fa5469d351516846df933099b9ae04ba43"
+      }
+    },
+    {
+      "case_id": "train__019__random_1",
+      "source_id": "train:019",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__019__random_1_8192.npz",
+        "bytes": 155718,
+        "sha256": "a597b2ad768d701b123c13b5ff2b79a28532a08b566c64843b0626d033e1ee4c"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__019__random_1_labels.npz",
+        "bytes": 76817,
+        "sha256": "3100c01228df113ae7f2152e38615f9b88c0bf6e9130250e74ce5079217245a7"
+      },
+      "target_sha256": "031915c274c65be8c83483d14ad9367fc79569775c5faa2e1e94b2a7df62e164",
+      "partial_sha256": "e714a8391f7d3393f83130f59c1968018155e45f8a692927c21e14aebfbf73c1",
+      "labels_array_sha256": "66ed6e7241c34af0417b2fc943daa506b99ba18ad88ee79b0ad7a54de4221e4b",
+      "center": [
+        102.4,
+        96.4,
+        56.800000000000004
+      ],
+      "scale": 128.46415842560913,
+      "cache": {
+        "case_id": "train__019__random_1",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__019__random_1.npz",
+        "bytes": 502588,
+        "sha256": "833fa0a3576708f00fed922f875ca91dd4a3d9944be8fd7ce1b6262ea0f393b6"
+      }
+    },
+    {
+      "case_id": "train__021__random_1",
+      "source_id": "train:021",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__021__random_1_8192.npz",
+        "bytes": 157644,
+        "sha256": "f90c5b1c146e7c335a1fc84159a7df6dc479f5d43d0e6b8f24751750e2c5eb37"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__021__random_1_labels.npz",
+        "bytes": 77146,
+        "sha256": "34350cc4760786effea485d4cc6908bcd096fffd85bc718ddde53fac30ca5991"
+      },
+      "target_sha256": "2701af63116ef6d7a0779c613bf5fdab597c6f63443fac2f4273e553d6c079f7",
+      "partial_sha256": "cc7a52e21d2f2b822920f9b627fb91840fae905dd4bd816bd61481255e0bdae3",
+      "labels_array_sha256": "f982612ffcaf0daa43941585fb1cf1cfe835de39b914821c1f4d26dfb68e2f95",
+      "center": [
+        104.80000000000001,
+        90.4,
+        53.400000000000006
+      ],
+      "scale": 120.9126957767463,
+      "cache": {
+        "case_id": "train__021__random_1",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__021__random_1.npz",
+        "bytes": 504493,
+        "sha256": "3b6c30c8ee6b6bebcbedde1ff8e3067afac1043b41b75a107192cfba6facce04"
+      }
+    },
+    {
+      "case_id": "train__023__random_2",
+      "source_id": "train:023",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__023__random_2_8192.npz",
+        "bytes": 158413,
+        "sha256": "98f9aa6669b69123dd3440125bc625e35115b0bab820188700c37733c41f2787"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__023__random_2_labels.npz",
+        "bytes": 78381,
+        "sha256": "782549f03e98e41547324e6583220dd13f2d3b8dcb0b61f1be9e8c72596e2932"
+      },
+      "target_sha256": "f9482098ce7617fec35a5e618bc0e7b7125465a12fd528458a0fcc18b648328e",
+      "partial_sha256": "5e269d97d46007a901069a0a7929e4979b6e65c456974a5898c303a0acd61646",
+      "labels_array_sha256": "239a965e74cf287347e6cfbca41c760df1e4d8ce07f326a5947126bd8a77a959",
+      "center": [
+        99.4,
+        101.4,
+        59.6
+      ],
+      "scale": 136.97503422156902,
+      "cache": {
+        "case_id": "train__023__random_2",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__023__random_2.npz",
+        "bytes": 505676,
+        "sha256": "c531bff35f580fc943e972efbf4753bec22e370dfaf84cf4dd8f108068113556"
+      }
+    },
+    {
+      "case_id": "train__024__random_2",
+      "source_id": "train:024",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__024__random_2_8192.npz",
+        "bytes": 157781,
+        "sha256": "34c820b91e30226f8231eac8529f1079660c16e9e1dcba5273b7bb4c6c3a0b54"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__024__random_2_labels.npz",
+        "bytes": 75765,
+        "sha256": "e693cbce9ad15e9e271b46dbeb2fdc19b11186be55fe52070ba0a1c3e752b03d"
+      },
+      "target_sha256": "a275b78fe3d41102aa30afb661151ded9de0dc1efe22be21a2b15609dec0aed4",
+      "partial_sha256": "fa7941ad02be76c3c68d940253c54381a21aa33f99971880c4c6a056fdf5e92b",
+      "labels_array_sha256": "155ece6e0e572829aba32c3391d43cf22cf2e3a4e03f3d4565d9fc96e0733a7f",
+      "center": [
+        101.0,
+        97.2,
+        57.2
+      ],
+      "scale": 120.63515242250081,
+      "cache": {
+        "case_id": "train__024__random_2",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__024__random_2.npz",
+        "bytes": 504151,
+        "sha256": "e70fd3c45badcb5738ae42ce576a8cc7195b5342a31c83237a5f84eb0275745d"
+      }
+    },
+    {
+      "case_id": "train__025__random_2",
+      "source_id": "train:025",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__random_2_8192.npz",
+        "bytes": 157159,
+        "sha256": "981276918a0cd52260392aac120cb798aac63a7a29c7bc5b1758f61de84f9a29"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__025__random_2_labels.npz",
+        "bytes": 74115,
+        "sha256": "c5c34df313d98ae5be9e698efdf57be62650c453fb0d54aa525774a121015902"
+      },
+      "target_sha256": "59cf103ce868da3b616fe5b06825a9e343acc34722e6330a5e5a6d1269f77ec4",
+      "partial_sha256": "4fe88cc4ee13507ab948351715d656954b42eca654f34ff61fdf738eaf3a8976",
+      "labels_array_sha256": "087fd44a86fa5a793cfc3488bab3c215697abf88caaaa49def8806c8387d39ce",
+      "center": [
+        103.60000000000001,
+        93.4,
+        59.0
+      ],
+      "scale": 120.12027305996271,
+      "cache": {
+        "case_id": "train__025__random_2",
+        "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__025__random_2.npz",
+        "bytes": 504025,
+        "sha256": "26010337c2ffbec4b03b3d47c54a0698a338ffa08ddcb0d3b00c3fb156e95a46"
+      }
+    }
+  ],
+  "reused_assets": [
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__000__bilateral_8192.npz",
+      "bytes": 158057,
+      "sha256": "90f41c3044029658eccde2d7e3f3182b6aac9f2af5fa3977c7d723af95acec98"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__bilateral_8192.npz",
+      "bytes": 157079,
+      "sha256": "a8afe1793a9338478662b1d9b18df2bedb337dd60c3bf133c1c4284b7a22654e"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__002__bilateral_8192.npz",
+      "bytes": 158217,
+      "sha256": "bc620999c2f1edadf80ec03431a4dd8e85b162818d96f835f1c9544a2d16f6b0"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__bilateral_8192.npz",
+      "bytes": 155825,
+      "sha256": "b2c025c661d3ee44d99898b8a1100749a95a5ad973a72e6850c3ad4234e0c04a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__frontoorbital_8192.npz",
+      "bytes": 153120,
+      "sha256": "898596343e103cce19b82ba01ee9779ed1f3fde7e71737abe77300c33f8def26"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__006__bilateral_8192.npz",
+      "bytes": 157387,
+      "sha256": "44ed13250d0c8bf23b7b46f8a6f0d3e514c597b8b9ed38daca46ecb54d630e3d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__006__frontoorbital_8192.npz",
+      "bytes": 156481,
+      "sha256": "2ac249ac7272d564bb27f5593829b3227c811fbd775ab411486ec84a4a9716d0"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__009__bilateral_8192.npz",
+      "bytes": 156488,
+      "sha256": "eaddb944645d9cc95a2674824d2c790ae26eea862be95c7184d65d0464901e0b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__009__frontoorbital_8192.npz",
+      "bytes": 155532,
+      "sha256": "cb2711ff823e7e725d18d9dd369ed08ba2a8ba3550a11ad53788617ec15a3504"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__bilateral_8192.npz",
+      "bytes": 156796,
+      "sha256": "3d1cd6d7cc4378580ed24f4a0907c05eacfd118cd608ea9a3ca0d9cb2384b5f3"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__parietotemporal_8192.npz",
+      "bytes": 156038,
+      "sha256": "0db510a5776ff89c3f9b16e9d6a8783ac17dffe1878093027b255dcb69384cd5"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__bilateral_8192.npz",
+      "bytes": 157485,
+      "sha256": "39f39ea40e5d89adffd9e04d7c0c3a763f803f1f6a937fe1b01a8916eface4d7"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__parietotemporal_8192.npz",
+      "bytes": 157205,
+      "sha256": "ce5b56127150dfd47bf27b5307c8609c3f4fe6b79360892f9415b3058a0da2ff"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__017__frontoorbital_8192.npz",
+      "bytes": 156379,
+      "sha256": "a25a69f9fbd84a5f84d1d39227a6dc09dcfcc923dd4a956d4a2ee924a3f70e36"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__017__parietotemporal_8192.npz",
+      "bytes": 157403,
+      "sha256": "c179af90f57040bac6222703f2a0e7d82826a4ea21840526982e0a2fb8afbc38"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__018__frontoorbital_8192.npz",
+      "bytes": 155718,
+      "sha256": "62e992fe877125a3fb1c240a2a4f055e49221c48bd27152a54454e150787dac6"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__018__random_1_8192.npz",
+      "bytes": 158045,
+      "sha256": "82e1271d6b85a185966b3a787efa849f7d708398c3cbad9faa8cdd1c5c453919"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__019__frontoorbital_8192.npz",
+      "bytes": 154995,
+      "sha256": "10b926df86fba34a1639cc531970fe6c50dc0e6c6e550c32e8e13bb40ca42650"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__019__random_1_8192.npz",
+      "bytes": 155718,
+      "sha256": "a597b2ad768d701b123c13b5ff2b79a28532a08b566c64843b0626d033e1ee4c"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__021__frontoorbital_8192.npz",
+      "bytes": 156821,
+      "sha256": "c33703a60b5a46d1c089504c0ccf6202dbb34dc2785b12162a49ef6083e434cf"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__021__random_1_8192.npz",
+      "bytes": 157644,
+      "sha256": "f90c5b1c146e7c335a1fc84159a7df6dc479f5d43d0e6b8f24751750e2c5eb37"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__023__frontoorbital_8192.npz",
+      "bytes": 156008,
+      "sha256": "7ef15137cc576d4e220752f6d2f4abcac68153d029b75a80c9a06338af7c4e9a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__023__random_2_8192.npz",
+      "bytes": 158413,
+      "sha256": "98f9aa6669b69123dd3440125bc625e35115b0bab820188700c37733c41f2787"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__024__frontoorbital_8192.npz",
+      "bytes": 155168,
+      "sha256": "5af52485a13335f94e01ccdc4f8484e9c4445574800eb54fb51fff15bbac6f9e"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__024__random_2_8192.npz",
+      "bytes": 157781,
+      "sha256": "34c820b91e30226f8231eac8529f1079660c16e9e1dcba5273b7bb4c6c3a0b54"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__frontoorbital_8192.npz",
+      "bytes": 155819,
+      "sha256": "60d9f24dbd83644072535cf494fb9a0e351eef6e750c1a28cb06bb2a2f24a8c3"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__random_2_8192.npz",
+      "bytes": 157159,
+      "sha256": "981276918a0cd52260392aac120cb798aac63a7a29c7bc5b1758f61de84f9a29"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__frontoorbital_8192.npz",
+      "bytes": 156602,
+      "sha256": "eddf72c9ec37c242de11edb97bb55c3b38ba894fbe57d685b406c96a34619686"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__028__parietotemporal_8192.npz",
+      "bytes": 157043,
+      "sha256": "7e32a3d2e4298e480969b4d41189fbd9b3a999ba07931208cc06dc910e915eb3"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__031__parietotemporal_8192.npz",
+      "bytes": 155732,
+      "sha256": "992c24f2ff3c013b46b9bdc7f3fdcdd1f0ca8f952870ae57893f592f3cb8ecff"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__034__parietotemporal_8192.npz",
+      "bytes": 156845,
+      "sha256": "17832af8497736bb052a592034b9d48467423eaf9b49748cd97e0e6504ad3571"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__035__parietotemporal_8192.npz",
+      "bytes": 156948,
+      "sha256": "b1cb11d9b7684de9398b0eef64eb71e43dda3e0cb1e8eeeaffba97a7de567460"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__036__parietotemporal_8192.npz",
+      "bytes": 156163,
+      "sha256": "3c9a61def6968be9276dd00618921045e5e508d78be8cbd538e916739123c8dd"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__038__parietotemporal_8192.npz",
+      "bytes": 156809,
+      "sha256": "333d10c41fccea7cc111cc78bc858c49efa4dabe22c1cba4f303680537bb180b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__039__parietotemporal_8192.npz",
+      "bytes": 157523,
+      "sha256": "c3ca06d187078c848ab7d8fa30c8392a26a5ba58eb8ecd314c54ba5d86742783"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__041__parietotemporal_8192.npz",
+      "bytes": 157631,
+      "sha256": "6e075945150a0636eb155766452a33ac28e60122242de19d742ef74a250473f2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__042__random_1_8192.npz",
+      "bytes": 156501,
+      "sha256": "1e80d57a538ac05215fecf20098700de74d424e9f03bfe56d6238350cc82a76a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__045__random_1_8192.npz",
+      "bytes": 158059,
+      "sha256": "0845a47d822487e45f143ec495af702b647d96c7332cc3bb74b869cd5b7fe037"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__random_1_8192.npz",
+      "bytes": 157995,
+      "sha256": "d6887b6b1b04547790777cc2ece471d96148b7987275d60fcb2083d9490dedae"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__049__random_1_8192.npz",
+      "bytes": 158740,
+      "sha256": "69754715149dd880d8d81fa4d60a71f69d84624499628f8731ec4f59966efb43"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__random_1_8192.npz",
+      "bytes": 157819,
+      "sha256": "f8c9b01eff67a6c39119c29ffeff3fde55faec07fc6b1c09a64aa9adaa238c54"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__random_1_8192.npz",
+      "bytes": 157316,
+      "sha256": "4d0ca178324ae4b245bb0235b8df29d8734dfb743546d6dce644ac216e4a74f0"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__055__random_1_8192.npz",
+      "bytes": 158374,
+      "sha256": "8178acb0962f8c35c0064816b75c224f51566647445597b99a9f903e3aad83c0"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__056__random_1_8192.npz",
+      "bytes": 158060,
+      "sha256": "42a5a76eef8ea4777741601092678fbd095aa357614f0d2da1dfd5aa12aaef14"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__057__random_2_8192.npz",
+      "bytes": 157857,
+      "sha256": "77d8bcf36b895a0a6f2f8fd72c78b579556d874ddf38282c0bbc1873cc7ecd55"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__058__random_2_8192.npz",
+      "bytes": 157740,
+      "sha256": "492e0f24a63a142901657b4a009564b023fcee57ed320880af892b024bc599ae"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__061__random_2_8192.npz",
+      "bytes": 156136,
+      "sha256": "f2e2786c928bd6233f4a33206e3fc91091e8f82446755cfc29bfa4eb3b343449"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__063__random_2_8192.npz",
+      "bytes": 156980,
+      "sha256": "1a24901f0f9a8a8719633e8785e61d2f58978479860f84007c59232b676c95c2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__066__random_2_8192.npz",
+      "bytes": 157888,
+      "sha256": "10b6e4a718d0ad7b200b2aaa6eb7b710d1dbf999a5f2c17d67f2031a9c02d4e5"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__067__random_2_8192.npz",
+      "bytes": 156132,
+      "sha256": "36f3a0f11d6ee300855e2fb2a8e2d40cbcae271f3738e7a2fed16c827ad9c196"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__071__random_2_8192.npz",
+      "bytes": 158053,
+      "sha256": "d22a2229751a5229837360c136e0deacb4b80093d388d246835acf15a67556e3"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__072__random_2_8192.npz",
+      "bytes": 158068,
+      "sha256": "e02966d055a9523065a1bf04baa5106d1950985982c4843e9261727524c02e2f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/ckpt-last.pth",
+      "bytes": 478859115,
+      "sha256": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/completion.json",
+      "bytes": 246794,
+      "sha256": "608aa72179e6cd3102cd4b992b64bd8f0954eb55374c9776c33bc48d0acdf821"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__000__bilateral.npz",
+      "bytes": 504864,
+      "sha256": "06a96832952ddb5c2ab3f43774538f9a83e7186471e70f866f494139b67708fa"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__001__bilateral.npz",
+      "bytes": 502863,
+      "sha256": "287c70d07817ef33b77e9f5b834f94cefdada2bab9e84e6a8888607c798c2e6b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__002__bilateral.npz",
+      "bytes": 505912,
+      "sha256": "78eb33449d9ac11a56ff0d3263790eff195ace21a161e1127f7d6b9936fa887f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__003__frontoorbital.npz",
+      "bytes": 501076,
+      "sha256": "e7fb4f48f026a9fb75a7474aa3f8f9f5222f604a0c0773180103803276b05adc"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__006__frontoorbital.npz",
+      "bytes": 501719,
+      "sha256": "d266b315ff90f3a59742946964fc6b32493d7a4ca8194d1bba9f63eac8f7fdf8"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__009__frontoorbital.npz",
+      "bytes": 501829,
+      "sha256": "9324c7a2178ea2b08cb6c276d75ef6c612a1d272ea7ddba72f88ad24df8bc684"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__012__parietotemporal.npz",
+      "bytes": 503014,
+      "sha256": "85b0fc330de494865d429dab1076d0ccf6570d5b370f534cd568bcf1bc9e06d0"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__013__parietotemporal.npz",
+      "bytes": 504106,
+      "sha256": "6f744fb6b35e7ccca8535a63ba132e7f529ed2a83f607b4e7c8252759e2e8c4a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__017__parietotemporal.npz",
+      "bytes": 503514,
+      "sha256": "2d2074cdb360d0c8a3c65c4799bf5b201e40ad3f7af93af68e1528d92b075897"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__018__random_1.npz",
+      "bytes": 505259,
+      "sha256": "14dc63390704d10e58929707293f17fa5469d351516846df933099b9ae04ba43"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__019__random_1.npz",
+      "bytes": 502588,
+      "sha256": "833fa0a3576708f00fed922f875ca91dd4a3d9944be8fd7ce1b6262ea0f393b6"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__021__random_1.npz",
+      "bytes": 504493,
+      "sha256": "3b6c30c8ee6b6bebcbedde1ff8e3067afac1043b41b75a107192cfba6facce04"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__023__random_2.npz",
+      "bytes": 505676,
+      "sha256": "c531bff35f580fc943e972efbf4753bec22e370dfaf84cf4dd8f108068113556"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__024__random_2.npz",
+      "bytes": 504151,
+      "sha256": "e70fd3c45badcb5738ae42ce576a8cc7195b5342a31c83237a5f84eb0275745d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v2/train__025__random_2.npz",
+      "bytes": 504025,
+      "sha256": "26010337c2ffbec4b03b3d47c54a0698a338ffa08ddcb0d3b00c3fb156e95a46"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__003__bilateral.npz",
+      "bytes": 504905,
+      "sha256": "c10a9144f5e3bc27ba8d6b465803426da5a2de730ce6e1d6a2ee25f472a99fff"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__006__bilateral.npz",
+      "bytes": 504421,
+      "sha256": "cbb49e42e809f91b55dd175acd62af78def733fc8daac6ebe577afefd8391603"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__009__bilateral.npz",
+      "bytes": 503760,
+      "sha256": "b8357f7671d372e137b073e8e4106c25fa2bbd2d2fac9fb717ef4b97fe0f057d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__012__bilateral.npz",
+      "bytes": 504589,
+      "sha256": "6348792a24ecfd62b53af3372079b5a2872d3deffc50180475082d892a31916f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__013__bilateral.npz",
+      "bytes": 503644,
+      "sha256": "285d956590c46e7d47580cb41f0010b3b1dd31d2f2324bfc537512f4aab9d80d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__017__frontoorbital.npz",
+      "bytes": 501654,
+      "sha256": "03357685ffeb9f2fa995c380a92d238fb6842fba3b183281887a0b4abdeaca2d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__018__frontoorbital.npz",
+      "bytes": 501836,
+      "sha256": "58550d03786c11c241576e5c1401632ed5dc5facc464d39c40ff135a01343977"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__019__frontoorbital.npz",
+      "bytes": 500732,
+      "sha256": "0c6b7d3710286ec451fd05ab183b176466613199754deebd077d46b08da76001"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__021__frontoorbital.npz",
+      "bytes": 503318,
+      "sha256": "7d2c5d84c09b70fdb92415a5c4c271ddc1a9df0355b15823d0028c90dfd5073f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__023__frontoorbital.npz",
+      "bytes": 500827,
+      "sha256": "0b3927ab21fcee8d0408afc6f87fe7d8b5f5ec152ba715d3f1f7959a2a40ec25"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__024__frontoorbital.npz",
+      "bytes": 501779,
+      "sha256": "299f03ddde854fc9c176dde6d806a2884abf51fdf427476583bc184846bed8e4"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__025__frontoorbital.npz",
+      "bytes": 500712,
+      "sha256": "6de94bca0c0ce1f0d082b6bd5db4f4900f0b1fe97af24e0efb16b8bc8e089d70"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__026__frontoorbital.npz",
+      "bytes": 502589,
+      "sha256": "a2fb20b2c23c974463e38e78ef28e218e3c9837821b8e470f4ed2652658e816d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__028__parietotemporal.npz",
+      "bytes": 501239,
+      "sha256": "c00e0597ad9e7eaf150a6b999b8845456c2e617abd9f9bc88534c5c6bfdeb0d8"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__031__parietotemporal.npz",
+      "bytes": 499472,
+      "sha256": "da536f645a3e59755379d95ea89bf0d8517181ba07b3dd50ae567eb182149055"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__034__parietotemporal.npz",
+      "bytes": 502186,
+      "sha256": "536183ae9cd7463d2407991fd7b54078d0ef4419f97978f396ec0417733f1c70"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__035__parietotemporal.npz",
+      "bytes": 504687,
+      "sha256": "28012a618489ae19856a501a4551e2fa47c4c81f77904f0a05f1f693a373eed2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__036__parietotemporal.npz",
+      "bytes": 504630,
+      "sha256": "b4124ea24a6be591349dcee7bce7ff8d815577436a6ea91a92bb49c45e97e0b8"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__038__parietotemporal.npz",
+      "bytes": 502067,
+      "sha256": "64b6f1dc001420bc56afb67fcea091956c80b3dd5bb49b11f094fd7d035dfa2f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__039__parietotemporal.npz",
+      "bytes": 504172,
+      "sha256": "f976fee5ec3832d57cde31297692b4be75a57cc7067b9bd65e124a873fdc60cb"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__041__parietotemporal.npz",
+      "bytes": 503421,
+      "sha256": "e0f6a8acf26e160f6f8b9a1bd65c3ca01c6a4bb2cf2b62bdaea654b895ce8298"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__042__random_1.npz",
+      "bytes": 504885,
+      "sha256": "5d7f4aba59a2e37d5795cebf97b27abb4128280ae3d50568418dae09da6b9397"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__045__random_1.npz",
+      "bytes": 505012,
+      "sha256": "e259a9bb25107c055718ff72599910b65b433bf7b77118a55f5b4669d929da41"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__047__random_1.npz",
+      "bytes": 504707,
+      "sha256": "c3fbf3a8821cbd415c227f3c661df88fe471e3114dde68dac5cd03496fd974cf"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__049__random_1.npz",
+      "bytes": 505268,
+      "sha256": "10bedb1d32a0599149a00166b1d18819dff0af4cfb546e03c4ca572e711d1d91"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__051__random_1.npz",
+      "bytes": 503567,
+      "sha256": "13e28e5ffdbcbe181e5526f37dceb7e365afcc5546b493f60494d63e500f8f1b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__053__random_1.npz",
+      "bytes": 503897,
+      "sha256": "c9b7d019656f50b7f7eb7b9242f23333ed25048a7345ababe3c5c8e37d813a69"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__055__random_1.npz",
+      "bytes": 504878,
+      "sha256": "f4de3e143ffbc0a02ca84f189926362fec5034a6d216259f5d32249253e100ac"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__056__random_1.npz",
+      "bytes": 505258,
+      "sha256": "ff2c6c8dff21628235ca1bc5ff1cb254f1b3c24add28ffba53f32210eb7143b2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__057__random_2.npz",
+      "bytes": 504097,
+      "sha256": "15630056fe7870d97ea5b2144a14759ca1b7c7c1ffb164b5215570684c7222cf"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__058__random_2.npz",
+      "bytes": 504610,
+      "sha256": "f6f38e6e6f835f76033bb0894155e070432bd1332447b8f90ec0070ec459858e"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__061__random_2.npz",
+      "bytes": 504157,
+      "sha256": "d43185f0bf15fc2daa4d16c164813e5f9d18b94495ed77058304bd150b9a7860"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__063__random_2.npz",
+      "bytes": 502984,
+      "sha256": "5412076e64a00df5d47004c55bbd3411766dac8bc700c939d1271324489172c2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__066__random_2.npz",
+      "bytes": 504806,
+      "sha256": "39dd624ca9b703d2d8bf48de5bc320c4c9d7ac5b45d611a5c73217630396e2dd"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__067__random_2.npz",
+      "bytes": 504753,
+      "sha256": "807b290a138996117ee0e0a60efa78d9f39af5269426117368b65c74de705968"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__071__random_2.npz",
+      "bytes": 504305,
+      "sha256": "9ba0600878e91545980190d5e1af3e6246db9b15ff06b30af94e8346bd5c578a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0c_remaining300_mt93wz_v1/train__072__random_2.npz",
+      "bytes": 504823,
+      "sha256": "662c96a2193240d6daae9a8333404bc8daaa4130cc7af65dd31d5c9ec0ab87b1"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_mamba_encoder_v1.py",
+      "bytes": 3546,
+      "sha256": "5c5d32ccaead239ca4db542a8041f0f81ac1596e8f5c6519788a879642111bd8"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_p1_model_factory_v1.py",
+      "bytes": 4396,
+      "sha256": "59ce47093ce97c217dfe46d7075e460e798fe552adaeec54740c75d84ce405e4"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/base_model.yaml",
+      "bytes": 2082,
+      "sha256": "e18feb90d782506f864560ce5513b3077f840f9d6365308b03493f80f8c57dc4"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/bcsp_artificial_gpu_preflight_v3.py",
+      "bytes": 32728,
+      "sha256": "7e645e4638624bb172567e39291da81edb6b762f0d5628844998d52e5f643291"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/evidence/frozen_scope_v3.json",
+      "bytes": 23220,
+      "sha256": "c6edb9bfcf833d2abf98eb18749d03b49a490579d79475e4823750df6a8311e6"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/extensions/chamfer_dist/__init__.py",
+      "bytes": 6551,
+      "sha256": "6456934164750c2d326236effe4827dc37c77a7d6d915d3c28fa65a90a9b1c50"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/models/AdaPoinTr.py",
+      "bytes": 103347,
+      "sha256": "1f3eb07ad0c3e2f78756682dcb273d745939dc7efda5563c6528915d6d89a1d4"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/models/Transformer_utils.py",
+      "bytes": 52026,
+      "sha256": "cd562e02755ffd46382cc539cdb361225b844b12e89df9d98741d37238a6bf5f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/models/build.py",
+      "bytes": 342,
+      "sha256": "9c85271220ba992d56d4285b1ef51de939f7471b0712028af8d07880fed9680f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/models/cranial_scqr/__init__.py",
+      "bytes": 5859,
+      "sha256": "c4fab9f4cc19bf5c461930749cccea56cb5b3e7432172d2a4959d2cbc2d69634"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/models/cranial_scqr/contact_support.py",
+      "bytes": 6731,
+      "sha256": "2c92404ba4bd5634a49f396904b2d6f69a22aa2c87bb72f6ee32672ee9d735d1"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/models/cranial_scqr/local_geometry.py",
+      "bytes": 6413,
+      "sha256": "e3e2eb20aed6afb3024f8b3c10c79ac0f64f288f3892495668980028793ba768"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/models/cranial_scqr/query_conditioning.py",
+      "bytes": 4719,
+      "sha256": "7c09def4ea7f2d65906e7fc3de753cae699be6d2d4ad3dcbb33e231be37a6942"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/tools/bcsp_adapter.py",
+      "bytes": 7297,
+      "sha256": "2f7d3050cfb6ac2602cc17a95b860da2204daef2dfa63dab63d233e899b7dd55"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/tools/bcsp_runtime.py",
+      "bytes": 7320,
+      "sha256": "8cbb5389e074347f6bf6e776755d22bbdaedaf5dba5102d51866d1b1e49b3615"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/tools/runner.py",
+      "bytes": 32455,
+      "sha256": "e378ab4ab7a26f6b370b4263788ca51e413b47ca3827cf404dd6ac4d9aaa0f32"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/utils/config.py",
+      "bytes": 2438,
+      "sha256": "39d487ab6eadcd0a157167cfdf0d1797255f6403828f2653ba7802da6f2ac819"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/utils/logger.py",
+      "bytes": 5048,
+      "sha256": "12e50962ca4594ddd573d9a76524ac912ddf55bfc297fa8008a30b20dca28e0c"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/utils/mamba_d22_geometry.py",
+      "bytes": 12533,
+      "sha256": "8b3b56344f7e9c97a3cd1ee141964bc7797faae4f094df9404dedaee07e6c804"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/utils/mamba_d3_contact.py",
+      "bytes": 11021,
+      "sha256": "10c5bb39a8cf3860ed28b65d2c9257ae1ff4e63c4b69228504dd663f0604e5cb"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/utils/misc.py",
+      "bytes": 12290,
+      "sha256": "3063afb490840dd417c2e0cc00f2d5fdfe49ba2074396099c39a112026906485"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/utils/pointnet2_utils.py",
+      "bytes": 4275,
+      "sha256": "6e814a64b244d018047ffefa92004dd4e59fc941145476af1424aae1742c43ec"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/utils/registry.py",
+      "bytes": 11111,
+      "sha256": "a7c49418d587ae84778390b67a50c2bd98cbc93da2e0a506e6d309b5c159ecf7"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_training_foldc_8192_seed0_v1/static_training_config_v1.json",
+      "bytes": 2024,
+      "sha256": "86dbbb7b216a932209abd446bdd28408ad5327433834336f2584b087c1b35647"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_decoder_v1.py",
+      "bytes": 6053,
+      "sha256": "92a52949ec037edd13bac7bfae7395bfafad84c5ffc204e1d178ea1f68507ea8"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_factory_v1.py",
+      "bytes": 3864,
+      "sha256": "56d4cbe89660106f255a0d58e28c7cbaf38374c7788219d5a21779bd97aaf106"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/bcsp_oasg_head_v1.py",
+      "bytes": 2508,
+      "sha256": "ee92fbca3ee04bfde3c2921526bef640ca6151354acfa64029beb84b6c7b5d93"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/oasg_p2_worker_v1.py",
+      "bytes": 13035,
+      "sha256": "1622238a71861c842617733c9d5e1c47a1bb22b02491f0e0a48369997d651dfb"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_b_d_20261124_v1/bcsp_oasg_entry_seed2_v1.py",
+      "bytes": 9891,
+      "sha256": "ef64b942396ab7ba52b3cd7aa4ab41e2b0f77dceda3a6832cd086b4312f3c15f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__000__bilateral_labels.npz",
+      "bytes": 76134,
+      "sha256": "fabede6e1e970e151f983e3ad17951668fff8e3f49f5399c801bcc4e4b0759a5"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__001__bilateral_labels.npz",
+      "bytes": 75386,
+      "sha256": "2c08c6ec4adffd762d8259510cd26a145625f89c33b142d7d6646db7cede76d8"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__002__bilateral_labels.npz",
+      "bytes": 78781,
+      "sha256": "f14dfb97f180f8aca53d88b7682ceb3432a5498096d7491aaf7f2202f4cfbc5f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__003__frontoorbital_labels.npz",
+      "bytes": 73535,
+      "sha256": "556aec4a7dc93dae85489f9e87a3a688abc2d193416cf1bb5e26b6906792201b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__006__frontoorbital_labels.npz",
+      "bytes": 70100,
+      "sha256": "476780f860acdc0f7146c68c1b5a940c417772ad342b13aaa57e8c7f31933f70"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__009__frontoorbital_labels.npz",
+      "bytes": 72479,
+      "sha256": "f8d97b9db603544edf9d49245323acf95d9e7d9b64b367a67c45b3483a7eb174"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__012__parietotemporal_labels.npz",
+      "bytes": 74592,
+      "sha256": "0d4ce6ff4772b59a309953c624584c74e634ebd65a2d03fe1e127d96d95e8b9c"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__013__parietotemporal_labels.npz",
+      "bytes": 72251,
+      "sha256": "c9775f8171daa0424098f5f95760ac198a251e2f34d8b0469f9f0787b272a01f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__017__parietotemporal_labels.npz",
+      "bytes": 76562,
+      "sha256": "63c155d1e82e6a45f2deed242dfb7875565a25ef0607b9d7f2e26f2680c0a263"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__018__random_1_labels.npz",
+      "bytes": 77079,
+      "sha256": "345519d8ee924ce191cd007ac9feff1fb247fb8ac481b356abf1e8a0150a64c9"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__019__random_1_labels.npz",
+      "bytes": 76817,
+      "sha256": "3100c01228df113ae7f2152e38615f9b88c0bf6e9130250e74ce5079217245a7"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__021__random_1_labels.npz",
+      "bytes": 77146,
+      "sha256": "34350cc4760786effea485d4cc6908bcd096fffd85bc718ddde53fac30ca5991"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__023__random_2_labels.npz",
+      "bytes": 78381,
+      "sha256": "782549f03e98e41547324e6583220dd13f2d3b8dcb0b61f1be9e8c72596e2932"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__024__random_2_labels.npz",
+      "bytes": 75765,
+      "sha256": "e693cbce9ad15e9e271b46dbeb2fdc19b11186be55fe52070ba0a1c3e752b03d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__025__random_2_labels.npz",
+      "bytes": 74115,
+      "sha256": "c5c34df313d98ae5be9e698efdf57be62650c453fb0d54aa525774a121015902"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/oasg_sf_native_v2.py",
+      "bytes": 21010,
+      "sha256": "0d1f30ac43fb6b5002429100bafd54e117156f9a40989e153aaf3da4c7c9a3d5"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/sbc_pilot_support_v1.py",
+      "bytes": 3102,
+      "sha256": "ce0db7b1bc2e3d6b4a9b8b59c714523df39514f7b771f3eab6c8007caa90d13b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v2/sbc_constructor_adapter_v1.py",
+      "bytes": 2718,
+      "sha256": "caa4acbecb1ced54289b32fe3a28ce9b5d36157941739593124b1007da044594"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/bcsp_sbc_fc_capture_v3.py",
+      "bytes": 8007,
+      "sha256": "5afd7d5775ca66349e1756abcb17405359c6f7364a1327820c0f953a0231474b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__003__bilateral_labels.npz",
+      "bytes": 74550,
+      "sha256": "63f687116af7c37c2c694e28f32dbb1305c9faf4f54b96dc3731aa41d923da9e"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__006__bilateral_labels.npz",
+      "bytes": 75669,
+      "sha256": "3d1d94b99a6f48e5254875dfa0c567bc8eca5f217e46d94a3092daeaeb486f0f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__009__bilateral_labels.npz",
+      "bytes": 74850,
+      "sha256": "7f48285a659b7f1a841a8a5b50c8ed2e973c1de773b6c8ba43d42ead2380d382"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__012__bilateral_labels.npz",
+      "bytes": 74719,
+      "sha256": "33a711c2a75d322ec2100c1fd7bf478e52d7a7697a486245643066f559214a90"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__013__bilateral_labels.npz",
+      "bytes": 77755,
+      "sha256": "04061689255102b1c2f8385a8f28c21aeaa5fb87922b6f9c9239657a78df3b0a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__017__frontoorbital_labels.npz",
+      "bytes": 72970,
+      "sha256": "4aaa4c0a37dd59a40d024a066d650ba0983757f79dafe226f311a92051ef5a21"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__018__frontoorbital_labels.npz",
+      "bytes": 72528,
+      "sha256": "403b8133114de7be097378ff49c1399968f8ac136acb06926306c5caedc915bb"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__019__frontoorbital_labels.npz",
+      "bytes": 71896,
+      "sha256": "1e01fce36ef4bd631cf53b8f3bc2906445777c1159018ba1042953ea36b90d35"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__021__frontoorbital_labels.npz",
+      "bytes": 72905,
+      "sha256": "0331ceeb1a3e3dc5c94aaaee49cd6c2d6b863c68a090853db440037dd395d415"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__023__frontoorbital_labels.npz",
+      "bytes": 72431,
+      "sha256": "ec2feb37bd6e99808fe7dc11f875a8e780a368721b6f36af6e27ee17c9674765"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__024__frontoorbital_labels.npz",
+      "bytes": 69004,
+      "sha256": "ae23a806d6d54ae4415468638143cec24f73f7e1ebe0fbefae724a27fcf03554"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__025__frontoorbital_labels.npz",
+      "bytes": 72252,
+      "sha256": "e5d15d0ff8021653cbba12484fc7a0527c91b414b045b5d78a5b3ae9c12bfc1f"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__026__frontoorbital_labels.npz",
+      "bytes": 72641,
+      "sha256": "21581844e0ef5cade28e4da603903d3a8547f1df08761d9ad8c7ba786d32ff58"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__028__parietotemporal_labels.npz",
+      "bytes": 73707,
+      "sha256": "250584cd6218edc5b418f7031b14194367ac215fcd416dd7679f9e6d91e58ef2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__031__parietotemporal_labels.npz",
+      "bytes": 74509,
+      "sha256": "c0b9553533fa8d8dcc77671bbad4d07a03e70049e8f34476463fed3087a6f7f8"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__034__parietotemporal_labels.npz",
+      "bytes": 75155,
+      "sha256": "4c3011ec06dbd962cb10a046344ba8f8b8b3ad246a02a2570a013001b30dd78e"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__035__parietotemporal_labels.npz",
+      "bytes": 77920,
+      "sha256": "9cd24d8f80fd72a4a0829ab1dfc730610b33a5c3dfad5a3c4851ccf5a6a85bb2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__036__parietotemporal_labels.npz",
+      "bytes": 76136,
+      "sha256": "3536bd8230a422562db275ba5851de178d887046a201692431cd73c93e998540"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__038__parietotemporal_labels.npz",
+      "bytes": 72069,
+      "sha256": "6be9b9e9cd490aac6b71eadef292a43f7f17f76f36f9fbac3a463afc65c5ffa4"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__039__parietotemporal_labels.npz",
+      "bytes": 75786,
+      "sha256": "ff6f6c0689d44b91210455760cdc6aa87eaa309fe62ee02c500cd5ef26077abf"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__041__parietotemporal_labels.npz",
+      "bytes": 75927,
+      "sha256": "7df7868bb20acf789bad20a1d5476ef1419a1f2fc27207c77e12372534b536a1"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__042__random_1_labels.npz",
+      "bytes": 78500,
+      "sha256": "ea8da99a134e5ed68a52f440407822ec4e637c66dcbfc745845f43d09b4591b2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__045__random_1_labels.npz",
+      "bytes": 75667,
+      "sha256": "917112fccb79ce54af2b8afbb21a80d9612d24420e0b43a9f5c62c12b86eab0d"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__047__random_1_labels.npz",
+      "bytes": 76403,
+      "sha256": "5b96339b838ad81c7422cf7a947958a5cf1e161341f1a7ec736837ec48c1d8bf"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__049__random_1_labels.npz",
+      "bytes": 78691,
+      "sha256": "c1a9172f8240244ee47a1cc6308e52573ec448808f477c103a69f8ca96525baf"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__051__random_1_labels.npz",
+      "bytes": 77369,
+      "sha256": "e595df65691287e3859e36bc23486b9afd2a30489ba225d703f363abd07389c0"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__053__random_1_labels.npz",
+      "bytes": 76915,
+      "sha256": "5a3223cb8d4e3766ea07beb9bde1144f13808f315781cb8578998cdcd7c2cc95"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__055__random_1_labels.npz",
+      "bytes": 78994,
+      "sha256": "343441b97eff23e086c82a449f5f02966efac595b49082bb7bf61d8d6e7d4c59"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__056__random_1_labels.npz",
+      "bytes": 77647,
+      "sha256": "b5dfcc62b0c5921ebeca66a38fc366691b34591b6aecb8e165f579ed0ad729db"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__057__random_2_labels.npz",
+      "bytes": 77521,
+      "sha256": "1aae24daafc66c4abc32716ff3b8cee29a2b86274cf772789da1ee4440fed265"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__058__random_2_labels.npz",
+      "bytes": 75363,
+      "sha256": "c6f531f47f46e4fb6ad3249a6d5e1b0411d8a17f87b471b6e0cbc76cefff613e"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__061__random_2_labels.npz",
+      "bytes": 76271,
+      "sha256": "a442855ff6361838297b7981e2829b77327fccc792d0763fd892fdd17437543a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__063__random_2_labels.npz",
+      "bytes": 73593,
+      "sha256": "37754af2a52a81e0cc9d4d1c9c878975d7328e96fcb7eb35216a1a80bc9c2a2a"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__066__random_2_labels.npz",
+      "bytes": 76012,
+      "sha256": "a255898daf9e24462371ad422c228ad749b1f6ee101729f52f98bfe2e2f32629"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__067__random_2_labels.npz",
+      "bytes": 75794,
+      "sha256": "3fc477696e155ef940409012a7106b533c0e9852bd73a4a6eb7561752b1c1a1b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__071__random_2_labels.npz",
+      "bytes": 77293,
+      "sha256": "b620b2c4dfbb8aa59008d3502d518bcb52a0170a8b939c8b15d42aef86a82319"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__072__random_2_labels.npz",
+      "bytes": 77547,
+      "sha256": "e56bd137d8412b88c482c07581f407c2b1ae643f0f839a3721b8e80315fd534e"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_factory_v1.py",
+      "bytes": 14176,
+      "sha256": "fe5f7229aa40ba2b7e599c2bea32982f6bb33cf5f1db115b222a581c1d4af1c5"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_residual_v1.py",
+      "bytes": 3552,
+      "sha256": "2f3a86c5daf7ad00c01dc405b4a3b7011faae06f5766da3dcfe72d645b730404"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/bcsp_training_contract_01dt08_v3.py",
+      "bytes": 16531,
+      "sha256": "08a9af361ef0279cfccf27f9d094020501bfcc9859692ca64322d8dd4c7fd499"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_entry_v1.py",
+      "bytes": 4570,
+      "sha256": "7489645de3adaaf3c6a7e03f9eb79177e0b22810358975ae5d9230f0f2afdefd"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_seeded_parent_v1.py",
+      "bytes": 4461,
+      "sha256": "69bfbf311e6b22e5e09ce45927ac784abfb184a0fd4e6054dff3820a69fa5250"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_foldC_training_20261122_v1/bcsp_scq_prime_runtime_v1.py",
+      "bytes": 11729,
+      "sha256": "09973e15bfebe820f39bed550b809e814a4b14c022b22863946ad25f3c5dd292"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/__init__.py",
+      "bytes": 123,
+      "sha256": "d8a0921aeb90349a0659799a22ccf00ccd31707b226426ff4118eeb65ae0ada2"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/_ext.cpython-310-x86_64-linux-gnu.so",
+      "bytes": 301640,
+      "sha256": "e70d00108bacba4a905dc011f4b8c4868f06ec2d44d8e322148e2e452578fbb5"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/pointnet2_utils.py",
+      "bytes": 9943,
+      "sha256": "ec597d77b1215fbc87bdb452b8ce04b85eb0b816d5e39e7696fc792a2f61ea5b"
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/wheelhouse/pointnet2_ops-3.0.0-cp310-cp310-linux_x86_64.whl",
+      "bytes": 123291,
+      "sha256": "530496a0d1d5dea6151a466b7c0874632322223308a7016910fb1bfbaaaab1e5"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+      "bytes": 17331920,
+      "sha256": "01b4275dc374dcae51d245bda004daad6d7882d3f5de7f9852567bb7ab83180d"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d-1.6.2.post1.dist-info/METADATA",
+      "bytes": 1625,
+      "sha256": "3b4a001f4ad6f856465746601e4b0dda9b2d088bd8e81b6376e4a707fcf4ca7b"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d/__init__.py",
+      "bytes": 118,
+      "sha256": "af95401837aff56ae3749c2237eaff7df8c6a4328d7c5cc6a6731287ac27152c"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d/causal_conv1d_interface.py",
+      "bytes": 8850,
+      "sha256": "221f41aa963a8f84683d9c6b2b4bf448692feb963fefcd778fa1b4ed2688c859"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d_cuda.cpython-310-x86_64-linux-gnu.so",
+      "bytes": 166702752,
+      "sha256": "6ac9c334498773ee337503094d7b5aae4b0f38fa3ba8a0dcd81cca707f48a79a"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm-2.3.1.dist-info/METADATA",
+      "bytes": 25449,
+      "sha256": "de580cd29b3bf2c8d81240fad9255978be1835884b82ab8e84f17f4ba720effd"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/__init__.py",
+      "bytes": 264,
+      "sha256": "6d3fee6ff8e8ec4dcab0f7af6c7890ff81f3d9319707865f5a651239aee9ae0a"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/modules/mamba_simple.py",
+      "bytes": 11710,
+      "sha256": "a17e4c51b582dc0d4d690a649eba521cd0c1ee3dc8f0473a0967cdc9ec0874e3"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py",
+      "bytes": 20025,
+      "sha256": "543edd077f11c80cccd5c5e2f926420d9105fd238d9e8960e53660cfa234dce8"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/numpy-2.2.6.dist-info/METADATA",
+      "bytes": 62026,
+      "sha256": "22d648f53848429464ca643b40d73b49a920d47876fc77c395d4dca4e834904a"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/selective_scan_cuda.cpython-310-x86_64-linux-gnu.so",
+      "bytes": 526135264,
+      "sha256": "5e6a5bfabe7628720631568ec364426e6066da9a9a0946302ebe9fb86f4aa58c"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/timm-1.0.27.dist-info/METADATA",
+      "bytes": 40196,
+      "sha256": "b6ecaedbcaea5d0d5e431983c3df8e05113a51a2dad062e51dab0500ac6f2bb4"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/torch-2.4.1+cu118.dist-info/METADATA",
+      "bytes": 26707,
+      "sha256": "11606497a9792f0d040ad062064ee1c024dde8b10fc38bed361134d0b7ec429a"
+    },
+    {
+      "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/torch/version.py",
+      "bytes": 248,
+      "sha256": "b10649fd636e7404398d608b84a2cacc6645e3952f043b439d4c50c95a26a1b5"
+    }
+  ],
+  "model_seed": 2026112102,
+  "head_seed": 2026112402,
+  "counts": {
+    "full_forward": 20,
+    "native_FC_calls": 20,
+    "extra_FC_forward": 35,
+    "autograd_grad": 23,
+    "backward": 28,
+    "optimizer_step": 0
+  },
+  "lambda_values": {
+    "lambda_H": null,
+    "lambda_band": null
+  },
+  "loss_evaluations": {
+    "L0": 36,
+    "H": 12,
+    "B": 12,
+    "S": 12
+  },
+  "protocol": {
+    "schema": "bcsp-sbc-p1-calibration-preparation-scope-v1",
+    "status": "NOT_EXECUTABLE_AWAITING_DEDICATED_ENTRY_CPU_VALIDATION_AND_CURRENT_DEVICE_BINDING",
+    "execution_authorized": false,
+    "training_authorized": false,
+    "fixed_batches": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\P1_fixed40_batches_v1.json",
+      "bytes": 83191,
+      "sha256": "6b6eeb2e684e1080bbaf5ec25be74eae0571401d4b7fbfc35f33ac654f6a71cb"
+    },
+    "remaining_ledger": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\P1_remaining_call_ledger_v1.json",
+      "bytes": 23335,
+      "sha256": "04177af46ea357aa23c3ea7eac56d6f060f472468c0658e88a9a74f43df6292b"
+    },
+    "full315_freeze_audit": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0c_remaining300_preparation_v1\\post_collection_freeze_audit_v1\\formal_post_collection_freeze_receipt_v1.json",
+      "bytes": 3683,
+      "sha256": "dc881b5377ea5290595f959c81a034bde878363aa6863c88b9379ce37babaff8"
+    },
+    "previous_complete_request_sha256": "ca4191b6b92910377b489bcc86f117fa7c5d8a972e8af1ce7c0e9ef46fac0ff7",
+    "mother": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/ckpt-last.pth",
+      "bytes": 478859115,
+      "sha256": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048"
+    },
+    "construction": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v2/sbc_constructor_adapter_v1.py",
+      "bytes": 2718,
+      "sha256": "caa4acbecb1ced54289b32fe3a28ce9b5d36157941739593124b1007da044594"
+    },
+    "native_loader": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/oasg_sf_native_v2.py",
+      "bytes": 21010,
+      "sha256": "0d1f30ac43fb6b5002429100bafd54e117156f9a40989e153aaf3da4c7c9a3d5"
+    },
+    "loss_contract": {
+      "loss": "L0=CD_L1(Q,G)+CD_L1(P,G); retain frozen-Q constant numerically and in calibration denominator",
+      "loss_abs_max": 1e-06,
+      "gradient_max_abs": 1e-06,
+      "gradient_relative_L2_max": 0.0001,
+      "repeat_noise_cannot_expand_bounds": true,
+      "CPU_phi_abs_max": 1e-10,
+      "CPU_finite_difference_grad_max": 1e-05,
+      "Q_priority": "byte equality; if repeat nondeterminism observed, apply pre-frozen numeric geometry contract and report decisions",
+      "cache_native_max_abs": "<=max(1e-6 normalized,2*native_repeat_error), with1e-5 hard upper bound",
+      "no_sqrt_epsilon_or_backend_change": true,
+      "no_FP64_substitution_for_frozen_FP32_training_path": true
+    },
+    "calibration": {
+      "loss_core": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_isolated_cpu_v1\\bcsp_sbc_loss_v1.py",
+        "bytes": 8447,
+        "sha256": "31260f15cfa03e1936c6b2ae4135d0ac88a5d30dd64fa8bb8d265f97386d662e"
+      },
+      "H": "mean_b[(TopCeil10percent_E(d)+TopCeil10percent_J(d))/2]",
+      "B": "mean_b mean_all_G smoothstep_1_to3mm(s_D*d)",
+      "S": "mean_b[(mean_E_phi+mean_J_phi)/2]",
+      "lambda_H": "min(0.10,0.20/max(W/L0),0.25/max(norm(grad_FC W)/norm(grad_FC L0)))",
+      "lambda_band": "min(0.10,0.20/max over U,V of A/L0,0.25/max over U,V of norm(grad_FC A)/norm(grad_FC L0))",
+      "denominator_min_exclusive": 1e-12,
+      "max_weighted_loss_ratio": 0.2,
+      "max_weighted_FC_grad_ratio": 0.25,
+      "minimum_weighted_FC_grad_ratio": 0.02,
+      "minimum_effective_batches": 4,
+      "batches": 5,
+      "max_weighted_P_grad_ratio": 0.5,
+      "fixed_ratio_numerical_tolerance": 1e-06,
+      "zero_maximum_ratio_ceiling": "positive infinity; effectiveness gates still required",
+      "FC_and_P_gradients_in_same_call": true,
+      "grad_cosines_and_per_parameter_coverage_recorded": true,
+      "lambda_H_value": null,
+      "lambda_band_value": null,
+      "freeze_decimal_binary64_JSON_and_effective_FP32_values": true
+    },
+    "resource_and_timing": {
+      "resources_from_prior": {
+        "wall_seconds": 1800,
+        "monitor_interval_seconds": 2,
+        "smi_timeout_seconds": 8,
+        "rss_bytes": 8589934592,
+        "minimum_disk_bytes": 4294967296,
+        "output_bytes": 2147483648,
+        "torch_peak_bytes": 21474836480,
+        "device_used_MiB": 22000,
+        "idle_used_MiB": 256,
+        "minimum_start_free_MiB": 20480
+      },
+      "training_batch_size": 8,
+      "AMP": false,
+      "TF32": false,
+      "trainable_only": "decode_head,442976 parameters",
+      "whole_eval": true,
+      "frozen_upstream_buffers": true,
+      "timed_arms": [
+        "R",
+        "H",
+        "B",
+        "S"
+      ],
+      "warmups_per_arm": 2,
+      "measured_per_arm": 5,
+      "timing_batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "forward_loss_backward_only": true,
+      "optimizer_steps": 0,
+      "P50_ratio_max_vs_R": 1.25,
+      "peak_extra_bytes_vs_R_max": 536870912,
+      "absolute_torch_peak_bytes_max": 21474836480,
+      "minimum_free_reserve_bytes": 1073741824,
+      "numeric_peak_and_resource_logging_required": true,
+      "deployment_inference_timing_not_part_of_P1": true
+    },
+    "historical_identity_for_revalidation_only": {
+      "hostname": "shu-common-25721452-notebook-mt93wz-0",
+      "uid": 1000,
+      "gpu_uuid": "GPU-34a1b996-2bd7-88e6-9dca-164b718caea6",
+      "gpu_name": "NVIDIA GeForce RTX 4090 D",
+      "driver_version": "570.190",
+      "total_MiB": "24564",
+      "python_realpath": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+      "python_version": "3.10.20",
+      "torch_version": "2.4.1+cu118",
+      "numpy_version": "2.2.6",
+      "timm_version": "1.0.27",
+      "torch_cuda_version": "11.8"
+    },
+    "worker": null,
+    "launcher": null,
+    "final_request_sha256": null,
+    "holds": [
+      "Dedicated P1 graph/numeric/calibration/timing entry has not been implemented or verified.",
+      "Actual source/read bindings and current device/targets must be verified after implementation.",
+      "Three additional numeric autograd calls explicitly disclosed; final executable ledger must bind exactly23, not silently assume20.",
+      "No lambda, gradient or GPU-resource pass inferred from P0 support."
+    ],
+    "boundary": {
+      "GPU_execution": false,
+      "training": false,
+      "development": false,
+      "BNCal": false,
+      "retry": false,
+      "resume": false,
+      "parameter_updates": false,
+      "band_or_lambda_formula_search": false,
+      "case_reselection": false
+    },
+    "future_output_rule": "Use new isolated P1 install/control/output paths; preserve all P0 and failure evidence."
+  },
+  "evidence": {
+    "CPU": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\CPU_validation_v2\\receipt_v1.json",
+      "bytes": 2129,
+      "sha256": "188eb2724dab7577344cf6209da2748d9d4dc52d9a3d14c6a630e286dd51f847"
+    },
+    "full315_audit": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0c_remaining300_preparation_v1\\post_collection_freeze_audit_v1\\formal_post_collection_freeze_receipt_v1.json",
+      "bytes": 3683,
+      "sha256": "dc881b5377ea5290595f959c81a034bde878363aa6863c88b9379ce37babaff8"
+    }
+  },
+  "boundary": {
+    "new_full_model_forward": 20,
+    "optimizer_updates": 0,
+    "training": false,
+    "development": false,
+    "BNCal": false,
+    "automatic_retry": false,
+    "resume": false
+  }
+}

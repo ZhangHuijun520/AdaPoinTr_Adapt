@@ -1,0 +1,85 @@
+{
+  "groups": {
+    "cold_CPU_to_GPU": {
+      "N": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.049386655,
+        "P95_seconds": 0.0616801849,
+        "minimum_seconds": 0.04526166,
+        "maximum_seconds": 0.062639915,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199035904,
+        "resident_allocated_bytes_max": 199035904
+      },
+      "S": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.0498362205,
+        "P95_seconds": 0.062290463549999994,
+        "minimum_seconds": 0.045878341,
+        "maximum_seconds": 0.065046123,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199035904,
+        "resident_allocated_bytes_max": 199035904
+      }
+    },
+    "hot_GPU_input": {
+      "N": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.055239713499999996,
+        "P95_seconds": 0.06845660005,
+        "minimum_seconds": 0.044998189,
+        "maximum_seconds": 0.070652089,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199134208,
+        "resident_allocated_bytes_max": 199134208
+      },
+      "S": {
+        "samples": 30,
+        "cases": 10,
+        "P50_seconds": 0.056101785,
+        "P95_seconds": 0.0649996945,
+        "minimum_seconds": 0.04647447,
+        "maximum_seconds": 0.078165503,
+        "peak_allocated_bytes": 241177600,
+        "peak_reserved_bytes": 281018368,
+        "sampled_post_forward_SMI_used_MiB_max": 716,
+        "resident_allocated_bytes_min": 199134208,
+        "resident_allocated_bytes_max": 199134208
+      }
+    }
+  },
+  "threshold_checks": {
+    "cold_CPU_to_GPU": {
+      "P50_ratio": 1.0091029752875549,
+      "P50_ratio_max": 1.1,
+      "P50_pass": true,
+      "P95_ratio": 1.009894241578384,
+      "P95_ratio_max": 1.15,
+      "P95_pass": true,
+      "peak_allocated_extra_bytes": 0,
+      "peak_allocated_extra_bytes_max": 16777216,
+      "peak_pass": true
+    },
+    "hot_GPU_input": {
+      "P50_ratio": 1.0156060096148039,
+      "P50_ratio_max": 1.1,
+      "P50_pass": true,
+      "P95_ratio": 0.9495022313776157,
+      "P95_ratio_max": 1.15,
+      "P95_pass": true,
+      "peak_allocated_extra_bytes": 0,
+      "peak_allocated_extra_bytes_max": 16777216,
+      "peak_pass": true
+    }
+  },
+  "all_preregistered_timing_thresholds_pass": true
+}

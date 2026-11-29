@@ -1,0 +1,15 @@
+import os,socket
+assert (socket.gethostname(),os.getuid())==('shu-common-25721452-notebook-mt93wz-0',1000)
+import json,stat,hashlib
+from pathlib import Path
+rows=[{'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_foldC_training_20261122_v1/bcsp_scq_prime_runtime_v1.py', 'bytes': 11729, 'sha256': '09973e15bfebe820f39bed550b809e814a4b14c022b22863946ad25f3c5dd292', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/oasg_p2_worker_v1.py', 'bytes': 13035, 'sha256': '1622238a71861c842617733c9d5e1c47a1bb22b02491f0e0a48369997d651dfb', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/evidence/frozen_scope_v3.json', 'bytes': 23220, 'sha256': 'c6edb9bfcf833d2abf98eb18749d03b49a490579d79475e4823750df6a8311e6', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_training_foldc_8192_seed0_v1/static_training_config_v1.json', 'bytes': 2024, 'sha256': '86dbbb7b216a932209abd446bdd28408ad5327433834336f2584b087c1b35647', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/ckpt-last.pth', 'bytes': 478859115, 'sha256': '90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048', 'kind': 'reused'}];out=[]
+for r in rows:
+ p=Path(r['path']);assert not any(x.is_symlink() for x in (p,*p.parents))
+ s=p.lstat();assert stat.S_ISREG(s.st_mode) and s.st_size==r['bytes'],str(p)
+ if r['kind'] in ('installed','control'):assert s.st_uid==1000 and s.st_nlink==1
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for b in iter(lambda:f.read(1048576),b''):h.update(b)
+ assert h.hexdigest()==r['sha256'],str(p)
+ out.append(dict(r,actual_sha256=h.hexdigest()))
+print(json.dumps(out))

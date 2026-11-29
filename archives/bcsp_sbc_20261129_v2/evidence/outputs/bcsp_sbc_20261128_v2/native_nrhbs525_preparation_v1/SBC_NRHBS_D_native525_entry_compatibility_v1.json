@@ -1,0 +1,34 @@
+{
+  "status": "SBC_NATIVE525_MINIMAL_ENTRY_ADAPTATION_REQUIRED",
+  "architecture_compatible": true,
+  "current_existing_entry": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\native_rtj315_preparation_v1\\ejtc_native_rtj315_v2.py",
+    "bytes": 18573,
+    "sha256": "cce983c9def39c12db21afa2cf692de6f5f27ff79aa11f4ef5f5a6b7f2e9f454"
+  },
+  "existing_launcher": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\native_rtj315_preparation_v1\\launch_ejtc_native315_v1.py",
+    "bytes": 6293,
+    "sha256": "9c5fc2dfe5c6cef1f22930576efae6b6614b2f1c87e1f481791d5b39a977f06b"
+  },
+  "reusable": [
+    "Frozen native prepare_models and SBC original constructor adapter",
+    "Original full Native OASG/LQI/model forward and FC parent-major geometry",
+    "Partial-only NPZ access,strict state loading,state/RNG evidence,and archive conventions"
+  ],
+  "incompatible": [
+    "Existing EJTC entry/launcher enforce R/T/J,315calls and2026112801/03 seeds; SBC requires N/R/H/B/S,525calls,donor2026112102 and head2026112402.",
+    "Existing EJTC checkpoint guard requires epoch99/3900-step scq_prime metadata; four SBC checkpoints are full base_model snapshots at epoch19/780FCsteps with request/arm/count fingerprints.",
+    "Native525 needs actual consumed FC-input fingerprint and its256x384 layout; previous EJTC payload has no FC input fingerprint.",
+    "Native N is original OASG_A_D donor,not R_D; all four trained arms must retain every non-FC tensor/buffer exactly."
+  ],
+  "minimum_implementation": [
+    "Isolated SBC five-arm prediction entry and necessary single-attempt launcher adaptation; no model/scientific-source changes.",
+    "Targeted CPU checks for actual constructor/strict load paths,wrong N/arm/fold/checkpoint metadata,non-FC substitution,input GT access rejection,525 ordered call budget,and actual FC input hook identity.",
+    "Bind five checkpoint hashes/four formal audits/complete matrix and105 frozen D-only input paths,then CPU/P3 and final implementation-hash request freeze."
+  ],
+  "GPU_preflight_repeat_required": false,
+  "final_executable_request_possible_before_adapter": false,
+  "model_calls": 0,
+  "execution_authorized": false
+}

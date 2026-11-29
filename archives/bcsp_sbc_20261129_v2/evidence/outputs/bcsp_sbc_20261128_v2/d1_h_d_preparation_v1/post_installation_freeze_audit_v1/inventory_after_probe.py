@@ -1,0 +1,24 @@
+import os,socket
+assert (socket.gethostname(),os.getuid())==('shu-common-25721452-notebook-mt93wz-0',1000)
+import json,hashlib,stat
+from pathlib import Path
+def clean(p):
+ p=Path(p);assert p.is_absolute() and '..' not in p.parts and not any(x.is_symlink() for x in (p,*p.parents));return p
+def exact(r):
+ p=clean(r['path']);s=p.lstat();assert stat.S_ISREG(s.st_mode) and s.st_size==r['bytes'],str(p)
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for b in iter(lambda:f.read(1048576),b''):h.update(b)
+ assert h.hexdigest()==r['sha256'],str(p)
+ return dict(r,uid=s.st_uid,nlink=s.st_nlink,mode=stat.S_IMODE(s.st_mode),mtime_ns=s.st_mtime_ns)
+root=clean('/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_H_D_FC780_20261128_v1');p=clean(root/'SBC_H_D_FC780_execution_request_mt93wz_v1.json');s=p.lstat();assert stat.S_ISREG(s.st_mode) and s.st_size==407964
+b=p.read_bytes();assert hashlib.sha256(b).hexdigest()=='038a579bf09b1d5d04f4141fb8aad41f10258545afd6d3755664e7f12f682056';q=json.loads(b)
+st=root.lstat();assert stat.S_ISDIR(st.st_mode) and st.st_uid==1000
+files=[q['bindings'][k] for k in ('worker','R_credential')]+[dict(path=q['control_paths'][0],bytes=len(b),sha256=hashlib.sha256(b).hexdigest())]
+assert len(files)==len({r['path'] for r in files})==3
+assert sorted(str(p) for p in root.iterdir())==sorted(r['path'] for r in files)
+observed=[exact(r) for r in files];assert all(r['uid']==1000 and r['nlink']==1 and r['mode']==420 for r in observed)
+absent=q['control_paths'][1:]+[q['output']]
+for x in absent:assert not os.path.lexists(clean(x))
+assert q['status']=='AWAITING_EXPLICIT_USER_AUTHORIZATION' and not q['execution_authorized']
+print(json.dumps(dict(root=str(root),root_uid=st.st_uid,root_mode=stat.S_IMODE(st.st_mode),root_mtime_ns=st.st_mtime_ns,files=observed,subdirectories=[],absent=absent)))

@@ -1,0 +1,52 @@
+{
+  "status": "C1_PILOT15_TARGETED_CPU_CONTRACT_PASS_NOT_CUDA_OR_SUPPORT_PASS",
+  "checks": [
+    {
+      "check": "P01_exact_pilot15_C_contract_authorization",
+      "status": "PASS",
+      "detail": "C identity,15full+15replay and separate hash guards"
+    },
+    {
+      "check": "P02_actual_C15_worker_run_and_cache_state",
+      "status": "PASS",
+      "detail": {
+        "toy_full_dispatches": 15,
+        "toy_FC_replay_budget": 15,
+        "real_model_calls": 0,
+        "actual_C_builder_seed_forwarded": true
+      }
+    },
+    {
+      "check": "P03_no_training_and_monitor_freeze_order",
+      "status": "PASS",
+      "detail": true
+    }
+  ],
+  "passed": 3,
+  "sources": {
+    "sbc_C_constructor_adapter_v1.py": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\sbc_C_constructor_adapter_v1.py",
+      "bytes": 2770,
+      "sha256": "c4b7f4bc9d9602a7633f70293d86b44984e95609a52997a8609d2795adebdff3"
+    },
+    "sbc_C_pilot15_entry_v1.py": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\sbc_C_pilot15_entry_v1.py",
+      "bytes": 10037,
+      "sha256": "49a51655b50f64cc07d6f8c517f56647174fc7463fb6ef23bae9bb07c3f53f85"
+    }
+  },
+  "test": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\verify_C_pilot15_cpu_v1.py",
+    "bytes": 6628,
+    "sha256": "1f5067d7702ecd60e919106eb46f7501a3fb2140327bc3ee83c9c17aedb29465"
+  },
+  "real_model_calls": 0,
+  "real_checkpoint_loads": 0,
+  "CUDA_initialized": false,
+  "training_steps": 0,
+  "server_operations": 0,
+  "limitations": [
+    "Toy CPU model and explicit checkpoint/CUDA replacement; trueCUDA and real C support remain untested",
+    "Actual frozen FC observer and real registered seed constructor are tested in separate CPU evidence; no real model was instantiated"
+  ]
+}

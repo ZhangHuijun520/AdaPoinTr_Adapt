@@ -1,0 +1,6 @@
+{
+  "status": "FAILED_STOP_NO_RETRY",
+  "request_sha256": "84a5e35eeb6a2b9f6bd747b224a5c714306650c0ee3e781ce36e7bef63d3707c",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py\", line 126, in main\n    sys.path.insert(0,q['parent']['site_packages']);result=run(q,support,out,emit,sample);result.update(request_sha256=a.request_sha256,seconds=time.monotonic()-begun)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py\", line 93, in run\n    result=core.run(torch,np,model,donor,fc,loss,bridge,lock['batches'],ledger,data,capture,original,Ops(),emit,checked_sample)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_core_v1.py\", line 105, in run\n    coefficients=loss.freeze_lambdas(rows)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py\", line 178, in freeze_lambdas\n    require(max(lam * v[0] for v in ratios[a]) <= .20 + 1e-12\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py\", line 18, in require\n    raise ValueError(message)\nValueError: weighted loss/gradient ceiling failed\n",
+  "seconds": 26.824790380895138
+}

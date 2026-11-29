@@ -1,0 +1,176 @@
+{
+  "output_exists": true,
+  "formal_audit": false,
+  "failure.json": {
+    "status": "FAILED_STOP_NO_RETRY",
+    "request_sha256": "84a5e35eeb6a2b9f6bd747b224a5c714306650c0ee3e781ce36e7bef63d3707c",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py\", line 126, in main\n    sys.path.insert(0,q['parent']['site_packages']);result=run(q,support,out,emit,sample);result.update(request_sha256=a.request_sha256,seconds=time.monotonic()-begun)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py\", line 93, in run\n    result=core.run(torch,np,model,donor,fc,loss,bridge,lock['batches'],ledger,data,capture,original,Ops(),emit,checked_sample)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_core_v1.py\", line 105, in run\n    coefficients=loss.freeze_lambdas(rows)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py\", line 178, in freeze_lambdas\n    require(max(lam * v[0] for v in ratios[a]) <= .20 + 1e-12\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py\", line 18, in require\n    raise ValueError(message)\nValueError: weighted loss/gradient ceiling failed\n",
+    "seconds": 26.824790380895138
+  },
+  "last_call_counts": {
+    "full_forward": 20,
+    "native_FC_calls": 20,
+    "extra_FC_forward": 7,
+    "autograd_grad": 23,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "event_counts": {
+    "resource": 37,
+    "call": 70,
+    "calibration_batch": 5,
+    "failure": 1
+  },
+  "last_events": [
+    {
+      "event": "calibration_batch",
+      "record": {
+        "L0": 0.03754573315382004,
+        "coarse_cd": 0.024185780435800552,
+        "dense_cd": 0.013359954580664635,
+        "batch_index": 4,
+        "batch": [
+          "train__039__parietotemporal",
+          "train__055__random_1",
+          "train__071__random_2",
+          "train__013__bilateral",
+          "train__026__frontoorbital",
+          "train__041__parietotemporal",
+          "train__056__random_1",
+          "train__072__random_2"
+        ],
+        "L0_gradient": {
+          "grad_FC": 0.0734033695744494,
+          "grad_P": 0.0042474997643184255,
+          "parameters": {
+            "decode_head.layer.fc1.weight": {
+              "norm": 0.02763062455268111,
+              "nonzero": 393216,
+              "numel": 393216
+            },
+            "decode_head.layer.fc1.bias": {
+              "norm": 0.0019687116738500636,
+              "nonzero": 512,
+              "numel": 512
+            },
+            "decode_head.layer.fc2.weight": {
+              "norm": 0.06530836334489198,
+              "nonzero": 49152,
+              "numel": 49152
+            },
+            "decode_head.layer.fc2.bias": {
+              "norm": 0.01885590367149755,
+              "nonzero": 96,
+              "numel": 96
+            }
+          }
+        },
+        "H": {
+          "grad_FC": 0.35063198934223033,
+          "grad_P": 0.04746088920824136,
+          "parameters": {
+            "decode_head.layer.fc1.weight": {
+              "norm": 0.1253708012337685,
+              "nonzero": 393216,
+              "numel": 393216
+            },
+            "decode_head.layer.fc1.bias": {
+              "norm": 0.008669682648422989,
+              "nonzero": 512,
+              "numel": 512
+            },
+            "decode_head.layer.fc2.weight": {
+              "norm": 0.3142360194864792,
+              "nonzero": 49152,
+              "numel": 49152
+            },
+            "decode_head.layer.fc2.bias": {
+              "norm": 0.09168159470777938,
+              "nonzero": 96,
+              "numel": 96
+            }
+          },
+          "value": 0.02972482331097126,
+          "cos_FC_to_L0": 0.4338980341768318,
+          "cos_P_to_L0": 0.3949715723903432
+        },
+        "B": {
+          "grad_FC": 4.040090811034782,
+          "grad_P": 0.33615990282493374,
+          "parameters": {
+            "decode_head.layer.fc1.weight": {
+              "norm": 1.363625490003189,
+              "nonzero": 393216,
+              "numel": 393216
+            },
+            "decode_head.layer.fc1.bias": {
+              "norm": 0.09703997526258518,
+              "nonzero": 512,
+              "numel": 512
+            },
+            "decode_head.layer.fc2.weight": {
+              "norm": 3.652097298424432,
+              "nonzero": 49152,
+              "numel": 49152
+            },
+            "decode_head.layer.fc2.bias": {
+              "norm": 1.0562328580683513,
+              "nonzero": 96,
+              "numel": 96
+            }
+          },
+          "value": 0.25854653120040894,
+          "cos_FC_to_L0": 0.7379561055386769,
+          "cos_P_to_L0": 0.6849668504753729
+        },
+        "S": {
+          "grad_FC": 3.797730234363311,
+          "grad_P": 0.5326334497829716,
+          "parameters": {
+            "decode_head.layer.fc1.weight": {
+              "norm": 1.4099832686145537,
+              "nonzero": 393216,
+              "numel": 393216
+            },
+            "decode_head.layer.fc1.bias": {
+              "norm": 0.09747253210411365,
+              "nonzero": 512,
+              "numel": 512
+            },
+            "decode_head.layer.fc2.weight": {
+              "norm": 3.3849198776806353,
+              "nonzero": 49152,
+              "numel": 49152
+            },
+            "decode_head.layer.fc2.bias": {
+              "norm": 0.9836252550600524,
+              "nonzero": 96,
+              "numel": 96
+            }
+          },
+          "value": 0.3163541555404663,
+          "cos_FC_to_L0": 0.6508862221677492,
+          "cos_P_to_L0": 0.48963410107197974
+        },
+        "grad_L0_FC": 0.0734033695744494,
+        "grad_L0_P": 0.0042474997643184255
+      }
+    },
+    {
+      "event": "resource",
+      "torch_peak_allocated_bytes": 11008427008,
+      "used_MiB": 12146,
+      "free_MiB": 11946,
+      "rss_bytes": 1533333504,
+      "disk_free_bytes": 22487760896,
+      "output_bytes": 31794
+    },
+    {
+      "event": "failure",
+      "status": "FAILED_STOP_NO_RETRY",
+      "request_sha256": "84a5e35eeb6a2b9f6bd747b224a5c714306650c0ee3e781ce36e7bef63d3707c",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py\", line 126, in main\n    sys.path.insert(0,q['parent']['site_packages']);result=run(q,support,out,emit,sample);result.update(request_sha256=a.request_sha256,seconds=time.monotonic()-begun)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py\", line 93, in run\n    result=core.run(torch,np,model,donor,fc,loss,bridge,lock['batches'],ledger,data,capture,original,Ops(),emit,checked_sample)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_core_v1.py\", line 105, in run\n    coefficients=loss.freeze_lambdas(rows)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py\", line 178, in freeze_lambdas\n    require(max(lam * v[0] for v in ratios[a]) <= .20 + 1e-12\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py\", line 18, in require\n    raise ValueError(message)\nValueError: weighted loss/gradient ceiling failed\n",
+      "seconds": 26.824790380895138
+    }
+  ]
+}

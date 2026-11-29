@@ -1,0 +1,36 @@
+{
+  "status": "EXACT_SEED_GUARD_REWRITE_INCOMPATIBILITY_IDENTIFIED",
+  "constructor_requested_seed": 2026112102,
+  "head_seed": 2026112402,
+  "variant": "M0",
+  "original_seeded_parent_allowed": [
+    2026112101,
+    2026112102
+  ],
+  "RBSS_specific_rewritten_allowed": [
+    2026112701,
+    2026112801
+  ],
+  "cause": "Reused RBSS diagnostic seed_builder rewrites the original allowed tuple to RBSS INITIALIZATIONS; requested donor seed is then rejected.",
+  "variant_is_correct": true,
+  "original_seed_is_registered": true,
+  "checkpoint_corruption_evidence": false,
+  "mechanism": "AST-only source inspection plus frozen remote source hashes and actual failure traceback; no constructor/model call.",
+  "sources": [
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\scq_prime_entry_20261121_v1\\bcsp_scq_prime_seeded_parent_v1.py",
+      "sha256": "69bfbf311e6b22e5e09ce45927ac784abfb184a0fd4e6054dff3820a69fa5250"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_rbss_20261126_v2\\p0b_prefix16_v1\\rbss_prefix16_v1.py",
+      "sha256": "1541ed8b285a8088afc0dd9c0f9b40ca0245bf5fdca3ce4674bd2ad6b18469ad"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\seed2_training_v1\\bcsp_oasg_entry_seed2_v1.py",
+      "sha256": "ef64b942396ab7ba52b3cd7aa4ab41e2b0f77dceda3a6832cd086b4312f3c15f"
+    }
+  ],
+  "test_gap": "Previous complete-run CPU fixture replaced prefix.build_model with a fake builder; it did not exercise the real seed_builder transformation.",
+  "proposed_limited_revision": "Use an isolated SBC constructor adapter honoring the original registered donor seed; retain model topology and strict final checkpoint loading. Do not alter historical RBSS or original parent sources.",
+  "not_authorized_or_implemented": "No revision, regression, new request or rerun in this audit."
+}

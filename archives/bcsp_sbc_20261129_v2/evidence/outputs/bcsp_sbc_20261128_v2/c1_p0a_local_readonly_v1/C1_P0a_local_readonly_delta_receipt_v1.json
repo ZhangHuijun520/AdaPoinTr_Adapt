@@ -1,0 +1,58 @@
+{
+  "status": "C1_LOCAL_READONLY_DELTA_COMPLETE_PRETRAINING_NOT_READY",
+  "timestamp": "2026-11-29T14:32:52.602295+08:00",
+  "eligibility": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\deployment_gate_decision_v1.json",
+    "bytes": 6377,
+    "sha256": "e2a9e7c60d9892afb98d64d43599d9a2019c055612eced8c561c8c8acdab729b"
+  },
+  "original_plan": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\BCSP-SBC_阶段隔离分区带域覆盖监督_正式实验计划_2026-11-28_v2.md",
+    "bytes": 61115,
+    "sha256": "1ef1cfc23a49d5ef2438af0c3d1814826c6d6c16cbe5f782dde90d8bdd36fd02"
+  },
+  "mother_metadata": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_p0a_local_readonly_v1\\C1_mother_metadata_v1.json",
+    "bytes": 52843,
+    "sha256": "90e2afac4f32dde8cd5c5d6b23be31ad4881af0b429feaefd33e3009b1a065ae"
+  },
+  "mother_sha256": "d75ea771d69b05484917f2464c1e3785f79efefdafe80f9b4cf56c008f8a6022",
+  "fold": "C",
+  "train_cases": 315,
+  "train_sources": 63,
+  "dev_cases": 105,
+  "dev_sources": 21,
+  "C_D_training_overlap": 210,
+  "C_D_dev_overlap": 0,
+  "all315_input_target_rows_verified": true,
+  "known_label_bindings_verified": 210,
+  "remaining_cases_without_verified_C_label_bindings": 105,
+  "independent_C315_raw_label_replay_completed": false,
+  "raw_dependencies_exist": 693,
+  "raw_dependency_hashes_rechecked": false,
+  "C_mother_specific_frozen_caches_verified": 0,
+  "required_C_mother_specific_caches": 315,
+  "source_bindings_verified": 13,
+  "actual_L0": "CD_L1(Q,G)+CD_L1(P,G)",
+  "formula_lambda_and_gate_changes": false,
+  "common_contract_requirements": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_p0a_local_readonly_v1\\C1_four_arm_common_contract_requirements_v1.json",
+    "bytes": 12151,
+    "sha256": "08d31439872842a0b81b90ea4942f4f525a4d4c6444345ed4abfbb1f9020c1b6"
+  },
+  "initial_RNG_order_C_ID_bindings_materialized": false,
+  "server_operations": 0,
+  "model_constructed": false,
+  "model_forward_calls": 0,
+  "CUDA_initialized": false,
+  "labels_created": 0,
+  "training_started": false,
+  "open_items": [
+    "Independently replay C315 labels including105 cases absent from authoritative D-label manifest; no approximate labeling or case removal",
+    "Minimal C-registered-seed constructor/capture adapter and artificial CPU validation; existing D-only adapter cannot be used unchanged",
+    "Collect and freeze315 H/Q/P0 caches using exact C mother, verify actual FC consumer, original loss and support/TV on C data; no D-mother cache reuse",
+    "Establish one C-specific shared initial/RNG and bind common20x315 index permutations to C IDs; retain existing lambda values without retuning",
+    "Before GPU execution separately verify current device, full dependency/data identities, targets and whole-matrix resource/time availability"
+  ],
+  "limitation": "Local preparation only.63-source training overlap and disjoint21-source development partitions do not make these previously exposed development folds an unseen test; no efficacy inferred."
+}

@@ -1,0 +1,4954 @@
+{
+  "status": "FOLD_C_NATIVE525_SCOPE_V2_INPUT_PATH_ONLY_CORRECTED_PENDING_READINESS",
+  "fold": "C",
+  "arms": [
+    "N",
+    "R",
+    "H",
+    "B",
+    "S"
+  ],
+  "cases_per_arm": 105,
+  "sources": 21,
+  "input_points": 8192,
+  "output_points": 8192,
+  "coarse_points": 256,
+  "children": 32,
+  "batch_size": 1,
+  "eval": true,
+  "FP32": true,
+  "AMP": false,
+  "TF32": false,
+  "donor_seed": 2026112101,
+  "head_seed": 2026112402,
+  "refinement_seed": 2026112807,
+  "counts": {
+    "forward": 525,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_steps": 0,
+    "BNCal": 0,
+    "warmup": 0,
+    "TTA": 0,
+    "scoring": 0,
+    "extra_FC_replay": 0
+  },
+  "full_state_map_sha256": {
+    "R": "81f821a3259a2311468de4877582120b70d2a35804b476c18454b0025eaf3a30",
+    "H": "b28de40e8711dca0dfae93232409052da6c07381b80588d17b40204c4522e09d",
+    "B": "9398bdd955392a36dcddd9df761ac8c3208bd1b084b68fa5c5b2a7070b84b98c",
+    "S": "1692829d2db0f698113f7ad455f015a87a3aff1cf76a1e8110fb3e26c27ae2b6",
+    "N": "4db503015f9bfba1c3ea77c4ceff2b2b77c82cc68efd0abf9e69640e00d39f79"
+  },
+  "training_audits": {
+    "R": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+      "bytes": 3106,
+      "sha256": "1da85cc98a3977b8aef822d11a9a2c375b6dfa98e19c348ea2f29cb8fa31c2fe"
+    },
+    "H": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_h_c_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+      "bytes": 3431,
+      "sha256": "d1b7331223d2b00ad65c94b82160c2d54e5306062c00179f0f2faa4242e2e75e"
+    },
+    "B": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_b_c_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+      "bytes": 3436,
+      "sha256": "aad2a13218372a70aa31202609d54e12e1427b6345c0dfbdc108ec0f7cb438db"
+    },
+    "S": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_s_c_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+      "bytes": 3438,
+      "sha256": "bf2426af415fc908aa2cbfe8fff29260708ac13c84a2c079fec4d1ba7b1b12fc"
+    }
+  },
+  "training_matrix": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_native_nrhbs525_preparation_v1\\C1_four_arm_training_matrix_freeze_receipt_v1.json",
+    "bytes": 4526,
+    "sha256": "518bb231973b1b645f89dce72b493c97ee19cdd545907db3e2d98193c5a928db"
+  },
+  "training_counts": {
+    "R": {
+      "full_forward": 0,
+      "FC_forward": 780,
+      "loss": 780,
+      "backward": 780,
+      "optimizer_step": 780,
+      "autograd_grad": 0,
+      "exposures": 6240,
+      "dropped_positions": 60
+    },
+    "H": {
+      "full_forward": 0,
+      "FC_forward": 780,
+      "loss": 780,
+      "backward": 780,
+      "optimizer_step": 780,
+      "autograd_grad": 10,
+      "exposures": 6240,
+      "dropped_positions": 60
+    },
+    "B": {
+      "full_forward": 0,
+      "FC_forward": 780,
+      "loss": 780,
+      "backward": 780,
+      "optimizer_step": 780,
+      "autograd_grad": 10,
+      "exposures": 6240,
+      "dropped_positions": 60
+    },
+    "S": {
+      "full_forward": 0,
+      "FC_forward": 780,
+      "loss": 780,
+      "backward": 780,
+      "optimizer_step": 780,
+      "autograd_grad": 10,
+      "exposures": 6240,
+      "dropped_positions": 60
+    }
+  },
+  "training_request_sha256": {
+    "R": "81a33d64b94d9315adb3c15673e853d8a15b187a74d35a50778f17049c0a0369",
+    "H": "8a8006c1ebf34d281e8cb58e44601278df2b3d75c733147f2c7b64849367ce55",
+    "B": "97ac6912cf17b06a2d18139832218b1141f83b5821fbe5a8cc76fa4a302bf27d",
+    "S": "8e226e23583bfbe7272cd4a8676de9efccea0717e5154b968dc9ffecf5e3ad4a"
+  },
+  "checkpoints": {
+    "N": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_C_seed2026112101_a7jkrj_v1/ckpt-last.pth",
+      "bytes": 478859115,
+      "sha256": "d75ea771d69b05484917f2464c1e3785f79efefdafe80f9b4cf56c008f8a6022"
+    },
+    "R": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_R_C_FC780_vtsubp_v1/ckpt-last.pth",
+      "bytes": 163416154,
+      "sha256": "5bc30af01f60a3c30ada8571732dfe9a44d375930c54125b2556294439de8a61"
+    },
+    "H": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_H_C_FC780_vtsubp_v1/ckpt-last.pth",
+      "bytes": 163416154,
+      "sha256": "34c2bbcb18cdcaedbba634b511240ca02860bb36c59f901567e6ecf485ec255c"
+    },
+    "B": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_B_C_FC780_vtsubp_v1/ckpt-last.pth",
+      "bytes": 163416154,
+      "sha256": "b3663e696734b53a35d9bb79365e60769b27c2865dfaeb9cba536fad2ef9618b"
+    },
+    "S": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_S_C_FC780_vtsubp_v1/ckpt-last.pth",
+      "bytes": 163416154,
+      "sha256": "77188ad23d489c5c919b1140ec761d1211f925945615174362ae9ec9096304da"
+    }
+  },
+  "case_ids": [
+    "train__001__bilateral",
+    "train__001__frontoorbital",
+    "train__001__parietotemporal",
+    "train__001__random_1",
+    "train__001__random_2",
+    "train__003__bilateral",
+    "train__003__frontoorbital",
+    "train__003__parietotemporal",
+    "train__003__random_1",
+    "train__003__random_2",
+    "train__012__bilateral",
+    "train__012__frontoorbital",
+    "train__012__parietotemporal",
+    "train__012__random_1",
+    "train__012__random_2",
+    "train__013__bilateral",
+    "train__013__frontoorbital",
+    "train__013__parietotemporal",
+    "train__013__random_1",
+    "train__013__random_2",
+    "train__025__bilateral",
+    "train__025__frontoorbital",
+    "train__025__parietotemporal",
+    "train__025__random_1",
+    "train__025__random_2",
+    "train__026__bilateral",
+    "train__026__frontoorbital",
+    "train__026__parietotemporal",
+    "train__026__random_1",
+    "train__026__random_2",
+    "train__036__bilateral",
+    "train__036__frontoorbital",
+    "train__036__parietotemporal",
+    "train__036__random_1",
+    "train__036__random_2",
+    "train__038__bilateral",
+    "train__038__frontoorbital",
+    "train__038__parietotemporal",
+    "train__038__random_1",
+    "train__038__random_2",
+    "train__041__bilateral",
+    "train__041__frontoorbital",
+    "train__041__parietotemporal",
+    "train__041__random_1",
+    "train__041__random_2",
+    "train__042__bilateral",
+    "train__042__frontoorbital",
+    "train__042__parietotemporal",
+    "train__042__random_1",
+    "train__042__random_2",
+    "train__047__bilateral",
+    "train__047__frontoorbital",
+    "train__047__parietotemporal",
+    "train__047__random_1",
+    "train__047__random_2",
+    "train__051__bilateral",
+    "train__051__frontoorbital",
+    "train__051__parietotemporal",
+    "train__051__random_1",
+    "train__051__random_2",
+    "train__053__bilateral",
+    "train__053__frontoorbital",
+    "train__053__parietotemporal",
+    "train__053__random_1",
+    "train__053__random_2",
+    "train__061__bilateral",
+    "train__061__frontoorbital",
+    "train__061__parietotemporal",
+    "train__061__random_1",
+    "train__061__random_2",
+    "train__066__bilateral",
+    "train__066__frontoorbital",
+    "train__066__parietotemporal",
+    "train__066__random_1",
+    "train__066__random_2",
+    "train__072__bilateral",
+    "train__072__frontoorbital",
+    "train__072__parietotemporal",
+    "train__072__random_1",
+    "train__072__random_2",
+    "train__076__bilateral",
+    "train__076__frontoorbital",
+    "train__076__parietotemporal",
+    "train__076__random_1",
+    "train__076__random_2",
+    "train__081__bilateral",
+    "train__081__frontoorbital",
+    "train__081__parietotemporal",
+    "train__081__random_1",
+    "train__081__random_2",
+    "train__094__bilateral",
+    "train__094__frontoorbital",
+    "train__094__parietotemporal",
+    "train__094__random_1",
+    "train__094__random_2",
+    "train__105__bilateral",
+    "train__105__frontoorbital",
+    "train__105__parietotemporal",
+    "train__105__random_1",
+    "train__105__random_2",
+    "train__107__bilateral",
+    "train__107__frontoorbital",
+    "train__107__parietotemporal",
+    "train__107__random_1",
+    "train__107__random_2"
+  ],
+  "inputs": [
+    {
+      "case_id": "train__001__bilateral",
+      "source_id": "train:001",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__bilateral_8192.npz",
+        "bytes": 157079,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "25bc9831751d053d65baff74d89f9236582673c1b32f4c559e3c5dcffd39acc2",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__001__frontoorbital",
+      "source_id": "train:001",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__frontoorbital_8192.npz",
+        "bytes": 156660,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "1955734942bb4df985b170fe6c228c2117abe162123cb5d4a9626864bffdb616",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__001__parietotemporal",
+      "source_id": "train:001",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__parietotemporal_8192.npz",
+        "bytes": 157321,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "a6b5ad1cb9ef4ab13fb579d4507c58babf9c59b533fd5c08040ef7372439a384",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__001__random_1",
+      "source_id": "train:001",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__random_1_8192.npz",
+        "bytes": 157859,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "d05dff072a86893c26fa694621fbd088e99a0566c7b01c92569c0950ac4b5db8",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__001__random_2",
+      "source_id": "train:001",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__random_2_8192.npz",
+        "bytes": 157822,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "483685a5c4ce02d61889e1b2425826901f1770eeb8f6b7b422ec3b46a9c4b8dc",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__003__bilateral",
+      "source_id": "train:003",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__bilateral_8192.npz",
+        "bytes": 155825,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "9dbab0942c1b82706bcfc1b3fabc344bebfad5e8a1102b37799f3e1e5bad04cc",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__003__frontoorbital",
+      "source_id": "train:003",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__frontoorbital_8192.npz",
+        "bytes": 153120,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "bd3b6c8456eef08984bcfc42888a9d453396652f298ed1daecbb3bc6f4366de1",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__003__parietotemporal",
+      "source_id": "train:003",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__parietotemporal_8192.npz",
+        "bytes": 156543,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "fca3a48461a2786d3890e60a2f6be283dbd62ea9bb83421ef5b92273d72c441b",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__003__random_1",
+      "source_id": "train:003",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__random_1_8192.npz",
+        "bytes": 156273,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "34d7b7302694b6b5456875df0726ba99cec8095f9119bc5b69e265dfb634e872",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__003__random_2",
+      "source_id": "train:003",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__random_2_8192.npz",
+        "bytes": 157944,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "5889010602bb3140999ed194e868e9d770b4db8a172aa0a3cca020509316393f",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__012__bilateral",
+      "source_id": "train:012",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__bilateral_8192.npz",
+        "bytes": 156796,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "7041b53e0201fd007f83ffee2e34522a5b706785f1dcb0a76d75e5cdd864cd08",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__012__frontoorbital",
+      "source_id": "train:012",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__frontoorbital_8192.npz",
+        "bytes": 155362,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "0b898883fcfc76655a1680b18d2935848e1b6caf02576786cd6d2dd8905158ba",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__012__parietotemporal",
+      "source_id": "train:012",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__parietotemporal_8192.npz",
+        "bytes": 156038,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4ed4a6a52fad76db3ca60e7a4642391e4a7bd780efb8ab9672772a1ef2f6e7f6",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__012__random_1",
+      "source_id": "train:012",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__random_1_8192.npz",
+        "bytes": 156462,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "dee6d7c58822877670cdcac8b4d8d8c845584298ad3b0ae93c60dc1c4b01583b",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__012__random_2",
+      "source_id": "train:012",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__random_2_8192.npz",
+        "bytes": 154945,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "d7e2f02a9b0b393597331cf4af31afe137106e56110a38e7962bfce2df4c52c7",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__013__bilateral",
+      "source_id": "train:013",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__bilateral_8192.npz",
+        "bytes": 157485,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "9339f4e2d6eb1db8b4b9492fa0cd148eeaa0a07a83a7b05ef1831e0f4f41524c",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__013__frontoorbital",
+      "source_id": "train:013",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__frontoorbital_8192.npz",
+        "bytes": 155848,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "18ef480aabeaffdf5532ece219b1f10b18c343fac672740ad2cfd33e9c51b040",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__013__parietotemporal",
+      "source_id": "train:013",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__parietotemporal_8192.npz",
+        "bytes": 157205,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "7231df7ab1e52bf3992c6c47ccc73af5b5d4f4b67938066e8499299a558e0da3",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__013__random_1",
+      "source_id": "train:013",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__random_1_8192.npz",
+        "bytes": 156482,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ee44ee5b2b92da3b2a66bdb2c73457b1139182787e1c7c2947eabfa8d1e71021",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__013__random_2",
+      "source_id": "train:013",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__random_2_8192.npz",
+        "bytes": 156083,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4d9a7a5c3b84c0cb412d8146e5ab895fce9b0baffdcbbb3a81d5723fe79d2b43",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__025__bilateral",
+      "source_id": "train:025",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__bilateral_8192.npz",
+        "bytes": 157452,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "657ac0e02ccb427d711a1dadae3bb4283de4c4f792f2335e9205dfbaa9f4a9dc",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__025__frontoorbital",
+      "source_id": "train:025",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__frontoorbital_8192.npz",
+        "bytes": 155819,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "7e24b0db12dd1c5fb823dc2f0d6e9c90c22f6cc18667b149552fe3188a0bece8",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__025__parietotemporal",
+      "source_id": "train:025",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__parietotemporal_8192.npz",
+        "bytes": 155159,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "8e1c1edf5b4e19225aaecfac105f5e183aada8a58788a641774602436cdb5860",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__025__random_1",
+      "source_id": "train:025",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__random_1_8192.npz",
+        "bytes": 156758,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "5fa9199325a1996098ce4018919e405994e46243818f768b2dd79854f30de130",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__025__random_2",
+      "source_id": "train:025",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__random_2_8192.npz",
+        "bytes": 157159,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4fe88cc4ee13507ab948351715d656954b42eca654f34ff61fdf738eaf3a8976",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__026__bilateral",
+      "source_id": "train:026",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__bilateral_8192.npz",
+        "bytes": 156986,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "f28bdbcd7e65ddc444e8fa13946abc5500f0d2c6daa87e071357c09d5368f7e6",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__026__frontoorbital",
+      "source_id": "train:026",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__frontoorbital_8192.npz",
+        "bytes": 156602,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4cff4e9a2a209b03e862567f043b19b8febfd095a59725eadf28901bc079dde3",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__026__parietotemporal",
+      "source_id": "train:026",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__parietotemporal_8192.npz",
+        "bytes": 156711,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "417fb5613466bad241d6c721fa3d0af3e26755787c7d25b5997bd4af06216c5e",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__026__random_1",
+      "source_id": "train:026",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__random_1_8192.npz",
+        "bytes": 156826,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "2de5596e3930043c838fc9614c18ade43285e25c8edc0b8d46744b40ff29e9b7",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__026__random_2",
+      "source_id": "train:026",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__random_2_8192.npz",
+        "bytes": 156671,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "c9ebdbd469a6628ace9edb2a81700612ce2e135d1d04d4a2213e145f8c163b03",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__036__bilateral",
+      "source_id": "train:036",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__036__bilateral_8192.npz",
+        "bytes": 157736,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "e5ab64adc5862ab294143696b274f5880211af9eafbf681848f5901b74cfe4fb",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__036__frontoorbital",
+      "source_id": "train:036",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__036__frontoorbital_8192.npz",
+        "bytes": 155719,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "f73dd067e8966a4a3f94808f6383869b4e43aa622c178be1c121dac97dad2e12",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__036__parietotemporal",
+      "source_id": "train:036",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__036__parietotemporal_8192.npz",
+        "bytes": 156163,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "b744ab72a0510566c29894dc5f1ac88341eaaaf3a4ea7b13c3f82dc787a68e0d",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__036__random_1",
+      "source_id": "train:036",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__036__random_1_8192.npz",
+        "bytes": 157311,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "521728f3e812c53d4cca017fcb36f4309e2c756505feca0c3873f6f1a040393d",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__036__random_2",
+      "source_id": "train:036",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__036__random_2_8192.npz",
+        "bytes": 156561,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "f2593d36530a0255ca2592c99f3faa77e9ca64ea1177a2d63a92177d1b016a41",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__038__bilateral",
+      "source_id": "train:038",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__038__bilateral_8192.npz",
+        "bytes": 157838,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "50b6959b59285c45ffe31ab173fe3ad2756e5514f1f012ad8be53a628e4c0178",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__038__frontoorbital",
+      "source_id": "train:038",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__038__frontoorbital_8192.npz",
+        "bytes": 155479,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "2397a6a304223a4b9926942ba640b5812c0223897299c0d680177285710e34f9",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__038__parietotemporal",
+      "source_id": "train:038",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__038__parietotemporal_8192.npz",
+        "bytes": 156809,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "b1be6d320d0d45ca5b24f5c72e984d9ff0217dbb84ce0029fa2c7d5cc7055cb6",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__038__random_1",
+      "source_id": "train:038",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__038__random_1_8192.npz",
+        "bytes": 157867,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "492c691e9b368c444d1b696dbccf8ec09039bb84c232843b6e7481dec9457618",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__038__random_2",
+      "source_id": "train:038",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__038__random_2_8192.npz",
+        "bytes": 158272,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "50a6d7ba63da1f0a7391ce577ee6aafbc09aa5a75d75b22e48ef8ff751daa8a2",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__041__bilateral",
+      "source_id": "train:041",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__041__bilateral_8192.npz",
+        "bytes": 157853,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "1d8600a67948129d765e9cf63071cde231c07860958637f358732469cc567c27",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__041__frontoorbital",
+      "source_id": "train:041",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__041__frontoorbital_8192.npz",
+        "bytes": 156857,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "f296d57d2a166d460187114cc56963f25bdfda67f885be2a5cbe2740e3357e12",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__041__parietotemporal",
+      "source_id": "train:041",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__041__parietotemporal_8192.npz",
+        "bytes": 157631,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "beef57b73f1e8499f00646ccf80a9530b3c74e6e5c43ea3a7bfd3c3c47e920ed",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__041__random_1",
+      "source_id": "train:041",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__041__random_1_8192.npz",
+        "bytes": 157670,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "e3805dbee3010efd390e4d0d5a20d2bc5c7f6d14142b271cab665252af73b10f",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__041__random_2",
+      "source_id": "train:041",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__041__random_2_8192.npz",
+        "bytes": 156823,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "69e9a253dc3c5cc01934e205c674045a6f72061efcf89f406612a32914a76696",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__042__bilateral",
+      "source_id": "train:042",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__042__bilateral_8192.npz",
+        "bytes": 157674,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ee15953c583bc51dd7d5e5ccb9de04c41052de50f0c7277ea1c162f490e962ae",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__042__frontoorbital",
+      "source_id": "train:042",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__042__frontoorbital_8192.npz",
+        "bytes": 155461,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "6b614f10daddfe033251515ead6364dd38b5e4423043bedf1b721c214983afc3",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__042__parietotemporal",
+      "source_id": "train:042",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__042__parietotemporal_8192.npz",
+        "bytes": 156177,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "3236eadff6e689096820834f3d7eabbe0005e67b195e10b8036cfd1ec9b37db5",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__042__random_1",
+      "source_id": "train:042",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__042__random_1_8192.npz",
+        "bytes": 156501,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "e59f232fb55113a9b1a42f53a56fb22c1255567be49c6f5ad4824520942c5373",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__042__random_2",
+      "source_id": "train:042",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__042__random_2_8192.npz",
+        "bytes": 157531,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ddca3aea04ae7dafa31c84ca3ec20e1fe24b74091d431f3e1b0000488bc2537b",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__047__bilateral",
+      "source_id": "train:047",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__bilateral_8192.npz",
+        "bytes": 156689,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "886a5533b674a54c7e060d126bbef0350813de22f991dd89fd861dfe254fa48d",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__047__frontoorbital",
+      "source_id": "train:047",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__frontoorbital_8192.npz",
+        "bytes": 155388,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "3690c593e75e799d25c2a97c6cff89098920d52db75bf92113b30aa2238ab5d2",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__047__parietotemporal",
+      "source_id": "train:047",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__parietotemporal_8192.npz",
+        "bytes": 155876,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ac344add507bcd434ce7e141f3afd4ace81c4f9b3bd65ab0d46ccfa742cbfc90",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__047__random_1",
+      "source_id": "train:047",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__random_1_8192.npz",
+        "bytes": 157995,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "897868491a270d989e50d9d8b3c71155f5ca7f3acf394dc48950d9185c783278",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__047__random_2",
+      "source_id": "train:047",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__random_2_8192.npz",
+        "bytes": 156997,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "554a7bcf5263fd8eb652b54f0174b5b90bbb57b20faa738627bed2f222b9355a",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__051__bilateral",
+      "source_id": "train:051",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__bilateral_8192.npz",
+        "bytes": 157909,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "eb2d8aac2f381fd759bd7a987ac89b5ca2236e717681294beb0d19ca6bf83694",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__051__frontoorbital",
+      "source_id": "train:051",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__frontoorbital_8192.npz",
+        "bytes": 156448,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "cf954ca40c72aefba58dbc3e7f91315e90f70eedaf92fed112dfde0a222605e6",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__051__parietotemporal",
+      "source_id": "train:051",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__parietotemporal_8192.npz",
+        "bytes": 156017,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "bf346eb08450949449a1b74b0fffc68c7e7d8d489cd2f4ea3b553d05bd927caa",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__051__random_1",
+      "source_id": "train:051",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__random_1_8192.npz",
+        "bytes": 157819,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "1b57adf1749df35c537a9e5531173c1dbbf8da6be3f73402dd6b8d6284ed918d",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__051__random_2",
+      "source_id": "train:051",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__051__random_2_8192.npz",
+        "bytes": 156476,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "83a83129a0f48b05ef9d4f35e19ea2e6b53089efd4c6feefe2621c9a674e7712",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__053__bilateral",
+      "source_id": "train:053",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__bilateral_8192.npz",
+        "bytes": 156902,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "9628de62d8d2d6bd7c857c21029ca0417f2decec76bddb178db6463662445fbd",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__053__frontoorbital",
+      "source_id": "train:053",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__frontoorbital_8192.npz",
+        "bytes": 155516,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "95269371774859b3c13e415a97b130952a66f58dedaa7ea6a5df02c67a81daee",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__053__parietotemporal",
+      "source_id": "train:053",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__parietotemporal_8192.npz",
+        "bytes": 157112,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "6d1a75ae21d35cabe661409889f75f6b5a8dc36e922e87d903f3ba46719799d8",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__053__random_1",
+      "source_id": "train:053",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__random_1_8192.npz",
+        "bytes": 157316,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "032f4d1807bf4c5f3b5a88862948544ec7cea5789c44cfb1b678ced723c14768",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__053__random_2",
+      "source_id": "train:053",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__053__random_2_8192.npz",
+        "bytes": 156982,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4ffd07c1f51ed6ae98684a09cf80cac4d7b28dcdccaae95909c8dddf39e9e2bd",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__061__bilateral",
+      "source_id": "train:061",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__061__bilateral_8192.npz",
+        "bytes": 155452,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "9e6ea882532302685401dab057f889401c021b26d6e5dfd915818fb8026e9dc8",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__061__frontoorbital",
+      "source_id": "train:061",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__061__frontoorbital_8192.npz",
+        "bytes": 155543,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "e444d628324c57b5b647abcb3d52fc84c45c24c4019ba5227ce8f0fb21d13a2c",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__061__parietotemporal",
+      "source_id": "train:061",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__061__parietotemporal_8192.npz",
+        "bytes": 157139,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "f9735afe1c129c53bbb72bacde0c46539e1d1b67509b66b8edccd112842bec8d",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__061__random_1",
+      "source_id": "train:061",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__061__random_1_8192.npz",
+        "bytes": 157018,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "f5d48d1cc4b7789cefbf161f63eaea838777c70499c554fa22a17965d85ac5c8",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__061__random_2",
+      "source_id": "train:061",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__061__random_2_8192.npz",
+        "bytes": 156136,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4421cd269e71940c5790e263db2951cb43dce023c87ea8382b69829886e740ba",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__066__bilateral",
+      "source_id": "train:066",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__066__bilateral_8192.npz",
+        "bytes": 156419,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "948788c26146b964503b9256e24a983d78ecddb7ff45a097cfdeeba47c6e49d5",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__066__frontoorbital",
+      "source_id": "train:066",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__066__frontoorbital_8192.npz",
+        "bytes": 156379,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ed45873f19a9dff555ee610b2d24fbe56ead3f682241ac0a9a6fb637254c14dd",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__066__parietotemporal",
+      "source_id": "train:066",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__066__parietotemporal_8192.npz",
+        "bytes": 157399,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "5dbdcd1f82f4a11dbfd75402faa7994c2320208cf18cc6fd68e0c0a7eed78b04",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__066__random_1",
+      "source_id": "train:066",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__066__random_1_8192.npz",
+        "bytes": 156106,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "1306aa9ebbc4724f59f75dc1deb680b1a976dd31fe2fd28f2e613cd8f02b76f3",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__066__random_2",
+      "source_id": "train:066",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__066__random_2_8192.npz",
+        "bytes": 157888,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "3a395b9ad0cfcb3a7f1857557897b641cd99d02576ce7849e5e38248091f0ac8",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__072__bilateral",
+      "source_id": "train:072",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__072__bilateral_8192.npz",
+        "bytes": 158006,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "5d324dc6f6adfed5f6460ab9ee315231208d7edbc53babb9412d21cc9231bbb9",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__072__frontoorbital",
+      "source_id": "train:072",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__072__frontoorbital_8192.npz",
+        "bytes": 156347,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "fe58ba6759203cc94f25d57e8a4be97eaa5ed9a41e980175108090b242703256",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__072__parietotemporal",
+      "source_id": "train:072",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__072__parietotemporal_8192.npz",
+        "bytes": 157250,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4f70b51c2b07b81c9188f1f09de39da62abe6915f116ac605eb025e1a4e73a63",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__072__random_1",
+      "source_id": "train:072",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__072__random_1_8192.npz",
+        "bytes": 155250,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "6ebef50777ddefa9ebcb9703cd87b36845d928f99db3f5c3adf6ccc658436b8b",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__072__random_2",
+      "source_id": "train:072",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__072__random_2_8192.npz",
+        "bytes": 158068,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "b1c8315300a5ce5c60d3a5c8581a0d933ca491be5aa5b3abcd320935c34dcb11",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__076__bilateral",
+      "source_id": "train:076",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__076__bilateral_8192.npz",
+        "bytes": 157911,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "9443fe4ec2cabf9c27f2720641b50d90896d2cc6ef37721563e5a11a3b1a4484",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__076__frontoorbital",
+      "source_id": "train:076",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__076__frontoorbital_8192.npz",
+        "bytes": 156596,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "a86e6955093d40e4fdb2d6ee29f99b408c0834ffb8ea3d4fb9c4fcfff2ee53a2",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__076__parietotemporal",
+      "source_id": "train:076",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__076__parietotemporal_8192.npz",
+        "bytes": 157581,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ce2911d64a2d9d903a487ec6f5f94a6a62d4af80c89d5f5d1cc683a6928d5cec",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__076__random_1",
+      "source_id": "train:076",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__076__random_1_8192.npz",
+        "bytes": 157095,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "5390cdf9d2361bf66dbf19244c5e6011462fb779ea9dbd45f65229a2f9dd36ed",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__076__random_2",
+      "source_id": "train:076",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__076__random_2_8192.npz",
+        "bytes": 158112,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "92e0a8f42bc2f5e56fa7330d0d171c066d1e5d2ce34b2c0dbbd7902b9d4ca928",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__081__bilateral",
+      "source_id": "train:081",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__081__bilateral_8192.npz",
+        "bytes": 157376,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "c8173e63a0295bc3231a9714a54c6bbbe7fdd78ac52f60690e5ee9c94b8c3ef6",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__081__frontoorbital",
+      "source_id": "train:081",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__081__frontoorbital_8192.npz",
+        "bytes": 155801,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "08d970bdb3d3bf6bca62013acfc27901c8ec4d8d0d7530f45aa92baf29dec9ed",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__081__parietotemporal",
+      "source_id": "train:081",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__081__parietotemporal_8192.npz",
+        "bytes": 157159,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "0433b89eba1c9c083f330931aaa0db9edf9a0c82835bad219c218621dd0fcb7f",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__081__random_1",
+      "source_id": "train:081",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__081__random_1_8192.npz",
+        "bytes": 158042,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ef0973e5783789a7894f64aeca2548e8a4161a2e3b8a1cd6643617b5aa06a971",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__081__random_2",
+      "source_id": "train:081",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__081__random_2_8192.npz",
+        "bytes": 156932,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "ea613f97c9bb7dc95323e98a832f13d9e459e721201852362ee60dbc953edbea",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__094__bilateral",
+      "source_id": "train:094",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__094__bilateral_8192.npz",
+        "bytes": 157568,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "6df88dda925afbade6fab73a0905b3be94e6ce52034e71337a20a9353573a154",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__094__frontoorbital",
+      "source_id": "train:094",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__094__frontoorbital_8192.npz",
+        "bytes": 155036,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "757f2ddfa3c4081d85f2d33d94790a73ccf993051fb9ddebda7a2516e247967e",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__094__parietotemporal",
+      "source_id": "train:094",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__094__parietotemporal_8192.npz",
+        "bytes": 154930,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "6efdb2a84055ab90281b711f90a341f4d89370e50ff618aacb03ff2c919cd34a",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__094__random_1",
+      "source_id": "train:094",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__094__random_1_8192.npz",
+        "bytes": 156498,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "09c0a7abe33fcbabe940b312372994789fae554d31bbd8824bbdda6a92ed7a43",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__094__random_2",
+      "source_id": "train:094",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__094__random_2_8192.npz",
+        "bytes": 154732,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "83002d1277eae1d3949b969174ad0dd8daf41c5e44842adfb59bd0a4d6840fc9",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__105__bilateral",
+      "source_id": "train:105",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__105__bilateral_8192.npz",
+        "bytes": 157420,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "1016835dcfdb772f7e7399b269bc2e59a439d10c94e337a4adf183d3f73fe6d7",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__105__frontoorbital",
+      "source_id": "train:105",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__105__frontoorbital_8192.npz",
+        "bytes": 155050,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "13cf82cfd4a7ebf6467ac6163a1bc32705cf8fd849c46126020e3cede825ba5c",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__105__parietotemporal",
+      "source_id": "train:105",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__105__parietotemporal_8192.npz",
+        "bytes": 156400,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "4099a4b530a3a9e135f7d8aa7416b3be8f6e50add0f190c5ac805e51130d98a0",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__105__random_1",
+      "source_id": "train:105",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__105__random_1_8192.npz",
+        "bytes": 156095,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "0368cd9d2e2bb197e10e52d958e2d33acd05e8aaee39fc0550367684796b4d43",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__105__random_2",
+      "source_id": "train:105",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__105__random_2_8192.npz",
+        "bytes": 158437,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "506d30ca189822e0cfcf9c17bce0f3814b77d78cdd72a2213e9eb365cb201941",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__107__bilateral",
+      "source_id": "train:107",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__107__bilateral_8192.npz",
+        "bytes": 157723,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "7993d9f0dc178943c769bd4d20e65311c40a91c0a3bbdc2f435116fbc5e69d10",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__107__frontoorbital",
+      "source_id": "train:107",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__107__frontoorbital_8192.npz",
+        "bytes": 155820,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "d0254edb6c4558aa00e75feac8fde361cfa69fdd11850acfb68bc39d15333115",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__107__parietotemporal",
+      "source_id": "train:107",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__107__parietotemporal_8192.npz",
+        "bytes": 156497,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "d590b1c27d1aca18e55e95306474fb4ca6d0b19850fef4aa50e580cca9dc0f63",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__107__random_1",
+      "source_id": "train:107",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__107__random_1_8192.npz",
+        "bytes": 157091,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "a6bf61b522124c1304443fab2edf581fc1ff894c2d1de0c00de22dae118f7e34",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    },
+    {
+      "case_id": "train__107__random_2",
+      "source_id": "train:107",
+      "input": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__107__random_2_8192.npz",
+        "bytes": 157695,
+        "sha256": "f75f867b0cfcf30aa082f5df7fa590954da24dd9f4b430658d9a4ad4cd51309e"
+      },
+      "partial_array_sha256": "571d03997f4f73a3e2701c557fa76c0d48133b5e7eaf429ab67da1deefa6f31f",
+      "normalization": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "n_input": 8192
+    }
+  ],
+  "input_root": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1",
+  "schedule": [
+    {
+      "index": 1,
+      "arm": "N",
+      "case_id": "train__001__bilateral"
+    },
+    {
+      "index": 2,
+      "arm": "N",
+      "case_id": "train__001__frontoorbital"
+    },
+    {
+      "index": 3,
+      "arm": "N",
+      "case_id": "train__001__parietotemporal"
+    },
+    {
+      "index": 4,
+      "arm": "N",
+      "case_id": "train__001__random_1"
+    },
+    {
+      "index": 5,
+      "arm": "N",
+      "case_id": "train__001__random_2"
+    },
+    {
+      "index": 6,
+      "arm": "N",
+      "case_id": "train__003__bilateral"
+    },
+    {
+      "index": 7,
+      "arm": "N",
+      "case_id": "train__003__frontoorbital"
+    },
+    {
+      "index": 8,
+      "arm": "N",
+      "case_id": "train__003__parietotemporal"
+    },
+    {
+      "index": 9,
+      "arm": "N",
+      "case_id": "train__003__random_1"
+    },
+    {
+      "index": 10,
+      "arm": "N",
+      "case_id": "train__003__random_2"
+    },
+    {
+      "index": 11,
+      "arm": "N",
+      "case_id": "train__012__bilateral"
+    },
+    {
+      "index": 12,
+      "arm": "N",
+      "case_id": "train__012__frontoorbital"
+    },
+    {
+      "index": 13,
+      "arm": "N",
+      "case_id": "train__012__parietotemporal"
+    },
+    {
+      "index": 14,
+      "arm": "N",
+      "case_id": "train__012__random_1"
+    },
+    {
+      "index": 15,
+      "arm": "N",
+      "case_id": "train__012__random_2"
+    },
+    {
+      "index": 16,
+      "arm": "N",
+      "case_id": "train__013__bilateral"
+    },
+    {
+      "index": 17,
+      "arm": "N",
+      "case_id": "train__013__frontoorbital"
+    },
+    {
+      "index": 18,
+      "arm": "N",
+      "case_id": "train__013__parietotemporal"
+    },
+    {
+      "index": 19,
+      "arm": "N",
+      "case_id": "train__013__random_1"
+    },
+    {
+      "index": 20,
+      "arm": "N",
+      "case_id": "train__013__random_2"
+    },
+    {
+      "index": 21,
+      "arm": "N",
+      "case_id": "train__025__bilateral"
+    },
+    {
+      "index": 22,
+      "arm": "N",
+      "case_id": "train__025__frontoorbital"
+    },
+    {
+      "index": 23,
+      "arm": "N",
+      "case_id": "train__025__parietotemporal"
+    },
+    {
+      "index": 24,
+      "arm": "N",
+      "case_id": "train__025__random_1"
+    },
+    {
+      "index": 25,
+      "arm": "N",
+      "case_id": "train__025__random_2"
+    },
+    {
+      "index": 26,
+      "arm": "N",
+      "case_id": "train__026__bilateral"
+    },
+    {
+      "index": 27,
+      "arm": "N",
+      "case_id": "train__026__frontoorbital"
+    },
+    {
+      "index": 28,
+      "arm": "N",
+      "case_id": "train__026__parietotemporal"
+    },
+    {
+      "index": 29,
+      "arm": "N",
+      "case_id": "train__026__random_1"
+    },
+    {
+      "index": 30,
+      "arm": "N",
+      "case_id": "train__026__random_2"
+    },
+    {
+      "index": 31,
+      "arm": "N",
+      "case_id": "train__036__bilateral"
+    },
+    {
+      "index": 32,
+      "arm": "N",
+      "case_id": "train__036__frontoorbital"
+    },
+    {
+      "index": 33,
+      "arm": "N",
+      "case_id": "train__036__parietotemporal"
+    },
+    {
+      "index": 34,
+      "arm": "N",
+      "case_id": "train__036__random_1"
+    },
+    {
+      "index": 35,
+      "arm": "N",
+      "case_id": "train__036__random_2"
+    },
+    {
+      "index": 36,
+      "arm": "N",
+      "case_id": "train__038__bilateral"
+    },
+    {
+      "index": 37,
+      "arm": "N",
+      "case_id": "train__038__frontoorbital"
+    },
+    {
+      "index": 38,
+      "arm": "N",
+      "case_id": "train__038__parietotemporal"
+    },
+    {
+      "index": 39,
+      "arm": "N",
+      "case_id": "train__038__random_1"
+    },
+    {
+      "index": 40,
+      "arm": "N",
+      "case_id": "train__038__random_2"
+    },
+    {
+      "index": 41,
+      "arm": "N",
+      "case_id": "train__041__bilateral"
+    },
+    {
+      "index": 42,
+      "arm": "N",
+      "case_id": "train__041__frontoorbital"
+    },
+    {
+      "index": 43,
+      "arm": "N",
+      "case_id": "train__041__parietotemporal"
+    },
+    {
+      "index": 44,
+      "arm": "N",
+      "case_id": "train__041__random_1"
+    },
+    {
+      "index": 45,
+      "arm": "N",
+      "case_id": "train__041__random_2"
+    },
+    {
+      "index": 46,
+      "arm": "N",
+      "case_id": "train__042__bilateral"
+    },
+    {
+      "index": 47,
+      "arm": "N",
+      "case_id": "train__042__frontoorbital"
+    },
+    {
+      "index": 48,
+      "arm": "N",
+      "case_id": "train__042__parietotemporal"
+    },
+    {
+      "index": 49,
+      "arm": "N",
+      "case_id": "train__042__random_1"
+    },
+    {
+      "index": 50,
+      "arm": "N",
+      "case_id": "train__042__random_2"
+    },
+    {
+      "index": 51,
+      "arm": "N",
+      "case_id": "train__047__bilateral"
+    },
+    {
+      "index": 52,
+      "arm": "N",
+      "case_id": "train__047__frontoorbital"
+    },
+    {
+      "index": 53,
+      "arm": "N",
+      "case_id": "train__047__parietotemporal"
+    },
+    {
+      "index": 54,
+      "arm": "N",
+      "case_id": "train__047__random_1"
+    },
+    {
+      "index": 55,
+      "arm": "N",
+      "case_id": "train__047__random_2"
+    },
+    {
+      "index": 56,
+      "arm": "N",
+      "case_id": "train__051__bilateral"
+    },
+    {
+      "index": 57,
+      "arm": "N",
+      "case_id": "train__051__frontoorbital"
+    },
+    {
+      "index": 58,
+      "arm": "N",
+      "case_id": "train__051__parietotemporal"
+    },
+    {
+      "index": 59,
+      "arm": "N",
+      "case_id": "train__051__random_1"
+    },
+    {
+      "index": 60,
+      "arm": "N",
+      "case_id": "train__051__random_2"
+    },
+    {
+      "index": 61,
+      "arm": "N",
+      "case_id": "train__053__bilateral"
+    },
+    {
+      "index": 62,
+      "arm": "N",
+      "case_id": "train__053__frontoorbital"
+    },
+    {
+      "index": 63,
+      "arm": "N",
+      "case_id": "train__053__parietotemporal"
+    },
+    {
+      "index": 64,
+      "arm": "N",
+      "case_id": "train__053__random_1"
+    },
+    {
+      "index": 65,
+      "arm": "N",
+      "case_id": "train__053__random_2"
+    },
+    {
+      "index": 66,
+      "arm": "N",
+      "case_id": "train__061__bilateral"
+    },
+    {
+      "index": 67,
+      "arm": "N",
+      "case_id": "train__061__frontoorbital"
+    },
+    {
+      "index": 68,
+      "arm": "N",
+      "case_id": "train__061__parietotemporal"
+    },
+    {
+      "index": 69,
+      "arm": "N",
+      "case_id": "train__061__random_1"
+    },
+    {
+      "index": 70,
+      "arm": "N",
+      "case_id": "train__061__random_2"
+    },
+    {
+      "index": 71,
+      "arm": "N",
+      "case_id": "train__066__bilateral"
+    },
+    {
+      "index": 72,
+      "arm": "N",
+      "case_id": "train__066__frontoorbital"
+    },
+    {
+      "index": 73,
+      "arm": "N",
+      "case_id": "train__066__parietotemporal"
+    },
+    {
+      "index": 74,
+      "arm": "N",
+      "case_id": "train__066__random_1"
+    },
+    {
+      "index": 75,
+      "arm": "N",
+      "case_id": "train__066__random_2"
+    },
+    {
+      "index": 76,
+      "arm": "N",
+      "case_id": "train__072__bilateral"
+    },
+    {
+      "index": 77,
+      "arm": "N",
+      "case_id": "train__072__frontoorbital"
+    },
+    {
+      "index": 78,
+      "arm": "N",
+      "case_id": "train__072__parietotemporal"
+    },
+    {
+      "index": 79,
+      "arm": "N",
+      "case_id": "train__072__random_1"
+    },
+    {
+      "index": 80,
+      "arm": "N",
+      "case_id": "train__072__random_2"
+    },
+    {
+      "index": 81,
+      "arm": "N",
+      "case_id": "train__076__bilateral"
+    },
+    {
+      "index": 82,
+      "arm": "N",
+      "case_id": "train__076__frontoorbital"
+    },
+    {
+      "index": 83,
+      "arm": "N",
+      "case_id": "train__076__parietotemporal"
+    },
+    {
+      "index": 84,
+      "arm": "N",
+      "case_id": "train__076__random_1"
+    },
+    {
+      "index": 85,
+      "arm": "N",
+      "case_id": "train__076__random_2"
+    },
+    {
+      "index": 86,
+      "arm": "N",
+      "case_id": "train__081__bilateral"
+    },
+    {
+      "index": 87,
+      "arm": "N",
+      "case_id": "train__081__frontoorbital"
+    },
+    {
+      "index": 88,
+      "arm": "N",
+      "case_id": "train__081__parietotemporal"
+    },
+    {
+      "index": 89,
+      "arm": "N",
+      "case_id": "train__081__random_1"
+    },
+    {
+      "index": 90,
+      "arm": "N",
+      "case_id": "train__081__random_2"
+    },
+    {
+      "index": 91,
+      "arm": "N",
+      "case_id": "train__094__bilateral"
+    },
+    {
+      "index": 92,
+      "arm": "N",
+      "case_id": "train__094__frontoorbital"
+    },
+    {
+      "index": 93,
+      "arm": "N",
+      "case_id": "train__094__parietotemporal"
+    },
+    {
+      "index": 94,
+      "arm": "N",
+      "case_id": "train__094__random_1"
+    },
+    {
+      "index": 95,
+      "arm": "N",
+      "case_id": "train__094__random_2"
+    },
+    {
+      "index": 96,
+      "arm": "N",
+      "case_id": "train__105__bilateral"
+    },
+    {
+      "index": 97,
+      "arm": "N",
+      "case_id": "train__105__frontoorbital"
+    },
+    {
+      "index": 98,
+      "arm": "N",
+      "case_id": "train__105__parietotemporal"
+    },
+    {
+      "index": 99,
+      "arm": "N",
+      "case_id": "train__105__random_1"
+    },
+    {
+      "index": 100,
+      "arm": "N",
+      "case_id": "train__105__random_2"
+    },
+    {
+      "index": 101,
+      "arm": "N",
+      "case_id": "train__107__bilateral"
+    },
+    {
+      "index": 102,
+      "arm": "N",
+      "case_id": "train__107__frontoorbital"
+    },
+    {
+      "index": 103,
+      "arm": "N",
+      "case_id": "train__107__parietotemporal"
+    },
+    {
+      "index": 104,
+      "arm": "N",
+      "case_id": "train__107__random_1"
+    },
+    {
+      "index": 105,
+      "arm": "N",
+      "case_id": "train__107__random_2"
+    },
+    {
+      "index": 106,
+      "arm": "R",
+      "case_id": "train__001__bilateral"
+    },
+    {
+      "index": 107,
+      "arm": "R",
+      "case_id": "train__001__frontoorbital"
+    },
+    {
+      "index": 108,
+      "arm": "R",
+      "case_id": "train__001__parietotemporal"
+    },
+    {
+      "index": 109,
+      "arm": "R",
+      "case_id": "train__001__random_1"
+    },
+    {
+      "index": 110,
+      "arm": "R",
+      "case_id": "train__001__random_2"
+    },
+    {
+      "index": 111,
+      "arm": "R",
+      "case_id": "train__003__bilateral"
+    },
+    {
+      "index": 112,
+      "arm": "R",
+      "case_id": "train__003__frontoorbital"
+    },
+    {
+      "index": 113,
+      "arm": "R",
+      "case_id": "train__003__parietotemporal"
+    },
+    {
+      "index": 114,
+      "arm": "R",
+      "case_id": "train__003__random_1"
+    },
+    {
+      "index": 115,
+      "arm": "R",
+      "case_id": "train__003__random_2"
+    },
+    {
+      "index": 116,
+      "arm": "R",
+      "case_id": "train__012__bilateral"
+    },
+    {
+      "index": 117,
+      "arm": "R",
+      "case_id": "train__012__frontoorbital"
+    },
+    {
+      "index": 118,
+      "arm": "R",
+      "case_id": "train__012__parietotemporal"
+    },
+    {
+      "index": 119,
+      "arm": "R",
+      "case_id": "train__012__random_1"
+    },
+    {
+      "index": 120,
+      "arm": "R",
+      "case_id": "train__012__random_2"
+    },
+    {
+      "index": 121,
+      "arm": "R",
+      "case_id": "train__013__bilateral"
+    },
+    {
+      "index": 122,
+      "arm": "R",
+      "case_id": "train__013__frontoorbital"
+    },
+    {
+      "index": 123,
+      "arm": "R",
+      "case_id": "train__013__parietotemporal"
+    },
+    {
+      "index": 124,
+      "arm": "R",
+      "case_id": "train__013__random_1"
+    },
+    {
+      "index": 125,
+      "arm": "R",
+      "case_id": "train__013__random_2"
+    },
+    {
+      "index": 126,
+      "arm": "R",
+      "case_id": "train__025__bilateral"
+    },
+    {
+      "index": 127,
+      "arm": "R",
+      "case_id": "train__025__frontoorbital"
+    },
+    {
+      "index": 128,
+      "arm": "R",
+      "case_id": "train__025__parietotemporal"
+    },
+    {
+      "index": 129,
+      "arm": "R",
+      "case_id": "train__025__random_1"
+    },
+    {
+      "index": 130,
+      "arm": "R",
+      "case_id": "train__025__random_2"
+    },
+    {
+      "index": 131,
+      "arm": "R",
+      "case_id": "train__026__bilateral"
+    },
+    {
+      "index": 132,
+      "arm": "R",
+      "case_id": "train__026__frontoorbital"
+    },
+    {
+      "index": 133,
+      "arm": "R",
+      "case_id": "train__026__parietotemporal"
+    },
+    {
+      "index": 134,
+      "arm": "R",
+      "case_id": "train__026__random_1"
+    },
+    {
+      "index": 135,
+      "arm": "R",
+      "case_id": "train__026__random_2"
+    },
+    {
+      "index": 136,
+      "arm": "R",
+      "case_id": "train__036__bilateral"
+    },
+    {
+      "index": 137,
+      "arm": "R",
+      "case_id": "train__036__frontoorbital"
+    },
+    {
+      "index": 138,
+      "arm": "R",
+      "case_id": "train__036__parietotemporal"
+    },
+    {
+      "index": 139,
+      "arm": "R",
+      "case_id": "train__036__random_1"
+    },
+    {
+      "index": 140,
+      "arm": "R",
+      "case_id": "train__036__random_2"
+    },
+    {
+      "index": 141,
+      "arm": "R",
+      "case_id": "train__038__bilateral"
+    },
+    {
+      "index": 142,
+      "arm": "R",
+      "case_id": "train__038__frontoorbital"
+    },
+    {
+      "index": 143,
+      "arm": "R",
+      "case_id": "train__038__parietotemporal"
+    },
+    {
+      "index": 144,
+      "arm": "R",
+      "case_id": "train__038__random_1"
+    },
+    {
+      "index": 145,
+      "arm": "R",
+      "case_id": "train__038__random_2"
+    },
+    {
+      "index": 146,
+      "arm": "R",
+      "case_id": "train__041__bilateral"
+    },
+    {
+      "index": 147,
+      "arm": "R",
+      "case_id": "train__041__frontoorbital"
+    },
+    {
+      "index": 148,
+      "arm": "R",
+      "case_id": "train__041__parietotemporal"
+    },
+    {
+      "index": 149,
+      "arm": "R",
+      "case_id": "train__041__random_1"
+    },
+    {
+      "index": 150,
+      "arm": "R",
+      "case_id": "train__041__random_2"
+    },
+    {
+      "index": 151,
+      "arm": "R",
+      "case_id": "train__042__bilateral"
+    },
+    {
+      "index": 152,
+      "arm": "R",
+      "case_id": "train__042__frontoorbital"
+    },
+    {
+      "index": 153,
+      "arm": "R",
+      "case_id": "train__042__parietotemporal"
+    },
+    {
+      "index": 154,
+      "arm": "R",
+      "case_id": "train__042__random_1"
+    },
+    {
+      "index": 155,
+      "arm": "R",
+      "case_id": "train__042__random_2"
+    },
+    {
+      "index": 156,
+      "arm": "R",
+      "case_id": "train__047__bilateral"
+    },
+    {
+      "index": 157,
+      "arm": "R",
+      "case_id": "train__047__frontoorbital"
+    },
+    {
+      "index": 158,
+      "arm": "R",
+      "case_id": "train__047__parietotemporal"
+    },
+    {
+      "index": 159,
+      "arm": "R",
+      "case_id": "train__047__random_1"
+    },
+    {
+      "index": 160,
+      "arm": "R",
+      "case_id": "train__047__random_2"
+    },
+    {
+      "index": 161,
+      "arm": "R",
+      "case_id": "train__051__bilateral"
+    },
+    {
+      "index": 162,
+      "arm": "R",
+      "case_id": "train__051__frontoorbital"
+    },
+    {
+      "index": 163,
+      "arm": "R",
+      "case_id": "train__051__parietotemporal"
+    },
+    {
+      "index": 164,
+      "arm": "R",
+      "case_id": "train__051__random_1"
+    },
+    {
+      "index": 165,
+      "arm": "R",
+      "case_id": "train__051__random_2"
+    },
+    {
+      "index": 166,
+      "arm": "R",
+      "case_id": "train__053__bilateral"
+    },
+    {
+      "index": 167,
+      "arm": "R",
+      "case_id": "train__053__frontoorbital"
+    },
+    {
+      "index": 168,
+      "arm": "R",
+      "case_id": "train__053__parietotemporal"
+    },
+    {
+      "index": 169,
+      "arm": "R",
+      "case_id": "train__053__random_1"
+    },
+    {
+      "index": 170,
+      "arm": "R",
+      "case_id": "train__053__random_2"
+    },
+    {
+      "index": 171,
+      "arm": "R",
+      "case_id": "train__061__bilateral"
+    },
+    {
+      "index": 172,
+      "arm": "R",
+      "case_id": "train__061__frontoorbital"
+    },
+    {
+      "index": 173,
+      "arm": "R",
+      "case_id": "train__061__parietotemporal"
+    },
+    {
+      "index": 174,
+      "arm": "R",
+      "case_id": "train__061__random_1"
+    },
+    {
+      "index": 175,
+      "arm": "R",
+      "case_id": "train__061__random_2"
+    },
+    {
+      "index": 176,
+      "arm": "R",
+      "case_id": "train__066__bilateral"
+    },
+    {
+      "index": 177,
+      "arm": "R",
+      "case_id": "train__066__frontoorbital"
+    },
+    {
+      "index": 178,
+      "arm": "R",
+      "case_id": "train__066__parietotemporal"
+    },
+    {
+      "index": 179,
+      "arm": "R",
+      "case_id": "train__066__random_1"
+    },
+    {
+      "index": 180,
+      "arm": "R",
+      "case_id": "train__066__random_2"
+    },
+    {
+      "index": 181,
+      "arm": "R",
+      "case_id": "train__072__bilateral"
+    },
+    {
+      "index": 182,
+      "arm": "R",
+      "case_id": "train__072__frontoorbital"
+    },
+    {
+      "index": 183,
+      "arm": "R",
+      "case_id": "train__072__parietotemporal"
+    },
+    {
+      "index": 184,
+      "arm": "R",
+      "case_id": "train__072__random_1"
+    },
+    {
+      "index": 185,
+      "arm": "R",
+      "case_id": "train__072__random_2"
+    },
+    {
+      "index": 186,
+      "arm": "R",
+      "case_id": "train__076__bilateral"
+    },
+    {
+      "index": 187,
+      "arm": "R",
+      "case_id": "train__076__frontoorbital"
+    },
+    {
+      "index": 188,
+      "arm": "R",
+      "case_id": "train__076__parietotemporal"
+    },
+    {
+      "index": 189,
+      "arm": "R",
+      "case_id": "train__076__random_1"
+    },
+    {
+      "index": 190,
+      "arm": "R",
+      "case_id": "train__076__random_2"
+    },
+    {
+      "index": 191,
+      "arm": "R",
+      "case_id": "train__081__bilateral"
+    },
+    {
+      "index": 192,
+      "arm": "R",
+      "case_id": "train__081__frontoorbital"
+    },
+    {
+      "index": 193,
+      "arm": "R",
+      "case_id": "train__081__parietotemporal"
+    },
+    {
+      "index": 194,
+      "arm": "R",
+      "case_id": "train__081__random_1"
+    },
+    {
+      "index": 195,
+      "arm": "R",
+      "case_id": "train__081__random_2"
+    },
+    {
+      "index": 196,
+      "arm": "R",
+      "case_id": "train__094__bilateral"
+    },
+    {
+      "index": 197,
+      "arm": "R",
+      "case_id": "train__094__frontoorbital"
+    },
+    {
+      "index": 198,
+      "arm": "R",
+      "case_id": "train__094__parietotemporal"
+    },
+    {
+      "index": 199,
+      "arm": "R",
+      "case_id": "train__094__random_1"
+    },
+    {
+      "index": 200,
+      "arm": "R",
+      "case_id": "train__094__random_2"
+    },
+    {
+      "index": 201,
+      "arm": "R",
+      "case_id": "train__105__bilateral"
+    },
+    {
+      "index": 202,
+      "arm": "R",
+      "case_id": "train__105__frontoorbital"
+    },
+    {
+      "index": 203,
+      "arm": "R",
+      "case_id": "train__105__parietotemporal"
+    },
+    {
+      "index": 204,
+      "arm": "R",
+      "case_id": "train__105__random_1"
+    },
+    {
+      "index": 205,
+      "arm": "R",
+      "case_id": "train__105__random_2"
+    },
+    {
+      "index": 206,
+      "arm": "R",
+      "case_id": "train__107__bilateral"
+    },
+    {
+      "index": 207,
+      "arm": "R",
+      "case_id": "train__107__frontoorbital"
+    },
+    {
+      "index": 208,
+      "arm": "R",
+      "case_id": "train__107__parietotemporal"
+    },
+    {
+      "index": 209,
+      "arm": "R",
+      "case_id": "train__107__random_1"
+    },
+    {
+      "index": 210,
+      "arm": "R",
+      "case_id": "train__107__random_2"
+    },
+    {
+      "index": 211,
+      "arm": "H",
+      "case_id": "train__001__bilateral"
+    },
+    {
+      "index": 212,
+      "arm": "H",
+      "case_id": "train__001__frontoorbital"
+    },
+    {
+      "index": 213,
+      "arm": "H",
+      "case_id": "train__001__parietotemporal"
+    },
+    {
+      "index": 214,
+      "arm": "H",
+      "case_id": "train__001__random_1"
+    },
+    {
+      "index": 215,
+      "arm": "H",
+      "case_id": "train__001__random_2"
+    },
+    {
+      "index": 216,
+      "arm": "H",
+      "case_id": "train__003__bilateral"
+    },
+    {
+      "index": 217,
+      "arm": "H",
+      "case_id": "train__003__frontoorbital"
+    },
+    {
+      "index": 218,
+      "arm": "H",
+      "case_id": "train__003__parietotemporal"
+    },
+    {
+      "index": 219,
+      "arm": "H",
+      "case_id": "train__003__random_1"
+    },
+    {
+      "index": 220,
+      "arm": "H",
+      "case_id": "train__003__random_2"
+    },
+    {
+      "index": 221,
+      "arm": "H",
+      "case_id": "train__012__bilateral"
+    },
+    {
+      "index": 222,
+      "arm": "H",
+      "case_id": "train__012__frontoorbital"
+    },
+    {
+      "index": 223,
+      "arm": "H",
+      "case_id": "train__012__parietotemporal"
+    },
+    {
+      "index": 224,
+      "arm": "H",
+      "case_id": "train__012__random_1"
+    },
+    {
+      "index": 225,
+      "arm": "H",
+      "case_id": "train__012__random_2"
+    },
+    {
+      "index": 226,
+      "arm": "H",
+      "case_id": "train__013__bilateral"
+    },
+    {
+      "index": 227,
+      "arm": "H",
+      "case_id": "train__013__frontoorbital"
+    },
+    {
+      "index": 228,
+      "arm": "H",
+      "case_id": "train__013__parietotemporal"
+    },
+    {
+      "index": 229,
+      "arm": "H",
+      "case_id": "train__013__random_1"
+    },
+    {
+      "index": 230,
+      "arm": "H",
+      "case_id": "train__013__random_2"
+    },
+    {
+      "index": 231,
+      "arm": "H",
+      "case_id": "train__025__bilateral"
+    },
+    {
+      "index": 232,
+      "arm": "H",
+      "case_id": "train__025__frontoorbital"
+    },
+    {
+      "index": 233,
+      "arm": "H",
+      "case_id": "train__025__parietotemporal"
+    },
+    {
+      "index": 234,
+      "arm": "H",
+      "case_id": "train__025__random_1"
+    },
+    {
+      "index": 235,
+      "arm": "H",
+      "case_id": "train__025__random_2"
+    },
+    {
+      "index": 236,
+      "arm": "H",
+      "case_id": "train__026__bilateral"
+    },
+    {
+      "index": 237,
+      "arm": "H",
+      "case_id": "train__026__frontoorbital"
+    },
+    {
+      "index": 238,
+      "arm": "H",
+      "case_id": "train__026__parietotemporal"
+    },
+    {
+      "index": 239,
+      "arm": "H",
+      "case_id": "train__026__random_1"
+    },
+    {
+      "index": 240,
+      "arm": "H",
+      "case_id": "train__026__random_2"
+    },
+    {
+      "index": 241,
+      "arm": "H",
+      "case_id": "train__036__bilateral"
+    },
+    {
+      "index": 242,
+      "arm": "H",
+      "case_id": "train__036__frontoorbital"
+    },
+    {
+      "index": 243,
+      "arm": "H",
+      "case_id": "train__036__parietotemporal"
+    },
+    {
+      "index": 244,
+      "arm": "H",
+      "case_id": "train__036__random_1"
+    },
+    {
+      "index": 245,
+      "arm": "H",
+      "case_id": "train__036__random_2"
+    },
+    {
+      "index": 246,
+      "arm": "H",
+      "case_id": "train__038__bilateral"
+    },
+    {
+      "index": 247,
+      "arm": "H",
+      "case_id": "train__038__frontoorbital"
+    },
+    {
+      "index": 248,
+      "arm": "H",
+      "case_id": "train__038__parietotemporal"
+    },
+    {
+      "index": 249,
+      "arm": "H",
+      "case_id": "train__038__random_1"
+    },
+    {
+      "index": 250,
+      "arm": "H",
+      "case_id": "train__038__random_2"
+    },
+    {
+      "index": 251,
+      "arm": "H",
+      "case_id": "train__041__bilateral"
+    },
+    {
+      "index": 252,
+      "arm": "H",
+      "case_id": "train__041__frontoorbital"
+    },
+    {
+      "index": 253,
+      "arm": "H",
+      "case_id": "train__041__parietotemporal"
+    },
+    {
+      "index": 254,
+      "arm": "H",
+      "case_id": "train__041__random_1"
+    },
+    {
+      "index": 255,
+      "arm": "H",
+      "case_id": "train__041__random_2"
+    },
+    {
+      "index": 256,
+      "arm": "H",
+      "case_id": "train__042__bilateral"
+    },
+    {
+      "index": 257,
+      "arm": "H",
+      "case_id": "train__042__frontoorbital"
+    },
+    {
+      "index": 258,
+      "arm": "H",
+      "case_id": "train__042__parietotemporal"
+    },
+    {
+      "index": 259,
+      "arm": "H",
+      "case_id": "train__042__random_1"
+    },
+    {
+      "index": 260,
+      "arm": "H",
+      "case_id": "train__042__random_2"
+    },
+    {
+      "index": 261,
+      "arm": "H",
+      "case_id": "train__047__bilateral"
+    },
+    {
+      "index": 262,
+      "arm": "H",
+      "case_id": "train__047__frontoorbital"
+    },
+    {
+      "index": 263,
+      "arm": "H",
+      "case_id": "train__047__parietotemporal"
+    },
+    {
+      "index": 264,
+      "arm": "H",
+      "case_id": "train__047__random_1"
+    },
+    {
+      "index": 265,
+      "arm": "H",
+      "case_id": "train__047__random_2"
+    },
+    {
+      "index": 266,
+      "arm": "H",
+      "case_id": "train__051__bilateral"
+    },
+    {
+      "index": 267,
+      "arm": "H",
+      "case_id": "train__051__frontoorbital"
+    },
+    {
+      "index": 268,
+      "arm": "H",
+      "case_id": "train__051__parietotemporal"
+    },
+    {
+      "index": 269,
+      "arm": "H",
+      "case_id": "train__051__random_1"
+    },
+    {
+      "index": 270,
+      "arm": "H",
+      "case_id": "train__051__random_2"
+    },
+    {
+      "index": 271,
+      "arm": "H",
+      "case_id": "train__053__bilateral"
+    },
+    {
+      "index": 272,
+      "arm": "H",
+      "case_id": "train__053__frontoorbital"
+    },
+    {
+      "index": 273,
+      "arm": "H",
+      "case_id": "train__053__parietotemporal"
+    },
+    {
+      "index": 274,
+      "arm": "H",
+      "case_id": "train__053__random_1"
+    },
+    {
+      "index": 275,
+      "arm": "H",
+      "case_id": "train__053__random_2"
+    },
+    {
+      "index": 276,
+      "arm": "H",
+      "case_id": "train__061__bilateral"
+    },
+    {
+      "index": 277,
+      "arm": "H",
+      "case_id": "train__061__frontoorbital"
+    },
+    {
+      "index": 278,
+      "arm": "H",
+      "case_id": "train__061__parietotemporal"
+    },
+    {
+      "index": 279,
+      "arm": "H",
+      "case_id": "train__061__random_1"
+    },
+    {
+      "index": 280,
+      "arm": "H",
+      "case_id": "train__061__random_2"
+    },
+    {
+      "index": 281,
+      "arm": "H",
+      "case_id": "train__066__bilateral"
+    },
+    {
+      "index": 282,
+      "arm": "H",
+      "case_id": "train__066__frontoorbital"
+    },
+    {
+      "index": 283,
+      "arm": "H",
+      "case_id": "train__066__parietotemporal"
+    },
+    {
+      "index": 284,
+      "arm": "H",
+      "case_id": "train__066__random_1"
+    },
+    {
+      "index": 285,
+      "arm": "H",
+      "case_id": "train__066__random_2"
+    },
+    {
+      "index": 286,
+      "arm": "H",
+      "case_id": "train__072__bilateral"
+    },
+    {
+      "index": 287,
+      "arm": "H",
+      "case_id": "train__072__frontoorbital"
+    },
+    {
+      "index": 288,
+      "arm": "H",
+      "case_id": "train__072__parietotemporal"
+    },
+    {
+      "index": 289,
+      "arm": "H",
+      "case_id": "train__072__random_1"
+    },
+    {
+      "index": 290,
+      "arm": "H",
+      "case_id": "train__072__random_2"
+    },
+    {
+      "index": 291,
+      "arm": "H",
+      "case_id": "train__076__bilateral"
+    },
+    {
+      "index": 292,
+      "arm": "H",
+      "case_id": "train__076__frontoorbital"
+    },
+    {
+      "index": 293,
+      "arm": "H",
+      "case_id": "train__076__parietotemporal"
+    },
+    {
+      "index": 294,
+      "arm": "H",
+      "case_id": "train__076__random_1"
+    },
+    {
+      "index": 295,
+      "arm": "H",
+      "case_id": "train__076__random_2"
+    },
+    {
+      "index": 296,
+      "arm": "H",
+      "case_id": "train__081__bilateral"
+    },
+    {
+      "index": 297,
+      "arm": "H",
+      "case_id": "train__081__frontoorbital"
+    },
+    {
+      "index": 298,
+      "arm": "H",
+      "case_id": "train__081__parietotemporal"
+    },
+    {
+      "index": 299,
+      "arm": "H",
+      "case_id": "train__081__random_1"
+    },
+    {
+      "index": 300,
+      "arm": "H",
+      "case_id": "train__081__random_2"
+    },
+    {
+      "index": 301,
+      "arm": "H",
+      "case_id": "train__094__bilateral"
+    },
+    {
+      "index": 302,
+      "arm": "H",
+      "case_id": "train__094__frontoorbital"
+    },
+    {
+      "index": 303,
+      "arm": "H",
+      "case_id": "train__094__parietotemporal"
+    },
+    {
+      "index": 304,
+      "arm": "H",
+      "case_id": "train__094__random_1"
+    },
+    {
+      "index": 305,
+      "arm": "H",
+      "case_id": "train__094__random_2"
+    },
+    {
+      "index": 306,
+      "arm": "H",
+      "case_id": "train__105__bilateral"
+    },
+    {
+      "index": 307,
+      "arm": "H",
+      "case_id": "train__105__frontoorbital"
+    },
+    {
+      "index": 308,
+      "arm": "H",
+      "case_id": "train__105__parietotemporal"
+    },
+    {
+      "index": 309,
+      "arm": "H",
+      "case_id": "train__105__random_1"
+    },
+    {
+      "index": 310,
+      "arm": "H",
+      "case_id": "train__105__random_2"
+    },
+    {
+      "index": 311,
+      "arm": "H",
+      "case_id": "train__107__bilateral"
+    },
+    {
+      "index": 312,
+      "arm": "H",
+      "case_id": "train__107__frontoorbital"
+    },
+    {
+      "index": 313,
+      "arm": "H",
+      "case_id": "train__107__parietotemporal"
+    },
+    {
+      "index": 314,
+      "arm": "H",
+      "case_id": "train__107__random_1"
+    },
+    {
+      "index": 315,
+      "arm": "H",
+      "case_id": "train__107__random_2"
+    },
+    {
+      "index": 316,
+      "arm": "B",
+      "case_id": "train__001__bilateral"
+    },
+    {
+      "index": 317,
+      "arm": "B",
+      "case_id": "train__001__frontoorbital"
+    },
+    {
+      "index": 318,
+      "arm": "B",
+      "case_id": "train__001__parietotemporal"
+    },
+    {
+      "index": 319,
+      "arm": "B",
+      "case_id": "train__001__random_1"
+    },
+    {
+      "index": 320,
+      "arm": "B",
+      "case_id": "train__001__random_2"
+    },
+    {
+      "index": 321,
+      "arm": "B",
+      "case_id": "train__003__bilateral"
+    },
+    {
+      "index": 322,
+      "arm": "B",
+      "case_id": "train__003__frontoorbital"
+    },
+    {
+      "index": 323,
+      "arm": "B",
+      "case_id": "train__003__parietotemporal"
+    },
+    {
+      "index": 324,
+      "arm": "B",
+      "case_id": "train__003__random_1"
+    },
+    {
+      "index": 325,
+      "arm": "B",
+      "case_id": "train__003__random_2"
+    },
+    {
+      "index": 326,
+      "arm": "B",
+      "case_id": "train__012__bilateral"
+    },
+    {
+      "index": 327,
+      "arm": "B",
+      "case_id": "train__012__frontoorbital"
+    },
+    {
+      "index": 328,
+      "arm": "B",
+      "case_id": "train__012__parietotemporal"
+    },
+    {
+      "index": 329,
+      "arm": "B",
+      "case_id": "train__012__random_1"
+    },
+    {
+      "index": 330,
+      "arm": "B",
+      "case_id": "train__012__random_2"
+    },
+    {
+      "index": 331,
+      "arm": "B",
+      "case_id": "train__013__bilateral"
+    },
+    {
+      "index": 332,
+      "arm": "B",
+      "case_id": "train__013__frontoorbital"
+    },
+    {
+      "index": 333,
+      "arm": "B",
+      "case_id": "train__013__parietotemporal"
+    },
+    {
+      "index": 334,
+      "arm": "B",
+      "case_id": "train__013__random_1"
+    },
+    {
+      "index": 335,
+      "arm": "B",
+      "case_id": "train__013__random_2"
+    },
+    {
+      "index": 336,
+      "arm": "B",
+      "case_id": "train__025__bilateral"
+    },
+    {
+      "index": 337,
+      "arm": "B",
+      "case_id": "train__025__frontoorbital"
+    },
+    {
+      "index": 338,
+      "arm": "B",
+      "case_id": "train__025__parietotemporal"
+    },
+    {
+      "index": 339,
+      "arm": "B",
+      "case_id": "train__025__random_1"
+    },
+    {
+      "index": 340,
+      "arm": "B",
+      "case_id": "train__025__random_2"
+    },
+    {
+      "index": 341,
+      "arm": "B",
+      "case_id": "train__026__bilateral"
+    },
+    {
+      "index": 342,
+      "arm": "B",
+      "case_id": "train__026__frontoorbital"
+    },
+    {
+      "index": 343,
+      "arm": "B",
+      "case_id": "train__026__parietotemporal"
+    },
+    {
+      "index": 344,
+      "arm": "B",
+      "case_id": "train__026__random_1"
+    },
+    {
+      "index": 345,
+      "arm": "B",
+      "case_id": "train__026__random_2"
+    },
+    {
+      "index": 346,
+      "arm": "B",
+      "case_id": "train__036__bilateral"
+    },
+    {
+      "index": 347,
+      "arm": "B",
+      "case_id": "train__036__frontoorbital"
+    },
+    {
+      "index": 348,
+      "arm": "B",
+      "case_id": "train__036__parietotemporal"
+    },
+    {
+      "index": 349,
+      "arm": "B",
+      "case_id": "train__036__random_1"
+    },
+    {
+      "index": 350,
+      "arm": "B",
+      "case_id": "train__036__random_2"
+    },
+    {
+      "index": 351,
+      "arm": "B",
+      "case_id": "train__038__bilateral"
+    },
+    {
+      "index": 352,
+      "arm": "B",
+      "case_id": "train__038__frontoorbital"
+    },
+    {
+      "index": 353,
+      "arm": "B",
+      "case_id": "train__038__parietotemporal"
+    },
+    {
+      "index": 354,
+      "arm": "B",
+      "case_id": "train__038__random_1"
+    },
+    {
+      "index": 355,
+      "arm": "B",
+      "case_id": "train__038__random_2"
+    },
+    {
+      "index": 356,
+      "arm": "B",
+      "case_id": "train__041__bilateral"
+    },
+    {
+      "index": 357,
+      "arm": "B",
+      "case_id": "train__041__frontoorbital"
+    },
+    {
+      "index": 358,
+      "arm": "B",
+      "case_id": "train__041__parietotemporal"
+    },
+    {
+      "index": 359,
+      "arm": "B",
+      "case_id": "train__041__random_1"
+    },
+    {
+      "index": 360,
+      "arm": "B",
+      "case_id": "train__041__random_2"
+    },
+    {
+      "index": 361,
+      "arm": "B",
+      "case_id": "train__042__bilateral"
+    },
+    {
+      "index": 362,
+      "arm": "B",
+      "case_id": "train__042__frontoorbital"
+    },
+    {
+      "index": 363,
+      "arm": "B",
+      "case_id": "train__042__parietotemporal"
+    },
+    {
+      "index": 364,
+      "arm": "B",
+      "case_id": "train__042__random_1"
+    },
+    {
+      "index": 365,
+      "arm": "B",
+      "case_id": "train__042__random_2"
+    },
+    {
+      "index": 366,
+      "arm": "B",
+      "case_id": "train__047__bilateral"
+    },
+    {
+      "index": 367,
+      "arm": "B",
+      "case_id": "train__047__frontoorbital"
+    },
+    {
+      "index": 368,
+      "arm": "B",
+      "case_id": "train__047__parietotemporal"
+    },
+    {
+      "index": 369,
+      "arm": "B",
+      "case_id": "train__047__random_1"
+    },
+    {
+      "index": 370,
+      "arm": "B",
+      "case_id": "train__047__random_2"
+    },
+    {
+      "index": 371,
+      "arm": "B",
+      "case_id": "train__051__bilateral"
+    },
+    {
+      "index": 372,
+      "arm": "B",
+      "case_id": "train__051__frontoorbital"
+    },
+    {
+      "index": 373,
+      "arm": "B",
+      "case_id": "train__051__parietotemporal"
+    },
+    {
+      "index": 374,
+      "arm": "B",
+      "case_id": "train__051__random_1"
+    },
+    {
+      "index": 375,
+      "arm": "B",
+      "case_id": "train__051__random_2"
+    },
+    {
+      "index": 376,
+      "arm": "B",
+      "case_id": "train__053__bilateral"
+    },
+    {
+      "index": 377,
+      "arm": "B",
+      "case_id": "train__053__frontoorbital"
+    },
+    {
+      "index": 378,
+      "arm": "B",
+      "case_id": "train__053__parietotemporal"
+    },
+    {
+      "index": 379,
+      "arm": "B",
+      "case_id": "train__053__random_1"
+    },
+    {
+      "index": 380,
+      "arm": "B",
+      "case_id": "train__053__random_2"
+    },
+    {
+      "index": 381,
+      "arm": "B",
+      "case_id": "train__061__bilateral"
+    },
+    {
+      "index": 382,
+      "arm": "B",
+      "case_id": "train__061__frontoorbital"
+    },
+    {
+      "index": 383,
+      "arm": "B",
+      "case_id": "train__061__parietotemporal"
+    },
+    {
+      "index": 384,
+      "arm": "B",
+      "case_id": "train__061__random_1"
+    },
+    {
+      "index": 385,
+      "arm": "B",
+      "case_id": "train__061__random_2"
+    },
+    {
+      "index": 386,
+      "arm": "B",
+      "case_id": "train__066__bilateral"
+    },
+    {
+      "index": 387,
+      "arm": "B",
+      "case_id": "train__066__frontoorbital"
+    },
+    {
+      "index": 388,
+      "arm": "B",
+      "case_id": "train__066__parietotemporal"
+    },
+    {
+      "index": 389,
+      "arm": "B",
+      "case_id": "train__066__random_1"
+    },
+    {
+      "index": 390,
+      "arm": "B",
+      "case_id": "train__066__random_2"
+    },
+    {
+      "index": 391,
+      "arm": "B",
+      "case_id": "train__072__bilateral"
+    },
+    {
+      "index": 392,
+      "arm": "B",
+      "case_id": "train__072__frontoorbital"
+    },
+    {
+      "index": 393,
+      "arm": "B",
+      "case_id": "train__072__parietotemporal"
+    },
+    {
+      "index": 394,
+      "arm": "B",
+      "case_id": "train__072__random_1"
+    },
+    {
+      "index": 395,
+      "arm": "B",
+      "case_id": "train__072__random_2"
+    },
+    {
+      "index": 396,
+      "arm": "B",
+      "case_id": "train__076__bilateral"
+    },
+    {
+      "index": 397,
+      "arm": "B",
+      "case_id": "train__076__frontoorbital"
+    },
+    {
+      "index": 398,
+      "arm": "B",
+      "case_id": "train__076__parietotemporal"
+    },
+    {
+      "index": 399,
+      "arm": "B",
+      "case_id": "train__076__random_1"
+    },
+    {
+      "index": 400,
+      "arm": "B",
+      "case_id": "train__076__random_2"
+    },
+    {
+      "index": 401,
+      "arm": "B",
+      "case_id": "train__081__bilateral"
+    },
+    {
+      "index": 402,
+      "arm": "B",
+      "case_id": "train__081__frontoorbital"
+    },
+    {
+      "index": 403,
+      "arm": "B",
+      "case_id": "train__081__parietotemporal"
+    },
+    {
+      "index": 404,
+      "arm": "B",
+      "case_id": "train__081__random_1"
+    },
+    {
+      "index": 405,
+      "arm": "B",
+      "case_id": "train__081__random_2"
+    },
+    {
+      "index": 406,
+      "arm": "B",
+      "case_id": "train__094__bilateral"
+    },
+    {
+      "index": 407,
+      "arm": "B",
+      "case_id": "train__094__frontoorbital"
+    },
+    {
+      "index": 408,
+      "arm": "B",
+      "case_id": "train__094__parietotemporal"
+    },
+    {
+      "index": 409,
+      "arm": "B",
+      "case_id": "train__094__random_1"
+    },
+    {
+      "index": 410,
+      "arm": "B",
+      "case_id": "train__094__random_2"
+    },
+    {
+      "index": 411,
+      "arm": "B",
+      "case_id": "train__105__bilateral"
+    },
+    {
+      "index": 412,
+      "arm": "B",
+      "case_id": "train__105__frontoorbital"
+    },
+    {
+      "index": 413,
+      "arm": "B",
+      "case_id": "train__105__parietotemporal"
+    },
+    {
+      "index": 414,
+      "arm": "B",
+      "case_id": "train__105__random_1"
+    },
+    {
+      "index": 415,
+      "arm": "B",
+      "case_id": "train__105__random_2"
+    },
+    {
+      "index": 416,
+      "arm": "B",
+      "case_id": "train__107__bilateral"
+    },
+    {
+      "index": 417,
+      "arm": "B",
+      "case_id": "train__107__frontoorbital"
+    },
+    {
+      "index": 418,
+      "arm": "B",
+      "case_id": "train__107__parietotemporal"
+    },
+    {
+      "index": 419,
+      "arm": "B",
+      "case_id": "train__107__random_1"
+    },
+    {
+      "index": 420,
+      "arm": "B",
+      "case_id": "train__107__random_2"
+    },
+    {
+      "index": 421,
+      "arm": "S",
+      "case_id": "train__001__bilateral"
+    },
+    {
+      "index": 422,
+      "arm": "S",
+      "case_id": "train__001__frontoorbital"
+    },
+    {
+      "index": 423,
+      "arm": "S",
+      "case_id": "train__001__parietotemporal"
+    },
+    {
+      "index": 424,
+      "arm": "S",
+      "case_id": "train__001__random_1"
+    },
+    {
+      "index": 425,
+      "arm": "S",
+      "case_id": "train__001__random_2"
+    },
+    {
+      "index": 426,
+      "arm": "S",
+      "case_id": "train__003__bilateral"
+    },
+    {
+      "index": 427,
+      "arm": "S",
+      "case_id": "train__003__frontoorbital"
+    },
+    {
+      "index": 428,
+      "arm": "S",
+      "case_id": "train__003__parietotemporal"
+    },
+    {
+      "index": 429,
+      "arm": "S",
+      "case_id": "train__003__random_1"
+    },
+    {
+      "index": 430,
+      "arm": "S",
+      "case_id": "train__003__random_2"
+    },
+    {
+      "index": 431,
+      "arm": "S",
+      "case_id": "train__012__bilateral"
+    },
+    {
+      "index": 432,
+      "arm": "S",
+      "case_id": "train__012__frontoorbital"
+    },
+    {
+      "index": 433,
+      "arm": "S",
+      "case_id": "train__012__parietotemporal"
+    },
+    {
+      "index": 434,
+      "arm": "S",
+      "case_id": "train__012__random_1"
+    },
+    {
+      "index": 435,
+      "arm": "S",
+      "case_id": "train__012__random_2"
+    },
+    {
+      "index": 436,
+      "arm": "S",
+      "case_id": "train__013__bilateral"
+    },
+    {
+      "index": 437,
+      "arm": "S",
+      "case_id": "train__013__frontoorbital"
+    },
+    {
+      "index": 438,
+      "arm": "S",
+      "case_id": "train__013__parietotemporal"
+    },
+    {
+      "index": 439,
+      "arm": "S",
+      "case_id": "train__013__random_1"
+    },
+    {
+      "index": 440,
+      "arm": "S",
+      "case_id": "train__013__random_2"
+    },
+    {
+      "index": 441,
+      "arm": "S",
+      "case_id": "train__025__bilateral"
+    },
+    {
+      "index": 442,
+      "arm": "S",
+      "case_id": "train__025__frontoorbital"
+    },
+    {
+      "index": 443,
+      "arm": "S",
+      "case_id": "train__025__parietotemporal"
+    },
+    {
+      "index": 444,
+      "arm": "S",
+      "case_id": "train__025__random_1"
+    },
+    {
+      "index": 445,
+      "arm": "S",
+      "case_id": "train__025__random_2"
+    },
+    {
+      "index": 446,
+      "arm": "S",
+      "case_id": "train__026__bilateral"
+    },
+    {
+      "index": 447,
+      "arm": "S",
+      "case_id": "train__026__frontoorbital"
+    },
+    {
+      "index": 448,
+      "arm": "S",
+      "case_id": "train__026__parietotemporal"
+    },
+    {
+      "index": 449,
+      "arm": "S",
+      "case_id": "train__026__random_1"
+    },
+    {
+      "index": 450,
+      "arm": "S",
+      "case_id": "train__026__random_2"
+    },
+    {
+      "index": 451,
+      "arm": "S",
+      "case_id": "train__036__bilateral"
+    },
+    {
+      "index": 452,
+      "arm": "S",
+      "case_id": "train__036__frontoorbital"
+    },
+    {
+      "index": 453,
+      "arm": "S",
+      "case_id": "train__036__parietotemporal"
+    },
+    {
+      "index": 454,
+      "arm": "S",
+      "case_id": "train__036__random_1"
+    },
+    {
+      "index": 455,
+      "arm": "S",
+      "case_id": "train__036__random_2"
+    },
+    {
+      "index": 456,
+      "arm": "S",
+      "case_id": "train__038__bilateral"
+    },
+    {
+      "index": 457,
+      "arm": "S",
+      "case_id": "train__038__frontoorbital"
+    },
+    {
+      "index": 458,
+      "arm": "S",
+      "case_id": "train__038__parietotemporal"
+    },
+    {
+      "index": 459,
+      "arm": "S",
+      "case_id": "train__038__random_1"
+    },
+    {
+      "index": 460,
+      "arm": "S",
+      "case_id": "train__038__random_2"
+    },
+    {
+      "index": 461,
+      "arm": "S",
+      "case_id": "train__041__bilateral"
+    },
+    {
+      "index": 462,
+      "arm": "S",
+      "case_id": "train__041__frontoorbital"
+    },
+    {
+      "index": 463,
+      "arm": "S",
+      "case_id": "train__041__parietotemporal"
+    },
+    {
+      "index": 464,
+      "arm": "S",
+      "case_id": "train__041__random_1"
+    },
+    {
+      "index": 465,
+      "arm": "S",
+      "case_id": "train__041__random_2"
+    },
+    {
+      "index": 466,
+      "arm": "S",
+      "case_id": "train__042__bilateral"
+    },
+    {
+      "index": 467,
+      "arm": "S",
+      "case_id": "train__042__frontoorbital"
+    },
+    {
+      "index": 468,
+      "arm": "S",
+      "case_id": "train__042__parietotemporal"
+    },
+    {
+      "index": 469,
+      "arm": "S",
+      "case_id": "train__042__random_1"
+    },
+    {
+      "index": 470,
+      "arm": "S",
+      "case_id": "train__042__random_2"
+    },
+    {
+      "index": 471,
+      "arm": "S",
+      "case_id": "train__047__bilateral"
+    },
+    {
+      "index": 472,
+      "arm": "S",
+      "case_id": "train__047__frontoorbital"
+    },
+    {
+      "index": 473,
+      "arm": "S",
+      "case_id": "train__047__parietotemporal"
+    },
+    {
+      "index": 474,
+      "arm": "S",
+      "case_id": "train__047__random_1"
+    },
+    {
+      "index": 475,
+      "arm": "S",
+      "case_id": "train__047__random_2"
+    },
+    {
+      "index": 476,
+      "arm": "S",
+      "case_id": "train__051__bilateral"
+    },
+    {
+      "index": 477,
+      "arm": "S",
+      "case_id": "train__051__frontoorbital"
+    },
+    {
+      "index": 478,
+      "arm": "S",
+      "case_id": "train__051__parietotemporal"
+    },
+    {
+      "index": 479,
+      "arm": "S",
+      "case_id": "train__051__random_1"
+    },
+    {
+      "index": 480,
+      "arm": "S",
+      "case_id": "train__051__random_2"
+    },
+    {
+      "index": 481,
+      "arm": "S",
+      "case_id": "train__053__bilateral"
+    },
+    {
+      "index": 482,
+      "arm": "S",
+      "case_id": "train__053__frontoorbital"
+    },
+    {
+      "index": 483,
+      "arm": "S",
+      "case_id": "train__053__parietotemporal"
+    },
+    {
+      "index": 484,
+      "arm": "S",
+      "case_id": "train__053__random_1"
+    },
+    {
+      "index": 485,
+      "arm": "S",
+      "case_id": "train__053__random_2"
+    },
+    {
+      "index": 486,
+      "arm": "S",
+      "case_id": "train__061__bilateral"
+    },
+    {
+      "index": 487,
+      "arm": "S",
+      "case_id": "train__061__frontoorbital"
+    },
+    {
+      "index": 488,
+      "arm": "S",
+      "case_id": "train__061__parietotemporal"
+    },
+    {
+      "index": 489,
+      "arm": "S",
+      "case_id": "train__061__random_1"
+    },
+    {
+      "index": 490,
+      "arm": "S",
+      "case_id": "train__061__random_2"
+    },
+    {
+      "index": 491,
+      "arm": "S",
+      "case_id": "train__066__bilateral"
+    },
+    {
+      "index": 492,
+      "arm": "S",
+      "case_id": "train__066__frontoorbital"
+    },
+    {
+      "index": 493,
+      "arm": "S",
+      "case_id": "train__066__parietotemporal"
+    },
+    {
+      "index": 494,
+      "arm": "S",
+      "case_id": "train__066__random_1"
+    },
+    {
+      "index": 495,
+      "arm": "S",
+      "case_id": "train__066__random_2"
+    },
+    {
+      "index": 496,
+      "arm": "S",
+      "case_id": "train__072__bilateral"
+    },
+    {
+      "index": 497,
+      "arm": "S",
+      "case_id": "train__072__frontoorbital"
+    },
+    {
+      "index": 498,
+      "arm": "S",
+      "case_id": "train__072__parietotemporal"
+    },
+    {
+      "index": 499,
+      "arm": "S",
+      "case_id": "train__072__random_1"
+    },
+    {
+      "index": 500,
+      "arm": "S",
+      "case_id": "train__072__random_2"
+    },
+    {
+      "index": 501,
+      "arm": "S",
+      "case_id": "train__076__bilateral"
+    },
+    {
+      "index": 502,
+      "arm": "S",
+      "case_id": "train__076__frontoorbital"
+    },
+    {
+      "index": 503,
+      "arm": "S",
+      "case_id": "train__076__parietotemporal"
+    },
+    {
+      "index": 504,
+      "arm": "S",
+      "case_id": "train__076__random_1"
+    },
+    {
+      "index": 505,
+      "arm": "S",
+      "case_id": "train__076__random_2"
+    },
+    {
+      "index": 506,
+      "arm": "S",
+      "case_id": "train__081__bilateral"
+    },
+    {
+      "index": 507,
+      "arm": "S",
+      "case_id": "train__081__frontoorbital"
+    },
+    {
+      "index": 508,
+      "arm": "S",
+      "case_id": "train__081__parietotemporal"
+    },
+    {
+      "index": 509,
+      "arm": "S",
+      "case_id": "train__081__random_1"
+    },
+    {
+      "index": 510,
+      "arm": "S",
+      "case_id": "train__081__random_2"
+    },
+    {
+      "index": 511,
+      "arm": "S",
+      "case_id": "train__094__bilateral"
+    },
+    {
+      "index": 512,
+      "arm": "S",
+      "case_id": "train__094__frontoorbital"
+    },
+    {
+      "index": 513,
+      "arm": "S",
+      "case_id": "train__094__parietotemporal"
+    },
+    {
+      "index": 514,
+      "arm": "S",
+      "case_id": "train__094__random_1"
+    },
+    {
+      "index": 515,
+      "arm": "S",
+      "case_id": "train__094__random_2"
+    },
+    {
+      "index": 516,
+      "arm": "S",
+      "case_id": "train__105__bilateral"
+    },
+    {
+      "index": 517,
+      "arm": "S",
+      "case_id": "train__105__frontoorbital"
+    },
+    {
+      "index": 518,
+      "arm": "S",
+      "case_id": "train__105__parietotemporal"
+    },
+    {
+      "index": 519,
+      "arm": "S",
+      "case_id": "train__105__random_1"
+    },
+    {
+      "index": 520,
+      "arm": "S",
+      "case_id": "train__105__random_2"
+    },
+    {
+      "index": 521,
+      "arm": "S",
+      "case_id": "train__107__bilateral"
+    },
+    {
+      "index": 522,
+      "arm": "S",
+      "case_id": "train__107__frontoorbital"
+    },
+    {
+      "index": 523,
+      "arm": "S",
+      "case_id": "train__107__parietotemporal"
+    },
+    {
+      "index": 524,
+      "arm": "S",
+      "case_id": "train__107__random_1"
+    },
+    {
+      "index": 525,
+      "arm": "S",
+      "case_id": "train__107__random_2"
+    }
+  ],
+  "historical_N_reference": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p7_ba_c_v1\\P7_BA_C_formal_post_prediction_freeze_receipt_v1.json",
+    "bytes": 8816,
+    "sha256": "6d501b90296288aef46a5ec27a8e27efe1bde7bbc32aedd7f948645ff0023237"
+  },
+  "N_historical_and_common_Q_identity": "Independently checked after prediction freeze with already-frozen numeric/score tolerances; no tuning of tolerances from new results.",
+  "planned_install_root": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_native525_20261129_v1",
+  "planned_output": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_NRHBS_C_native525_vtsubp_v1",
+  "whole_matrix_budget": {
+    "status": "C1_FOUR_ARM_MATRIX_BUDGET_LOCK_NOT_EXECUTION_AUTHORIZATION",
+    "arm_order": [
+      "R",
+      "H",
+      "B",
+      "S"
+    ],
+    "N_updates": 0,
+    "per_arm": {
+      "optimizer_steps": 780,
+      "FC_forward": 780,
+      "backward": 780,
+      "exposures": 6240,
+      "dropped_positions": 60,
+      "full_model_forward": 0
+    },
+    "total_training": {
+      "optimizer_steps": 3120,
+      "FC_forward": 3120,
+      "backward": 3120,
+      "exposures": 24960,
+      "dropped_positions": 240,
+      "full_model_forward": 0,
+      "autograd_grad": 30
+    },
+    "gradient_monitor_steps": [
+      1,
+      39,
+      195,
+      390,
+      780
+    ],
+    "gradient_monitor": {
+      "R": 0,
+      "H": 10,
+      "B": 10,
+      "S": 10
+    },
+    "prediction_not_authorized": {
+      "N_R_H_B_S_native_forward": 525,
+      "per_arm_cases": 105
+    },
+    "time_budget": {
+      "training_per_arm_wall_seconds": 1800,
+      "total_training_wall_seconds": 7200,
+      "native_prediction_seconds": 3600,
+      "CPU_scoring_seconds": 7200,
+      "archive_transfer_seconds": 3600,
+      "freeze_audit_reserve_seconds": 14400,
+      "total_remaining_phase_seconds": 36000,
+      "hard_deadline_Asia_Shanghai": "2026-11-30T23:59:00+08:00",
+      "hard_deadline_UTC": "2026-11-30T15:59:00+00:00"
+    },
+    "resource_budget": {
+      "training_output_cap_each_bytes": 2147483648,
+      "prediction_output_reserve_bytes": 2147483648,
+      "minimum_disk_reserve_bytes": 4294967296,
+      "conservative_total_remaining_storage_bytes": 15032385536
+    },
+    "timing_basis": "Admitted measured FC+loss+backward P50 only; 30-minute per-arm ceilings are conservative budgets including optimizer, fingerprints and I/O, not measured duration predictions.",
+    "GPU_reservation_guaranteed": false,
+    "same_GPU_group_window_confirmation_required_before_first_training_execution": true,
+    "no_partial_matrix_for_candidate_selection": true,
+    "deadline_or_resource_insufficiency": "TIME_BUDGET_STOP; do not drop controls or extend training",
+    "training_authorized": false,
+    "fold": "C"
+  },
+  "execution_authorized": false
+}

@@ -1,0 +1,873 @@
+{
+  "status": "STATIC_P1_CALL_LEDGER_LOCK_NO_GPU_EXECUTION",
+  "original_limits": {
+    "full_forward_total_max": 335,
+    "extra_FC_forward_total_max": 50
+  },
+  "already_consumed": {
+    "full_forward": 315,
+    "native_FC_calls": 315,
+    "extra_FC_forward": 15,
+    "loss": 0,
+    "autograd_grad": 0,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "this_P1_request_max": {
+    "full_forward": 20,
+    "native_FC_calls_inside_full": 20,
+    "extra_FC_forward": 35,
+    "total_FC_calls": 55,
+    "autograd_grad": 23,
+    "backward": 28,
+    "optimizer_step": 0
+  },
+  "cumulative_max": {
+    "full_forward": 335,
+    "native_FC_calls": 335,
+    "extra_FC_forward": 50,
+    "total_FC_calls": 385,
+    "autograd_grad": 23,
+    "backward": 28,
+    "optimizer_step": 0
+  },
+  "full_forward_schedule": [
+    {
+      "call": 1,
+      "phase": "native_repeat",
+      "case_id": "train__000__bilateral",
+      "repeat": 1,
+      "grad_enabled": false
+    },
+    {
+      "call": 2,
+      "phase": "native_repeat",
+      "case_id": "train__000__bilateral",
+      "repeat": 2,
+      "grad_enabled": false
+    },
+    {
+      "call": 3,
+      "phase": "native_repeat",
+      "case_id": "train__000__bilateral",
+      "repeat": 3,
+      "grad_enabled": false
+    },
+    {
+      "call": 4,
+      "phase": "native_repeat",
+      "case_id": "train__000__bilateral",
+      "repeat": 4,
+      "grad_enabled": false
+    },
+    {
+      "call": 5,
+      "phase": "native_repeat",
+      "case_id": "train__000__bilateral",
+      "repeat": 5,
+      "grad_enabled": false
+    },
+    {
+      "call": 6,
+      "phase": "native_repeat",
+      "case_id": "train__017__frontoorbital",
+      "repeat": 1,
+      "grad_enabled": false
+    },
+    {
+      "call": 7,
+      "phase": "native_repeat",
+      "case_id": "train__017__frontoorbital",
+      "repeat": 2,
+      "grad_enabled": false
+    },
+    {
+      "call": 8,
+      "phase": "native_repeat",
+      "case_id": "train__017__frontoorbital",
+      "repeat": 3,
+      "grad_enabled": false
+    },
+    {
+      "call": 9,
+      "phase": "native_repeat",
+      "case_id": "train__017__frontoorbital",
+      "repeat": 4,
+      "grad_enabled": false
+    },
+    {
+      "call": 10,
+      "phase": "native_repeat",
+      "case_id": "train__017__frontoorbital",
+      "repeat": 5,
+      "grad_enabled": false
+    },
+    {
+      "call": 11,
+      "phase": "initial_state_load_path",
+      "arm": "N",
+      "case_id": "train__000__bilateral",
+      "grad_enabled": false
+    },
+    {
+      "call": 12,
+      "phase": "initial_state_load_path",
+      "arm": "N",
+      "case_id": "train__017__frontoorbital",
+      "grad_enabled": false
+    },
+    {
+      "call": 13,
+      "phase": "initial_state_load_path",
+      "arm": "R",
+      "case_id": "train__000__bilateral",
+      "grad_enabled": false
+    },
+    {
+      "call": 14,
+      "phase": "initial_state_load_path",
+      "arm": "R",
+      "case_id": "train__017__frontoorbital",
+      "grad_enabled": false
+    },
+    {
+      "call": 15,
+      "phase": "initial_state_load_path",
+      "arm": "H",
+      "case_id": "train__000__bilateral",
+      "grad_enabled": false
+    },
+    {
+      "call": 16,
+      "phase": "initial_state_load_path",
+      "arm": "H",
+      "case_id": "train__017__frontoorbital",
+      "grad_enabled": false
+    },
+    {
+      "call": 17,
+      "phase": "initial_state_load_path",
+      "arm": "B",
+      "case_id": "train__000__bilateral",
+      "grad_enabled": false
+    },
+    {
+      "call": 18,
+      "phase": "initial_state_load_path",
+      "arm": "B",
+      "case_id": "train__017__frontoorbital",
+      "grad_enabled": false
+    },
+    {
+      "call": 19,
+      "phase": "initial_state_load_path",
+      "arm": "S",
+      "case_id": "train__000__bilateral",
+      "grad_enabled": false
+    },
+    {
+      "call": 20,
+      "phase": "initial_state_load_path",
+      "arm": "S",
+      "case_id": "train__017__frontoorbital",
+      "grad_enabled": false
+    }
+  ],
+  "extra_FC_schedule": [
+    {
+      "call": 1,
+      "phase": "B8_replay_equivalence",
+      "batch": [
+        "train__000__bilateral",
+        "train__001__bilateral",
+        "train__002__bilateral",
+        "train__003__frontoorbital",
+        "train__006__frontoorbital",
+        "train__009__frontoorbital",
+        "train__012__parietotemporal",
+        "train__013__parietotemporal"
+      ],
+      "padding": false,
+      "grad_enabled": false
+    },
+    {
+      "call": 2,
+      "phase": "B8_replay_equivalence",
+      "batch": [
+        "train__017__parietotemporal",
+        "train__018__random_1",
+        "train__019__random_1",
+        "train__021__random_1",
+        "train__023__random_2",
+        "train__024__random_2",
+        "train__025__random_2",
+        "train__025__random_2"
+      ],
+      "padding": true,
+      "grad_enabled": false
+    },
+    {
+      "call": 3,
+      "phase": "calibration",
+      "batch_index": 0,
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "grad_enabled": true,
+      "objectives": [
+        "L0",
+        "W",
+        "U",
+        "V"
+      ],
+      "autograd_grad_calls": 7
+    },
+    {
+      "call": 4,
+      "phase": "calibration",
+      "batch_index": 1,
+      "batch": [
+        "train__045__random_1",
+        "train__058__random_2",
+        "train__002__bilateral",
+        "train__019__frontoorbital",
+        "train__034__parietotemporal",
+        "train__047__random_1",
+        "train__061__random_2",
+        "train__003__bilateral"
+      ],
+      "grad_enabled": true,
+      "objectives": [
+        "L0",
+        "W",
+        "U",
+        "V"
+      ],
+      "autograd_grad_calls": 4
+    },
+    {
+      "call": 5,
+      "phase": "calibration",
+      "batch_index": 2,
+      "batch": [
+        "train__021__frontoorbital",
+        "train__035__parietotemporal",
+        "train__049__random_1",
+        "train__063__random_2",
+        "train__006__bilateral",
+        "train__023__frontoorbital",
+        "train__036__parietotemporal",
+        "train__051__random_1"
+      ],
+      "grad_enabled": true,
+      "objectives": [
+        "L0",
+        "W",
+        "U",
+        "V"
+      ],
+      "autograd_grad_calls": 4
+    },
+    {
+      "call": 6,
+      "phase": "calibration",
+      "batch_index": 3,
+      "batch": [
+        "train__066__random_2",
+        "train__009__bilateral",
+        "train__024__frontoorbital",
+        "train__038__parietotemporal",
+        "train__053__random_1",
+        "train__067__random_2",
+        "train__012__bilateral",
+        "train__025__frontoorbital"
+      ],
+      "grad_enabled": true,
+      "objectives": [
+        "L0",
+        "W",
+        "U",
+        "V"
+      ],
+      "autograd_grad_calls": 4
+    },
+    {
+      "call": 7,
+      "phase": "calibration",
+      "batch_index": 4,
+      "batch": [
+        "train__039__parietotemporal",
+        "train__055__random_1",
+        "train__071__random_2",
+        "train__013__bilateral",
+        "train__026__frontoorbital",
+        "train__041__parietotemporal",
+        "train__056__random_1",
+        "train__072__random_2"
+      ],
+      "grad_enabled": true,
+      "objectives": [
+        "L0",
+        "W",
+        "U",
+        "V"
+      ],
+      "autograd_grad_calls": 4
+    },
+    {
+      "call": 8,
+      "phase": "arm_resource_timing",
+      "arm": "R",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 9,
+      "phase": "arm_resource_timing",
+      "arm": "R",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 10,
+      "phase": "arm_resource_timing",
+      "arm": "R",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 11,
+      "phase": "arm_resource_timing",
+      "arm": "R",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 12,
+      "phase": "arm_resource_timing",
+      "arm": "R",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 13,
+      "phase": "arm_resource_timing",
+      "arm": "R",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 14,
+      "phase": "arm_resource_timing",
+      "arm": "R",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 15,
+      "phase": "arm_resource_timing",
+      "arm": "H",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 16,
+      "phase": "arm_resource_timing",
+      "arm": "H",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 17,
+      "phase": "arm_resource_timing",
+      "arm": "H",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 18,
+      "phase": "arm_resource_timing",
+      "arm": "H",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 19,
+      "phase": "arm_resource_timing",
+      "arm": "H",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 20,
+      "phase": "arm_resource_timing",
+      "arm": "H",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 21,
+      "phase": "arm_resource_timing",
+      "arm": "H",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 22,
+      "phase": "arm_resource_timing",
+      "arm": "B",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 23,
+      "phase": "arm_resource_timing",
+      "arm": "B",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 24,
+      "phase": "arm_resource_timing",
+      "arm": "B",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 25,
+      "phase": "arm_resource_timing",
+      "arm": "B",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 26,
+      "phase": "arm_resource_timing",
+      "arm": "B",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 27,
+      "phase": "arm_resource_timing",
+      "arm": "B",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 28,
+      "phase": "arm_resource_timing",
+      "arm": "B",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 29,
+      "phase": "arm_resource_timing",
+      "arm": "S",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 30,
+      "phase": "arm_resource_timing",
+      "arm": "S",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": true,
+      "measured": false,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 31,
+      "phase": "arm_resource_timing",
+      "arm": "S",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 32,
+      "phase": "arm_resource_timing",
+      "arm": "S",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 33,
+      "phase": "arm_resource_timing",
+      "arm": "S",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 34,
+      "phase": "arm_resource_timing",
+      "arm": "S",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    },
+    {
+      "call": 35,
+      "phase": "arm_resource_timing",
+      "arm": "S",
+      "batch": [
+        "train__000__bilateral",
+        "train__017__frontoorbital",
+        "train__028__parietotemporal",
+        "train__042__random_1",
+        "train__057__random_2",
+        "train__001__bilateral",
+        "train__018__frontoorbital",
+        "train__031__parietotemporal"
+      ],
+      "warmup": false,
+      "measured": true,
+      "backward_calls": 1,
+      "optimizer_step": 0
+    }
+  ],
+  "static_amendment": {
+    "original_calibration_autograd_calls": 20,
+    "numerical_reference_and_repeat_autograd_calls": 3,
+    "total": 23,
+    "scope": "Accounting clarification before any new GPU execution; no additional full/FC forward or optimizer step.",
+    "original_plan_rule": "Section6.3 requires a unique statically revised ledger before GPU calls if the real graph needs additional accounting.",
+    "additional_calls": [
+      "Unmodified original L0 on first batch prediction; reference FC+P gradients.",
+      "Repeat unmodified original L0 on same prediction; record original-path repeat noise.",
+      "Repeat reused-distance L0 on same prediction; record bridge-path repeat noise."
+    ],
+    "sharing": "Reuse first calibration FC prediction graph. Collect FC parameter and P gradients in one autograd.grad tuple per scalar objective.",
+    "memory_rule": "Free each objective-specific dense-distance graph before constructing the next numeric reference. Preserve only required FC graph; never overlap duplicate full pairwise matrices for auxiliaries."
+  },
+  "no_dynamic_budget_extension": true,
+  "no_automatic_retry": true
+}

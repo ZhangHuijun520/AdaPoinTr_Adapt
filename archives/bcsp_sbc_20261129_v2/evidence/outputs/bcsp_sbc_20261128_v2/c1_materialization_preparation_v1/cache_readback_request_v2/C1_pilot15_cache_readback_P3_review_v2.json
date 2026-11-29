@@ -1,0 +1,64 @@
+{
+  "status": "C1_PILOT15_CACHE_READBACK_REVISION_P3_PASS_PENDING_FRESH_READINESS_INSTALL_AND_EXECUTION",
+  "review_type": "Bounded local source and evidence review; not independent external review",
+  "prior_P3": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\C1_pilot15_final_P3_review_v1.json",
+    "bytes": 4067,
+    "sha256": "382d920e5539e68e6bbf753d02a6110259bf827ca0a94a7ca0e733acd0928f92"
+  },
+  "failed_freeze_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\failed_pilot_freeze_audit_v1\\failed_pilot_freeze_receipt_v1.json",
+    "bytes": 1145,
+    "sha256": "6d9adaad3dd112cf52ab6e0f5a21d9f0d64647b5788620cf02a224f9725b29b4"
+  },
+  "CPU_regression": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\cache_readback_CPU_validation_v2\\CPU_receipt_v2.json",
+    "bytes": 2423,
+    "sha256": "623a123743b6e6ca4ca99ae9c3557594826318479917eb8c6b0d00826d0636fa"
+  },
+  "new_worker": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\sbc_C_pilot15_entry_v2.py",
+    "bytes": 10100,
+    "sha256": "7a9d6c7074f82a3052a7c878f30a9d1d39ceb1d3577a25b470590d0572d4a83b"
+  },
+  "checks": [
+    "Exactly one line added to payload read allowlist; only output/<fixed case_id>.npz reads added.",
+    "Original non-symlink checks, frozen input allowlist and output-only write guard remain byte-identical.",
+    "Real Python audit-hook subprocess reproduces old rejection and verifies new hash/archive readback plus denial of unlisted output, foreign data, traversal and outside writes.",
+    "Model, native observer, constructor, checkpoint, 15 cases, ordered labels, seeds, loss-free 15/15 contract and support thresholds remain unchanged.",
+    "Prior artificial run test disabled the data audit hook; prior main test replaced run with a sentinel. Those checks did not exercise this failed readback and are not represented as sufficient evidence.",
+    "Failed v1 request/control/output/cache remain untouched; no cached case is reused or counted as an admitted result.",
+    "New worker/request use a new installation root; unchanged constructor/scope/15 labels are exact hash-bound reuse assets.",
+    "New request/control/output paths are distinct from the failed attempt; existence and resource checks remain required before installation and execution."
+  ],
+  "limitations": [
+    "CPU regression is artificial stdlib I/O, not a successful real Mamba/CUDA collection or E/J support gate.",
+    "Final state/RNG equality was not reached in v1; remains unknown.",
+    "No new remote readiness check performed for v2; device identity and target absence are pending revalidation.",
+    "Historical C mother GPU differs from current collection device; original same-device condition is not retroactively met."
+  ],
+  "prior_attempt_recorded_dispatches": {
+    "full_forward": 1,
+    "cache_FC_replay": 1,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "proposed_new_attempt_counts": {
+    "full_forward": 15,
+    "cache_FC_replay": 15,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "lifecycle_planned_dispatch_total": {
+    "full_forward": 16,
+    "cache_FC_replay": 16,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "remote_writes": 0,
+  "model_calls": 0,
+  "execution_authorized": false
+}

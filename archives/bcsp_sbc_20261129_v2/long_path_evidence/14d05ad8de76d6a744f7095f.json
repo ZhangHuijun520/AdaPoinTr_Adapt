@@ -1,0 +1,88 @@
+{
+  "status": "FORMAL_READONLY_DEPLOYMENT128_POST_MEASUREMENT_FREEZE_AUDIT_PASS",
+  "timestamp": "2026-11-29T14:24:45.390250+08:00",
+  "request_sha256": "418eeb006b144d9fa25b1fd6d860f056982428c49c0304be3fe4d118491b7de7",
+  "identity": {
+    "hostname": "shu-common-25721452-notebook-vtsubp-0",
+    "uid": 1000,
+    "gpu_uuid": "GPU-1b715c07-735d-20b4-0ec3-5e7d849f49c3",
+    "gpu_name": "NVIDIA GeForce RTX 4090 D",
+    "driver_version": "550.107.02",
+    "total_MiB": "24564",
+    "python_realpath": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+    "python_version": "3.10.20",
+    "torch_version": "2.4.1+cu118",
+    "numpy_version": "2.2.6",
+    "timm_version": "1.0.27",
+    "torch_cuda_version": "11.8"
+  },
+  "counts": {
+    "forward": 128,
+    "warmup_forward": 8,
+    "measured_forward": 120,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_step": 0,
+    "extra_FC_replay": 0
+  },
+  "output_files": 7,
+  "output_hashes": {
+    "completion.json": [
+      382,
+      "8217cce912ddd44afd54a34ba4c3c9da532b92bac15ea76e6b0c60cd6dec4c08"
+    ],
+    "events.jsonl": [
+      25726,
+      "d93b866d9a3ad20dcb8a82dcc396463c0e1e92b6828f0a3061888ec557977550"
+    ],
+    "measurements.jsonl": [
+      97489,
+      "ac7336a764d6363add150a12af29ca585a57c836f36f691051185336a87346c5"
+    ],
+    "model_state_fingerprints.json": [
+      376396,
+      "4039a106af8abd00de9694475f29760c84ce85f94905c0ee92e6f9c910d37c7a"
+    ],
+    "resources.jsonl": [
+      26549,
+      "7217fffd773a5624bd28da9290e43266520f9f519cf1a9e4cb9bf6db64db6345"
+    ],
+    "started.json": [
+      672,
+      "79801874c1abfff6cf20ddeeed9de2bd33ed16155cc49cc6ff94c3bdf645c8a6"
+    ],
+    "timing_summary.json": [
+      3263,
+      "b88e622c73461c5a5edcda7a759f88d280df38e011b78d5f88c9d62a20300778"
+    ]
+  },
+  "installed_and_control_files": 6,
+  "reused_assets_fresh_hash_verified": 71,
+  "all_output_and_reused_hashes_verified": true,
+  "inventory_before_after_identical": true,
+  "full128_schedule_and256_events_verified": true,
+  "all120_measured_samples_preserved": true,
+  "independent_P50_P95_allocated_reserved_SMI_reconstruction": true,
+  "state_buffers_modes_requires_grad_combined_RNG_unchanged": true,
+  "N_S_full_state_maps_match_frozen_checkpoints": true,
+  "repeat_output_hash_identity": true,
+  "common_N_S_coarse_output_hash_identity": true,
+  "frozen_recorded_numerical_bound_verified": true,
+  "recorded_resource_samples": 141,
+  "all_recorded_resources_pass": true,
+  "exit_code": 0,
+  "no_live_worker_launcher": true,
+  "original_training_to_inference_same_GPU_criterion_met": false,
+  "cross_device_deviation_retained": true,
+  "remote_writes": 0,
+  "model_imports": 0,
+  "new_forward_calls": 0,
+  "repeated_timing": false,
+  "gate_decision_performed_in_audit": false,
+  "limitations": [
+    "Synchronization boundaries are verified by exact frozen source and prior CPU contract tests; this read-only audit does not replay GPU execution",
+    "SMI maxima are sampled occupancy maxima, not guaranteed instantaneous hardware peaks",
+    "Model loading/switching and output checks are excluded from native timing and separately recorded",
+    "Historical training-through-inference sameGPU condition remains unmet despite accepted device deviation"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "status": "S_D_MINIMAL_ENTRY_CPU_PAIRING_AND_READINESS_REVIEW_PASS",
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_s_d_preparation_v1\\CPU_validation_v2\\receipt_v1.json",
+    "bytes": 3542,
+    "sha256": "ffe3ee1e753d0c86c7bab0ae650541f65e6af220672a7ae3ab29b6d5d12a6a0e"
+  },
+  "current_readiness": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_s_d_preparation_v1\\server_readonly_mt93wz_v1\\readiness_receipt_v1.json",
+    "bytes": 4445,
+    "sha256": "bb5dabbd35f009ad1e33d27dec1681c1a4acc7ae0fce0412d61c002742c14fac"
+  },
+  "paired_R_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+    "bytes": 3105,
+    "sha256": "560ceb440c403a4b22cb3071b3d722234cac65ada54849c0db3a2f200f1e3546"
+  },
+  "paired_H_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_h_d_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+    "bytes": 3432,
+    "sha256": "9f133037a7a5b17bcb0ca83af00abc5b0546f0ec4448764941a4854d5b5ef832"
+  },
+  "paired_B_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_b_d_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+    "bytes": 3435,
+    "sha256": "f876758d3285b8fafb0d3a02b3f36692560d007878aceb06033fe706b2224c93"
+  },
+  "CPU_v1_failure_preserved": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_s_d_preparation_v1\\CPU_validation_v1\\receipt_v1.json",
+    "bytes": 3152,
+    "sha256": "b5f905de93bbb2e8505fde8c7e4fe51f50adf93863c31e6637774c09b0cc58cb"
+  },
+  "checks": {
+    "seven_CPU_checks_pass": true,
+    "actual315_training_cache_GT_EJ_labels_physical_scale_loading_verified": true,
+    "actual_batch_EJ_labels_and_physical_scale_binding_verified": true,
+    "shared_core_adapter_loss_unchanged": true,
+    "original_mother_not_trained_R_checkpoint": true,
+    "same_full_initial_state_and_starting_RNG": true,
+    "same_frozen780_batch_order": true,
+    "same6240_exposures60_drops": true,
+    "fixed_lambda_band": true,
+    "ten_monitor_autograd_calls_at_five_frozen_steps": true,
+    "only_native_FC442976_parameters_updated": true,
+    "equal_EJ_regional_band_weights": true,
+    "all_saturated_region_rows_included": true,
+    "one_to_three_mm_smoothstep_and_scale_gradient_CPU_verified": true,
+    "all1060_reused_files_freshly_hashed": true,
+    "same_GPU_and_new_targets_absent": true,
+    "whole_matrix_storage_and_deadline_feasible": true,
+    "no_inherited_R_training_authorization": true
+  },
+  "disclosures": [
+    "CPU verification includes artificial FC/AdamW updates and real315-case GT/EJ-label/scale loading/binding; no real training or GPU call was performed.",
+    "Existing admitted CUDA evidence is reused for unchanged native FC/loss/gradient paths; CPU PASS alone is not a new CUDA result or scientific effectiveness result.",
+    "S restarts original donor plus fresh optimizer; R/H/B final trained weights are bound solely as pairing evidence and never used as S initial weights.",
+    "Finite CUDA gradient nondeterminism remains disclosed; exact seed and starting RNG do not guarantee bitwise-identical training trajectories.",
+    "CPUv1 failure is preserved: a six-point artificial fixture violated the unchanged minimum32-per-region guard. CPUv2 repeats each fixture row32times, preserving proportions and the formula, and adjusts the analytic per-row gradient accordingly; production entry/loss/guards unchanged.",
+    "Readiness is a snapshot, not a GPU reservation; resources and the unchanged full-matrix deadline/storage guards must be rechecked before execution."
+  ],
+  "server_writes": 0,
+  "training_updates": 0,
+  "GPU_calls": 0,
+  "training_authorized": false
+}

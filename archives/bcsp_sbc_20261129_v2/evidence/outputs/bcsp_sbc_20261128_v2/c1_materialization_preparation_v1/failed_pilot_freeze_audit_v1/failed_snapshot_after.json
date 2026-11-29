@@ -1,0 +1,158 @@
+{
+  "files": [
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_C1_pilot15_vtsubp_v1/events.jsonl",
+      "bytes": 2490,
+      "sha256": "1ec85dae7bf23370a4cf8522c73e80a609f843c71b47b49591ae0fbb81b3947d",
+      "mtime_ns": 1795935209000000000
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_C1_pilot15_vtsubp_v1/train__000__bilateral.npz",
+      "bytes": 504745,
+      "sha256": "1cccbbe5a1bc4fd8d856e454cf8d04554f5ab02e3cdb49f0d5058199a4fba0ab",
+      "mtime_ns": 1795935209000000000
+    }
+  ],
+  "events": [
+    {
+      "event": "resource",
+      "used_MiB": 2,
+      "free_MiB": 24210,
+      "rss_bytes": 337858560,
+      "disk_free_bytes": 21703426048,
+      "output_bytes": 0
+    },
+    {
+      "event": "resource",
+      "used_MiB": 4,
+      "free_MiB": 24207,
+      "rss_bytes": 476803072,
+      "disk_free_bytes": 21703426048,
+      "output_bytes": 131
+    },
+    {
+      "event": "resource",
+      "used_MiB": 4,
+      "free_MiB": 24207,
+      "rss_bytes": 628965376,
+      "disk_free_bytes": 21703426048,
+      "output_bytes": 264
+    },
+    {
+      "event": "resource",
+      "used_MiB": 4,
+      "free_MiB": 24207,
+      "rss_bytes": 754589696,
+      "disk_free_bytes": 21703426048,
+      "output_bytes": 397
+    },
+    {
+      "event": "resource",
+      "used_MiB": 580,
+      "free_MiB": 23631,
+      "rss_bytes": 875716608,
+      "disk_free_bytes": 21703426048,
+      "output_bytes": 530
+    },
+    {
+      "event": "call_start",
+      "case_id": "train__000__bilateral",
+      "counts": {
+        "full_forward": 1,
+        "cache_FC_replay": 1,
+        "loss": 0,
+        "backward": 0,
+        "optimizer_step": 0
+      }
+    },
+    {
+      "event": "resource",
+      "used_MiB": 716,
+      "free_MiB": 23495,
+      "rss_bytes": 1307582464,
+      "disk_free_bytes": 21703426048,
+      "output_bytes": 825
+    },
+    {
+      "event": "failure",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/sbc_C_pilot15_entry_v1.py\", line 129, in main\n    result=run(q,support,out,emit,sample);result['request_sha256']=args.request_sha256\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/sbc_C_pilot15_entry_v1.py\", line 79, in run\n    array_hashes=cache['hashes'],cache_file=name,cache_sha256=sha(target),provenance=provenance)\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/sbc_C_pilot15_entry_v1.py\", line 7, in sha\n    def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()\n  File \"/opt/conda/envs/adapointr-mamba/lib/python3.10/pathlib.py\", line 1126, in read_bytes\n    with self.open(mode='rb') as f:\n  File \"/opt/conda/envs/adapointr-mamba/lib/python3.10/pathlib.py\", line 1119, in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/sbc_C_pilot15_entry_v1.py\", line 30, in guard\n    need(not any(x.is_symlink() for x in (p,*p.parents)) and (not write and p in read or write and out in p.parents),'C training payload boundary')\n  File \"/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/sbc_C_pilot15_entry_v1.py\", line 6, in need\n    if not ok: raise ValueError(msg)\nValueError: C training payload boundary\n"
+    }
+  ],
+  "cache_headers": {
+    "train__000__bilateral.npz": {
+      "H.npy": {
+        "descr": "<f4",
+        "fortran_order": false,
+        "shape": [
+          256,
+          384
+        ]
+      },
+      "Q.npy": {
+        "descr": "<f4",
+        "fortran_order": false,
+        "shape": [
+          256,
+          3
+        ]
+      },
+      "P0.npy": {
+        "descr": "<f4",
+        "fortran_order": false,
+        "shape": [
+          8192,
+          3
+        ]
+      },
+      "parent_id.npy": {
+        "descr": "<i8",
+        "fortran_order": false,
+        "shape": [
+          8192
+        ]
+      },
+      "G_to_P.npy": {
+        "descr": "<f4",
+        "fortran_order": false,
+        "shape": [
+          8192
+        ]
+      },
+      "nearest_dense.npy": {
+        "descr": "<i8",
+        "fortran_order": false,
+        "shape": [
+          8192
+        ]
+      }
+    }
+  },
+  "controls": [
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/SBC_C1_pilot15_execution_request_vtsubp_v1.json",
+      "bytes": 61058,
+      "sha256": "08c5d8cb1cea0b9dd12050572f5be11a57511e18ceb91c94a583768b887f9375",
+      "mtime_ns": 1795934687000000000
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/C1_pilot15_authorization_v1.json",
+      "bytes": 525,
+      "sha256": "dd60477a452fa22dc688bf801e871aedf7825bf1386996f4e181d59438bdd2a0",
+      "mtime_ns": 1795935196000000000
+    },
+    {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_pilot15_20261129_v1/C1_pilot15_runtime_v1.json",
+      "bytes": 228,
+      "sha256": "cbbd6778a9df749695506719d1588f7a95c9dedce241bb3fe2a53cb81a7dc303",
+      "mtime_ns": 1795935196000000000
+    }
+  ],
+  "completion_exists": false,
+  "directories": [
+    "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_C1_pilot15_vtsubp_v1/HF_HOME",
+    "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_C1_pilot15_vtsubp_v1/MPLCONFIGDIR",
+    "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_C1_pilot15_vtsubp_v1/TMPDIR",
+    "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_C1_pilot15_vtsubp_v1/TRITON_CACHE_DIR",
+    "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_C1_pilot15_vtsubp_v1/XDG_CACHE_HOME"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "status": "ALL_AMENDED_P1_RECORDED_GATES_RECONSTRUCTED_PASS",
+  "request_sha256": "3e875892714b6fef8beb15e7f153c48c69251da56d53a4c3fe63a5a8191186eb",
+  "actual_counts": {
+    "full_forward": 0,
+    "native_FC_calls": 0,
+    "extra_FC_forward": 28,
+    "autograd_grad": 13,
+    "backward": 28,
+    "optimizer_step": 0
+  },
+  "cumulative_counts": {
+    "full_forward": 335,
+    "native_FC_calls": 335,
+    "extra_FC_forward": 50,
+    "autograd_grad": 36,
+    "backward": 28,
+    "optimizer_step": 0
+  },
+  "lambda_values": {
+    "lambda_H": 0.028274069723659118,
+    "lambda_band": 0.00398726344172444
+  },
+  "scalar_five_batch_gates": {
+    "H": {
+      "maximum": {
+        "loss": 0.024896164938845042,
+        "FC": 0.25,
+        "P": 0.3608083671476193
+      },
+      "effective_FC_batches": 5
+    },
+    "B": {
+      "maximum": {
+        "loss": 0.027456998312341413,
+        "FC": 0.21945731490905687,
+        "P": 0.31556401777048215
+      },
+      "effective_FC_batches": 5
+    },
+    "S": {
+      "maximum": {
+        "loss": 0.033596024183530165,
+        "FC": 0.23092244548270852,
+        "P": 0.49999999999999994
+      },
+      "effective_FC_batches": 5
+    }
+  },
+  "numeric_checks": [
+    {
+      "check": "original_repeat",
+      "loss_abs": 0.0,
+      "FC": {
+        "max_abs": 0.0,
+        "relative_L2": 0.0,
+        "pass": true
+      },
+      "P": {
+        "max_abs": 0.0,
+        "relative_L2": 0.0,
+        "pass": true
+      }
+    },
+    {
+      "check": "bridge_repeat",
+      "loss_abs": 0.0,
+      "FC": {
+        "max_abs": 0.0,
+        "relative_L2": 0.0,
+        "pass": true
+      },
+      "P": {
+        "max_abs": 0.0,
+        "relative_L2": 0.0,
+        "pass": true
+      }
+    },
+    {
+      "check": "bridge_vs_original",
+      "loss_abs": 0.0,
+      "FC": {
+        "max_abs": 0.0,
+        "relative_L2": 0.0,
+        "pass": true
+      },
+      "P": {
+        "max_abs": 0.0,
+        "relative_L2": 0.0,
+        "pass": true
+      }
+    }
+  ],
+  "actual_first_batch_weighted_gradients": [
+    {
+      "arm": "H",
+      "ratios": {
+        "loss": 0.021395966841152067,
+        "FC": 0.1346423948160649,
+        "P": 0.27331589851043864
+      },
+      "FC_sum_error": {
+        "max_abs": 1.1699739843606949e-08,
+        "relative_L2": 1.476825199885851e-06,
+        "pass": true
+      },
+      "P_sum_error": {
+        "max_abs": 7.30506144464016e-09,
+        "relative_L2": 3.882634989175727e-06,
+        "pass": true
+      }
+    },
+    {
+      "arm": "B",
+      "ratios": {
+        "loss": 0.02338779105868201,
+        "FC": 0.19950166522261953,
+        "P": 0.30004661376449004
+      },
+      "FC_sum_error": {
+        "max_abs": 1.2776581570506096e-08,
+        "relative_L2": 2.392100603746053e-06,
+        "pass": true
+      },
+      "P_sum_error": {
+        "max_abs": 3.958120942115784e-09,
+        "relative_L2": 6.535777857332169e-06,
+        "pass": true
+      }
+    },
+    {
+      "arm": "S",
+      "ratios": {
+        "loss": 0.028606818088840042,
+        "FC": 0.19009728033941875,
+        "P": 0.439664015203286
+      },
+      "FC_sum_error": {
+        "max_abs": 1.1059455573558807e-08,
+        "relative_L2": 2.6561491282231824e-06,
+        "pass": true
+      },
+      "P_sum_error": {
+        "max_abs": 5.587935447692871e-09,
+        "relative_L2": 6.589767667333723e-06,
+        "pass": true
+      }
+    }
+  ],
+  "relative_resource_gates": [
+    {
+      "arm": "H",
+      "P50_ratio": 1.141053742153497,
+      "extra_peak_bytes": 273408
+    },
+    {
+      "arm": "B",
+      "P50_ratio": 0.9998345051027276,
+      "extra_peak_bytes": 72704
+    },
+    {
+      "arm": "S",
+      "P50_ratio": 1.1052430241840039,
+      "extra_peak_bytes": 269312
+    }
+  ],
+  "resource_records": 37,
+  "max_torch_peak_bytes": 11002983424,
+  "cache_FC_identity_max_abs": 1.7881393432617188e-07,
+  "state_RNG_fingerprint_event_completion_agreement": true,
+  "full_state_matches_previously_audited_donor": true,
+  "raw_gradient_vector_replay": false,
+  "limitations": [
+    "Numeric/vector error norms and model fingerprints are frozen observer measurements; raw gradient vectors and post-run live tensors are not available for a new independent vector replay.",
+    "All five scalar batch gates reuse frozen prior measurements; fresh weighted graph verification covers the fixed first batch.",
+    "Original detailed native-repeat record was not persisted; this audit does not recreate it or erase the old P1 failure."
+  ]
+}

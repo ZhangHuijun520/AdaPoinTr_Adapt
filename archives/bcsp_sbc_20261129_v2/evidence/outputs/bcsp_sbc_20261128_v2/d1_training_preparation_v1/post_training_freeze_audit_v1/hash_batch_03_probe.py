@@ -1,0 +1,15 @@
+import os,socket
+assert (socket.gethostname(),os.getuid())==('shu-common-25721452-notebook-mt93wz-0',1000)
+import json,hashlib,stat
+from pathlib import Path
+out=[]
+for r in [{'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__002__random_2_8192.npz', 'bytes': 156425, 'sha256': '30943fa66e8fdb47e6cc197a8d4714cc6e7531609dc526228a612d51c3394e37', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__bilateral_8192.npz', 'bytes': 155825, 'sha256': 'b2c025c661d3ee44d99898b8a1100749a95a5ad973a72e6850c3ad4234e0c04a', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__frontoorbital_8192.npz', 'bytes': 153120, 'sha256': '898596343e103cce19b82ba01ee9779ed1f3fde7e71737abe77300c33f8def26', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__parietotemporal_8192.npz', 'bytes': 156543, 'sha256': 'bfe7cbae6808613582e16a24d7e53be5f04dbf3c78ce000a8ea08b05759fe2fc', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__random_1_8192.npz', 'bytes': 156273, 'sha256': '74a2b1939496995f1ea265f63de2f1fd3d0fd80984f897dcf9e62902617eed92', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__random_2_8192.npz', 'bytes': 157944, 'sha256': '235a2d4da033a0e50cd8597fff5554b1a8a37e5307b9cdf8379b22c9dc225459', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__006__bilateral_8192.npz', 'bytes': 157387, 'sha256': '44ed13250d0c8bf23b7b46f8a6f0d3e514c597b8b9ed38daca46ecb54d630e3d', 'kind': 'reused'}, {'path': '/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__006__frontoorbital_8192.npz', 'bytes': 156481, 'sha256': '2ac249ac7272d564bb27f5593829b3227c811fbd775ab411486ec84a4a9716d0', 'kind': 'reused'}]:
+ p=Path(r['path']);assert p.is_absolute() and not any(x.is_symlink() for x in (p,*p.parents))
+ s=p.lstat();assert stat.S_ISREG(s.st_mode) and s.st_size==r['bytes']
+ if r['kind'] in ('installed','control'):assert s.st_uid==1000 and s.st_nlink==1
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for b in iter(lambda:f.read(1048576),b''):h.update(b)
+ assert h.hexdigest()==r['sha256'],str(p)
+ out.append(dict(r,actual_sha256=h.hexdigest()))
+print(json.dumps(out))

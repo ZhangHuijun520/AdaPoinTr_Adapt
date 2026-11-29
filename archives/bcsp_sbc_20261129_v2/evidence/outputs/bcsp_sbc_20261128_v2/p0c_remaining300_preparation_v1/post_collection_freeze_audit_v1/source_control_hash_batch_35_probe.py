@@ -1,0 +1,14 @@
+import os,socket
+assert (socket.gethostname(),os.getuid())==('shu-common-25721452-notebook-mt93wz-0',1000)
+import json,stat,hashlib
+from pathlib import Path
+rows=[{'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__067__random_1_labels.npz', 'bytes': 76501, 'sha256': 'b882be1a6ec6c176abc9343b572ef6c1e6baf6305121d3b8935d0cfe66d0cf18'}, {'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__067__random_2_labels.npz', 'bytes': 75794, 'sha256': '3fc477696e155ef940409012a7106b533c0e9852bd73a4a6eb7561752b1c1a1b'}, {'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__071__bilateral_labels.npz', 'bytes': 75814, 'sha256': 'f094f8f648e4834954e1908125e0dac827fe129aa35b644a1bd1846e52be97d1'}, {'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__071__frontoorbital_labels.npz', 'bytes': 70939, 'sha256': 'c0f1e8546204545741bf485a27fdc4117968781d82daff9623a4a78e0c8e1646'}, {'path': '/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/labels/train__071__parietotemporal_labels.npz', 'bytes': 78176, 'sha256': 'cde4b4b30259c5f84a6bc3f64198a10be1ada23aeb3d265d3a0657c148218cd0'}];out=[]
+for r in rows:
+ p=Path(r['path']);assert not any(x.is_symlink() for x in (p,*p.parents))
+ st=p.lstat();assert stat.S_ISREG(st.st_mode) and st.st_size==r['bytes'],str(p)
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for b in iter(lambda:f.read(1048576),b''):h.update(b)
+ assert h.hexdigest()==r['sha256'],str(p)
+ out.append(dict(r,actual_sha256=h.hexdigest()))
+print(json.dumps(out))

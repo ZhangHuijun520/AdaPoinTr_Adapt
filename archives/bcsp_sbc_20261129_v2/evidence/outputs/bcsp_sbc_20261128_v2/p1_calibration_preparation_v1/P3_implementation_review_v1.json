@@ -1,0 +1,95 @@
+{
+  "status": "P3_LOCAL_IMPLEMENTATION_REVIEW_PASS_PENDING_REAL_CUDA",
+  "scope": "Dedicated P1 short entry, counted graph, frozen calibration/timing and current device binding only",
+  "source_bindings": {
+    "worker": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_entry_v1.py",
+      "bytes": 11407,
+      "sha256": "77d426b846459429bc50bcdab646de0c95aa92152749879d2012ca4b9ca90bb0"
+    },
+    "core": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_core_v1.py",
+      "bytes": 10171,
+      "sha256": "1f6d75c33c35f97fa1eca7a1c67e7b3a4922dfc7d88f6bec07274fead20c4217"
+    },
+    "launcher": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/sbc_p1_launcher_v1.py",
+      "bytes": 1379,
+      "sha256": "0a2d6db19d0d44b2989eff7d61c1e9d672798bcb5ef264492393593fc2f17ead"
+    },
+    "loss": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/bcsp_sbc_loss_v1.py",
+      "bytes": 8447,
+      "sha256": "31260f15cfa03e1936c6b2ae4135d0ac88a5d30dd64fa8bb8d265f97386d662e"
+    },
+    "batches": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/P1_fixed40_batches_v1.json",
+      "bytes": 83191,
+      "sha256": "6b6eeb2e684e1080bbaf5ec25be74eae0571401d4b7fbfc35f33ac654f6a71cb"
+    },
+    "ledger": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p1_20261128_v1/P1_remaining_call_ledger_v1.json",
+      "bytes": 23335,
+      "sha256": "04177af46ea357aa23c3ea7eac56d6f060f472468c0658e88a9a74f43df6292b"
+    },
+    "constructor": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v2/sbc_constructor_adapter_v1.py",
+      "bytes": 2718,
+      "sha256": "caa4acbecb1ced54289b32fe3a28ce9b5d36157941739593124b1007da044594"
+    },
+    "native": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/oasg_sf_native_v2.py",
+      "bytes": 21010,
+      "sha256": "0d1f30ac43fb6b5002429100bafd54e117156f9a40989e153aaf3da4c7c9a3d5"
+    },
+    "capture": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0c300_20261128_v1/bcsp_sbc_fc_capture_v3.py",
+      "bytes": 8007,
+      "sha256": "5afd7d5775ca66349e1756abcb17405359c6f7364a1327820c0f953a0231474b"
+    }
+  },
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\CPU_validation_v3\\receipt_v1.json",
+    "bytes": 2126,
+    "sha256": "f0b16974917f2a950ac2f10a6570b4e82c4d259b449535a40864533d4915421f"
+  },
+  "CPU_short_launch": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\CPU_launch_contract_v1\\receipt_v1.json",
+    "bytes": 1614,
+    "sha256": "bad3d15890d780d2f0cac6862bc9fdfdda0b0a74b700a9d1e299f285f661bae8"
+  },
+  "current_readiness": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\server_readonly_mt93wz_v1\\readiness_receipt_v1.json",
+    "bytes": 2776,
+    "sha256": "85b0209247700bd08fe9f349fea0eaa6b39ddb7b3e68b5efada6063c49c0bc5f"
+  },
+  "checks": {
+    "actual_native_FC_shape_and_442976_boundary": true,
+    "actual_original_get_loss_numeric_and_gradient_checked": true,
+    "actual_FC_complete_artificial_schedule_checked": true,
+    "exact20_full35_extraFC23_autograd28_backward0step": true,
+    "original_Q_constant_retained": true,
+    "FC_and_P_gradients_same_autograd_call": true,
+    "duplicate_dense_pairwise_references_released": true,
+    "coefficient_formula_and_five_batches_unchanged": true,
+    "arm_specific_actual_auxiliary_timing": true,
+    "full_state_buffer_mode_RNG_and_grad_flag_restoration": true,
+    "no_optimizer_instantiation": true,
+    "authorization_and_real_launcher_path_checked": true,
+    "old_GPU_environment_not_reused": true,
+    "all215_reused_files_freshly_hashed": true,
+    "all_new_targets_absent": true,
+    "resources_unchanged": true
+  },
+  "disclosures": [
+    "CPU complete scheduler uses artificial diagonal support distances for bounded memory; actual original Chamfer/get_loss equivalence is independently tested on small tensors.",
+    "CPU execution does not construct the real full model, load a checkpoint, initialize CUDA or establish scientific efficacy.",
+    "First CPU version failed an artificial point-count fixture; failure retained. Fixture corrected in v2; v3 adds GPU-selector and exact trainable-boundary regression.",
+    "Twenty calibration autograd calls plus three same-graph numeric/repeat calls are explicitly budgeted as23; no additional FC forward is used for these three.",
+    "Lambda remains unknown until the separately authorized real CUDA calibration.",
+    "Readiness is a snapshot; installation and execution must each revalidate their applicable conditions."
+  ],
+  "remote_writes": 0,
+  "GPU_execution": 0,
+  "training_started": false
+}

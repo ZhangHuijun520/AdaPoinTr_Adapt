@@ -1,0 +1,329 @@
+{
+  "schema": "bcsp-sbc-nrhbs-cpu-score-v1",
+  "status": "AWAITING_EXPLICIT_USER_AUTHORIZATION",
+  "execution_authorized": false,
+  "device": "CPU",
+  "arms": [
+    "N",
+    "R",
+    "H",
+    "B",
+    "S"
+  ],
+  "counts": {
+    "model_rows": 525,
+    "stage_values": 1050,
+    "historical_identity_replay_rows": 105,
+    "total_score_prediction_calls": 630,
+    "case_pairs": 105,
+    "sources": 21,
+    "comparisons": 7,
+    "bootstrap_replicates": 2000
+  },
+  "comparisons": [
+    "S_minus_N",
+    "S_minus_R",
+    "S_minus_H",
+    "S_minus_B",
+    "R_minus_N",
+    "H_minus_R",
+    "B_minus_R"
+  ],
+  "bootstrap": {
+    "generator": "PCG64",
+    "seed": 2026112811,
+    "replicates": 2000,
+    "source_count": 21
+  },
+  "identity_tolerances": {
+    "normalized_coordinate_max_abs": 1e-06,
+    "distance_mm_abs_max": 0.0001,
+    "coverage_far20_pp_abs_max": 0.0001
+  },
+  "entry": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\cpu_scoring_nrhbs525_preparation_v1\\sbc_score525_v2.py",
+    "bytes": 16134,
+    "sha256": "925c31559f3b48396da8495d618da1968454f7f703b6b1e5a7fea7cada9a0174"
+  },
+  "interpreter": {
+    "path": "E:\\RelocatedData\\zhj\\.conda\\envs\\adapointr\\python.exe",
+    "bytes": 107792,
+    "sha256": "7b43ac317d5f79012ad097559345e0e4597cfcf2016e209d6643aaf2c3be8223"
+  },
+  "numeric_versions": [
+    "1.26.4",
+    "1.13.1"
+  ],
+  "runtime_versions": [
+    "3.9.21",
+    "1.26.4",
+    "1.13.1"
+  ],
+  "checkpoint_hashes": {
+    "N": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048",
+    "R": "47ed7241ba5e4b89ab241fdaad4fd5142eb0a7da5abc0ad746484d63fb00fbb9",
+    "H": "8c255a2f0c580e80daacef71b500e35f0ab9004b3949bfcfa7308628935330fd",
+    "B": "abc4c027f4e0208321e12f637fbfa53bfc02e0e8533d95cf40fa5e133bc6409c",
+    "S": "4844276d11380f2c82ed0038ce7b07776d68e90864443d9da6c9694f7a77256d"
+  },
+  "historical_prediction_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\seed2_prediction_v1\\seed2_BA_D_formal_post_prediction_freeze_receipt_v1.json",
+    "bytes": 10653,
+    "sha256": "8e2a8df1ffd91ef478fe6e8631c7ec6419b0e9f7c774a0792e17753a4817a12c"
+  },
+  "historical_archive": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_OASG\\2026-11-25_foldD_seed2026112102_native_eval_v1\\development_predictions_v1.tar.gz",
+    "bytes": 20402609,
+    "sha256": "e93d0dec871f32b0178e2250b7be23bdd06c25237772edde2e28d1f8f0ff2e7f"
+  },
+  "historical_scoring_request": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\seed2_cpu_scoring_v1\\OASG_seed2_BA_D_CPU_scoring_execution_request_v1.json",
+    "bytes": 5735,
+    "sha256": "5e6e26b23737d903e08413681971ae5cc7d3ac47132312ac7e12504e02df347c"
+  },
+  "historical_scores": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\seed2_cpu_scoring_v1\\scored_once_v1\\model_scores.jsonl",
+    "bytes": 513092,
+    "sha256": "8be4547bb0ad9fa0d1c9ba389483f8655b3d637c450cefc906a591da29015a98"
+  },
+  "historical_score_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\seed2_cpu_scoring_v1\\seed2_BA_D_formal_post_score_freeze_receipt_v1.json",
+    "bytes": 3046,
+    "sha256": "6554f3ad913793e7f6ab3a48725fd4785437049f509350f9a25c0664205c4fa6"
+  },
+  "limits": {
+    "wall_seconds": 3600,
+    "RSS_bytes": 8589934592,
+    "output_bytes": 2147483648
+  },
+  "output": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\cpu_scoring_nrhbs525_preparation_v1\\cpu_scored_once_v1",
+  "single_attempt": true,
+  "automatic_retry": false,
+  "formal_gate_executed_here": false,
+  "endpoint_policy": {
+    "original_score_prediction_unchanged": true,
+    "world_mm": true,
+    "normalization": "frozen D-only center and scale",
+    "forward_surface": "A1 area-weighted E/J",
+    "reverse": "frozen A2 reference",
+    "thresholds_mm": [
+      1,
+      2,
+      3
+    ],
+    "far20": "strict >20 mm",
+    "severe": "dense E P95 >20 mm OR dense J Cover@2 ==0",
+    "alignment": false,
+    "point_filtering": false,
+    "gate_decision": false,
+    "extra_shared_control_rows": 0
+  },
+  "primary_comparisons": [
+    "S_minus_N",
+    "S_minus_R",
+    "S_minus_H",
+    "S_minus_B"
+  ],
+  "descriptive_comparisons": [
+    "R_minus_N",
+    "H_minus_R",
+    "B_minus_R"
+  ],
+  "cross_device_limitation_retained": true,
+  "original_training_to_inference_same_GPU_criterion_met": false,
+  "resource_budget_disclosure": "630 calls to original score_prediction: 525 formal model rows (1050 model stage values) plus 105 historical-N replay rows for identity only. No GPU/model/checkpoint calls; no gate decision.",
+  "expected_outputs": [
+    "model_scores.jsonl",
+    "historical_identity_replay.jsonl",
+    "paired_summary.json",
+    "identity_summary.json",
+    "source_bootstrap_indices.npy",
+    "completion.json"
+  ],
+  "prediction_request_sha256": "9b213907aa9e2dc1b6924e5c3c4687a666bed50758d1cfd6f9a18765db51d6b0",
+  "prediction_scope": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\native_nrhbs525_preparation_v1\\identity_rebinding_vtsubp_v1\\SBC_NRHBS_D_native525_scope_v3.json",
+    "bytes": 135517,
+    "sha256": "a3fc497d8f7bd080fe2c2244d0f38be5fcb6b6a8dd8cc80eb590a9f180b0ca93"
+  },
+  "prediction_freeze": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\native_nrhbs525_preparation_v1\\identity_rebinding_vtsubp_v1\\post_prediction_freeze_audit_v3\\formal_post_prediction_freeze_receipt_v1.json",
+    "bytes": 2515,
+    "sha256": "677f59fd9d82f542b67a0d6d2318d87c8e1bcc017aa1ba50c512e543b96ba985"
+  },
+  "local_download_verification": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\native_nrhbs525_preparation_v1\\identity_rebinding_vtsubp_v1\\local_download_verification_v1\\local_download_verification_receipt_v1.json",
+    "bytes": 1415,
+    "sha256": "4f95e205e5b0c43598f101af4de6a4ffdff57fd4a313bb0da82f4561f87d11a4"
+  },
+  "archive": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_native_development_eval\\SBC_NRHBS_D_native525.tar.gz",
+    "bytes": 52949098,
+    "sha256": "ad53ca414d3a52ee1691bc8cd3146c27a7df8e6782dcea07cd9fd01348596e38"
+  },
+  "member_listing": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_native_development_eval\\archive_members.json",
+    "bytes": 90079,
+    "sha256": "16a71533d49779613e58955758091c3f516ad7d7f1008417d4f57569d56c4bd1"
+  },
+  "archive_checksum": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_native_development_eval\\SBC_NRHBS_D_native525.tar.gz.sha256",
+    "bytes": 95,
+    "sha256": "a669ed186a62ffd164960c4ab81af7d37a537dd2faf07094ffb1d56d5da86e00"
+  },
+  "listing_checksum": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_native_development_eval\\archive_members.json.sha256",
+    "bytes": 87,
+    "sha256": "715eba8f1030da8e9e77d083bf8f2c9d5cbd711ef0d6e0b26ecfa2bcc3976870"
+  },
+  "case_ids": [
+    "train__004__bilateral",
+    "train__004__frontoorbital",
+    "train__004__parietotemporal",
+    "train__004__random_1",
+    "train__004__random_2",
+    "train__005__bilateral",
+    "train__005__frontoorbital",
+    "train__005__parietotemporal",
+    "train__005__random_1",
+    "train__005__random_2",
+    "train__008__bilateral",
+    "train__008__frontoorbital",
+    "train__008__parietotemporal",
+    "train__008__random_1",
+    "train__008__random_2",
+    "train__010__bilateral",
+    "train__010__frontoorbital",
+    "train__010__parietotemporal",
+    "train__010__random_1",
+    "train__010__random_2",
+    "train__022__bilateral",
+    "train__022__frontoorbital",
+    "train__022__parietotemporal",
+    "train__022__random_1",
+    "train__022__random_2",
+    "train__029__bilateral",
+    "train__029__frontoorbital",
+    "train__029__parietotemporal",
+    "train__029__random_1",
+    "train__029__random_2",
+    "train__033__bilateral",
+    "train__033__frontoorbital",
+    "train__033__parietotemporal",
+    "train__033__random_1",
+    "train__033__random_2",
+    "train__037__bilateral",
+    "train__037__frontoorbital",
+    "train__037__parietotemporal",
+    "train__037__random_1",
+    "train__037__random_2",
+    "train__044__bilateral",
+    "train__044__frontoorbital",
+    "train__044__parietotemporal",
+    "train__044__random_1",
+    "train__044__random_2",
+    "train__046__bilateral",
+    "train__046__frontoorbital",
+    "train__046__parietotemporal",
+    "train__046__random_1",
+    "train__046__random_2",
+    "train__052__bilateral",
+    "train__052__frontoorbital",
+    "train__052__parietotemporal",
+    "train__052__random_1",
+    "train__052__random_2",
+    "train__054__bilateral",
+    "train__054__frontoorbital",
+    "train__054__parietotemporal",
+    "train__054__random_1",
+    "train__054__random_2",
+    "train__060__bilateral",
+    "train__060__frontoorbital",
+    "train__060__parietotemporal",
+    "train__060__random_1",
+    "train__060__random_2",
+    "train__062__bilateral",
+    "train__062__frontoorbital",
+    "train__062__parietotemporal",
+    "train__062__random_1",
+    "train__062__random_2",
+    "train__068__bilateral",
+    "train__068__frontoorbital",
+    "train__068__parietotemporal",
+    "train__068__random_1",
+    "train__068__random_2",
+    "train__069__bilateral",
+    "train__069__frontoorbital",
+    "train__069__parietotemporal",
+    "train__069__random_1",
+    "train__069__random_2",
+    "train__079__bilateral",
+    "train__079__frontoorbital",
+    "train__079__parietotemporal",
+    "train__079__random_1",
+    "train__079__random_2",
+    "train__087__bilateral",
+    "train__087__frontoorbital",
+    "train__087__parietotemporal",
+    "train__087__random_1",
+    "train__087__random_2",
+    "train__093__bilateral",
+    "train__093__frontoorbital",
+    "train__093__parietotemporal",
+    "train__093__random_1",
+    "train__093__random_2",
+    "train__095__bilateral",
+    "train__095__frontoorbital",
+    "train__095__parietotemporal",
+    "train__095__random_1",
+    "train__095__random_2",
+    "train__101__bilateral",
+    "train__101__frontoorbital",
+    "train__101__parietotemporal",
+    "train__101__random_1",
+    "train__101__random_2"
+  ],
+  "source_ids": [
+    "train:004",
+    "train:005",
+    "train:008",
+    "train:010",
+    "train:022",
+    "train:029",
+    "train:033",
+    "train:037",
+    "train:044",
+    "train:046",
+    "train:052",
+    "train:054",
+    "train:060",
+    "train:062",
+    "train:068",
+    "train:069",
+    "train:079",
+    "train:087",
+    "train:093",
+    "train:095",
+    "train:101"
+  ],
+  "protocol": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\BCSP-SBC_阶段隔离分区带域覆盖监督_正式实验计划_2026-11-28_v2.md",
+    "bytes": 61115,
+    "sha256": "1ef1cfc23a49d5ef2438af0c3d1814826c6d6c16cbe5f782dde90d8bdd36fd02"
+  },
+  "case_index": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\scq_fv_20261122_v2\\foldD_BF_cpu_scoring_preparation_v1\\BF_D_score_case_index_v1.json",
+    "bytes": 109637,
+    "sha256": "186c9f31ca47b6a7cd9db0977c0c092712d05baeffeab992aca6e03f24266483"
+  },
+  "scorer": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p4_cpu_scoring_v1\\oasg_ba_d_score_v1.py",
+    "bytes": 15707,
+    "sha256": "c174aeac1ac58558b2cb00395e96a9d2b36d19d417a2dff5d40a7b18ff9625c6"
+  },
+  "metrics": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\blue_pair_eval_v1\\bcsp_eval_metrics_v1.py",
+    "bytes": 6784,
+    "sha256": "af938519125b25b6d22d862dd4967dabef3be6d97d38e60eb9995ee7e9ce9766"
+  }
+}

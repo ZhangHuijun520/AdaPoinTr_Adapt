@@ -1,0 +1,59 @@
+{
+  "status": "EXACT_CACHE_READBACK_CPU_REGRESSION_PASS",
+  "old_entry": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\sbc_C_pilot15_entry_v1.py",
+    "bytes": 10037,
+    "sha256": "49a51655b50f64cc07d6f8c517f56647174fc7463fb6ef23bae9bb07c3f53f85"
+  },
+  "new_entry": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\sbc_C_pilot15_entry_v2.py",
+    "bytes": 10100,
+    "sha256": "7a9d6c7074f82a3052a7c878f30a9d1d39ceb1d3577a25b470590d0572d4a83b"
+  },
+  "test": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\revise_cache_readback_v2.py",
+    "bytes": 4522,
+    "sha256": "4fd36f37b2d986c4b7ee2cd31943e6e3a2e89311d0fc1c33a1279f23258bb5bd"
+  },
+  "child": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\cache_readback_CPU_validation_v2\\real_audit_hook_child_v1.py",
+    "bytes": 2140,
+    "sha256": "1ce5300d111f00cf69b1da4960b26581d7ac79127e8cb4fb91a62c5ed49fd5b3"
+  },
+  "checks": [
+    {
+      "status": "PASS",
+      "mode": "old",
+      "checks": [
+        "old_failure_reproduced_with_real_audit_hook"
+      ],
+      "model_calls": 0,
+      "CUDA_calls": 0
+    },
+    {
+      "status": "PASS",
+      "mode": "new",
+      "checks": [
+        "exact_cache_SHA256_readback",
+        "exact_cache_archive_readback",
+        "original_frozen_inputs_still_readable",
+        "unlisted_output_foreign_and_traversal_rejected",
+        "outside_output_write_rejected",
+        "existing_output_logging_write_preserved"
+      ],
+      "model_calls": 0,
+      "CUDA_calls": 0
+    }
+  ],
+  "production_change": "Only add exact output/case_id.npz paths to the protected payload read allowlist; existing no-symlink checks and write boundary unchanged.",
+  "model_calls": 0,
+  "CUDA_calls": 0,
+  "server_writes": 0,
+  "request_changed": false,
+  "transport_created": false,
+  "execution_authorized": false,
+  "limitations": [
+    "Artificial stdlib cache and actual Python audit hook; not a CUDA or scientific support pass.",
+    "Windows symlink creation not tested; original no-symlink expression is byte-identical."
+  ]
+}

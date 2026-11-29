@@ -1,0 +1,382 @@
+[
+  {
+    "event": "initial_state",
+    "arm": "S",
+    "before": {
+      "state": {
+        "persistent": "d88c86f15bbea365d658ad95a81d45367c465f7af6f7264fb077f01747ddc77d",
+        "decode_head.layer.fc1.weight": "325bf2f77cfc32c40b9fb5411e67e926abbc7ac6516c5b25da300440616949e7",
+        "decode_head.layer.fc1.bias": "3473f20336e51f6e45bd8a1148213d198cbb5afe4840e92e9fcc0f1d91c5c360",
+        "decode_head.layer.fc2.weight": "d54690861c05711efe19ad5567b00131d6053356d4f724b8c2ed69649d444637",
+        "decode_head.layer.fc2.bias": "1c1ec038bce1cee1a85b953b2431da6f99614204a90212db15f3012bfe9a5f4b",
+        "prefix.weight": "663c78810a7e9f3a555da7cfdaa8dd959b35d995f855329ae5deef43906005fa",
+        "prefix.bias": "4fb493250fc33df64b057f38e6d7ee687f69aaf7fce084496118c4aa7b821df3"
+      },
+      "buffers": {
+        "persistent": "d88c86f15bbea365d658ad95a81d45367c465f7af6f7264fb077f01747ddc77d"
+      },
+      "modes": {
+        "": false,
+        "decode_head": false,
+        "decode_head.layer": false,
+        "decode_head.layer.fc1": false,
+        "decode_head.layer.act": false,
+        "decode_head.layer.fc2": false,
+        "decode_head.layer.drop": false,
+        "prefix": false
+      },
+      "requires_grad": {
+        "decode_head.layer.fc1.weight": false,
+        "decode_head.layer.fc1.bias": false,
+        "decode_head.layer.fc2.weight": false,
+        "decode_head.layer.fc2.bias": false,
+        "prefix.weight": false,
+        "prefix.bias": false
+      },
+      "rng": "d090f5f0c6a7e0538a83b9acb5d53b6b261d7884d1d672958ceab05764aec4be"
+    },
+    "after_FC_unfreeze": {
+      "state": {
+        "persistent": "d88c86f15bbea365d658ad95a81d45367c465f7af6f7264fb077f01747ddc77d",
+        "decode_head.layer.fc1.weight": "325bf2f77cfc32c40b9fb5411e67e926abbc7ac6516c5b25da300440616949e7",
+        "decode_head.layer.fc1.bias": "3473f20336e51f6e45bd8a1148213d198cbb5afe4840e92e9fcc0f1d91c5c360",
+        "decode_head.layer.fc2.weight": "d54690861c05711efe19ad5567b00131d6053356d4f724b8c2ed69649d444637",
+        "decode_head.layer.fc2.bias": "1c1ec038bce1cee1a85b953b2431da6f99614204a90212db15f3012bfe9a5f4b",
+        "prefix.weight": "663c78810a7e9f3a555da7cfdaa8dd959b35d995f855329ae5deef43906005fa",
+        "prefix.bias": "4fb493250fc33df64b057f38e6d7ee687f69aaf7fce084496118c4aa7b821df3"
+      },
+      "buffers": {
+        "persistent": "d88c86f15bbea365d658ad95a81d45367c465f7af6f7264fb077f01747ddc77d"
+      },
+      "modes": {
+        "": false,
+        "decode_head": false,
+        "decode_head.layer": false,
+        "decode_head.layer.fc1": false,
+        "decode_head.layer.act": false,
+        "decode_head.layer.fc2": false,
+        "decode_head.layer.drop": false,
+        "prefix": false
+      },
+      "requires_grad": {
+        "decode_head.layer.fc1.weight": true,
+        "decode_head.layer.fc1.bias": true,
+        "decode_head.layer.fc2.weight": true,
+        "decode_head.layer.fc2.bias": true,
+        "prefix.weight": false,
+        "prefix.bias": false
+      },
+      "rng": "d090f5f0c6a7e0538a83b9acb5d53b6b261d7884d1d672958ceab05764aec4be"
+    },
+    "coefficient": 0.00398726344172444,
+    "optimizer_defaults": {
+      "lr": 3e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_1",
+    "kind": "FC_forward",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 1,
+      "loss": 0,
+      "backward": 0,
+      "optimizer_step": 0,
+      "autograd_grad": 0,
+      "exposures": 0,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_1",
+    "kind": "loss",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 1,
+      "loss": 1,
+      "backward": 0,
+      "optimizer_step": 0,
+      "autograd_grad": 0,
+      "exposures": 0,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_1",
+    "kind": "autograd_grad",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 1,
+      "loss": 1,
+      "backward": 0,
+      "optimizer_step": 0,
+      "autograd_grad": 1,
+      "exposures": 0,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_1",
+    "kind": "autograd_grad",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 1,
+      "loss": 1,
+      "backward": 0,
+      "optimizer_step": 0,
+      "autograd_grad": 2,
+      "exposures": 0,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_1",
+    "kind": "backward",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 1,
+      "loss": 1,
+      "backward": 1,
+      "optimizer_step": 0,
+      "autograd_grad": 2,
+      "exposures": 0,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_1",
+    "kind": "optimizer_step",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 1,
+      "loss": 1,
+      "backward": 1,
+      "optimizer_step": 1,
+      "autograd_grad": 2,
+      "exposures": 0,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "step_complete",
+    "arm": "S",
+    "record": {
+      "L0": 0.029999997466802597,
+      "coarse_cd": 0.009999999776482582,
+      "dense_cd": 0.019999997690320015,
+      "auxiliary": 0.21599987149238586,
+      "coefficient": 0.00398726344172444,
+      "total_loss": 0.030861245468258858,
+      "diagnostic": {
+        "L0_FC_norm": 0.1921911256212676,
+        "auxiliary_FC_norm": 9.686432744819259,
+        "weighted_FC_ratio": 0.20095807774314034
+      },
+      "step": 1,
+      "loss": 0.030861245468258858,
+      "FC_gradient_norm_before_clip": 0.2308134287595749,
+      "clip_applied": false,
+      "epoch": 0,
+      "batch_index": 0,
+      "case_ids": [
+        "train__046__frontoorbital",
+        "train__002__parietotemporal",
+        "train__112__random_2",
+        "train__039__random_1",
+        "train__052__parietotemporal",
+        "train__080__random_2",
+        "train__063__random_2",
+        "train__029__parietotemporal"
+      ],
+      "lr": 3e-05,
+      "FC_gradient_norm_after_clip": 0.2308134923860729,
+      "seconds": 0.06788820000000051,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 1,
+        "loss": 1,
+        "backward": 1,
+        "optimizer_step": 1,
+        "autograd_grad": 2,
+        "exposures": 8,
+        "dropped_positions": 0
+      }
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_2",
+    "kind": "FC_forward",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 2,
+      "loss": 1,
+      "backward": 1,
+      "optimizer_step": 1,
+      "autograd_grad": 2,
+      "exposures": 8,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_2",
+    "kind": "loss",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 2,
+      "loss": 2,
+      "backward": 1,
+      "optimizer_step": 1,
+      "autograd_grad": 2,
+      "exposures": 8,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_2",
+    "kind": "backward",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 2,
+      "loss": 2,
+      "backward": 2,
+      "optimizer_step": 1,
+      "autograd_grad": 2,
+      "exposures": 8,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "call",
+    "phase": "step_2",
+    "kind": "optimizer_step",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 2,
+      "loss": 2,
+      "backward": 2,
+      "optimizer_step": 2,
+      "autograd_grad": 2,
+      "exposures": 8,
+      "dropped_positions": 0
+    }
+  },
+  {
+    "event": "step_complete",
+    "arm": "S",
+    "record": {
+      "L0": 0.029485376551747322,
+      "coarse_cd": 0.009999999776482582,
+      "dense_cd": 0.01948537677526474,
+      "auxiliary": 0.19060580432415009,
+      "coefficient": 0.00398726344172444,
+      "total_loss": 0.030245371162891388,
+      "step": 2,
+      "loss": 0.030245371162891388,
+      "FC_gradient_norm_before_clip": 0.22913478314876556,
+      "clip_applied": false,
+      "epoch": 0,
+      "batch_index": 1,
+      "case_ids": [
+        "train__010__random_1",
+        "train__031__parietotemporal",
+        "train__071__frontoorbital",
+        "train__084__frontoorbital",
+        "train__052__random_1",
+        "train__045__parietotemporal",
+        "train__028__bilateral",
+        "train__069__random_2"
+      ],
+      "lr": 3e-05,
+      "FC_gradient_norm_after_clip": 0.22913493522568978,
+      "seconds": 0.041488300000000145,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 2,
+        "loss": 2,
+        "backward": 2,
+        "optimizer_step": 2,
+        "autograd_grad": 2,
+        "exposures": 16,
+        "dropped_positions": 0
+      }
+    }
+  },
+  {
+    "event": "training_failure",
+    "phase": "step_3",
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 2,
+      "loss": 2,
+      "backward": 2,
+      "optimizer_step": 2,
+      "autograd_grad": 2,
+      "exposures": 16,
+      "dropped_positions": 0
+    },
+    "completed_optimizer_steps": 2,
+    "traceback": "Traceback (most recent call last):\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\sbc_fc_training_core_v1.py\", line 34, in run\n    phase='step_'+str(row['step']);sample();b=ops.batch(row['case_ids']);records={};started=time.perf_counter()\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\verify_R_C_training_cpu_v1.py\", line 109, in sample\n    if sample_calls[0]==3:raise ValueError('ARTIFICIAL_STOP_BEFORE_THIRD_UPDATE')\nValueError: ARTIFICIAL_STOP_BEFORE_THIRD_UPDATE\n"
+  },
+  {
+    "event": "failure_state",
+    "fingerprint": {
+      "state": {
+        "persistent": "d88c86f15bbea365d658ad95a81d45367c465f7af6f7264fb077f01747ddc77d",
+        "decode_head.layer.fc1.weight": "60aca620a4db107cbbf04eead8d5fa12a2ccc52b152a7b8f3465af68b3e1c6d4",
+        "decode_head.layer.fc1.bias": "411597ddef9007a792fe41b8877c85981d5a7701e49372c1dea9ca64427cbd39",
+        "decode_head.layer.fc2.weight": "da60e4fa5815485f6d2e6234162a32e6849f84c646dd9709b8e60a2f07aaefe5",
+        "decode_head.layer.fc2.bias": "fa1721acfca32443ed8ec4027a275f1c31a73ccf5df01f40c6f6913d8e0ad189",
+        "prefix.weight": "663c78810a7e9f3a555da7cfdaa8dd959b35d995f855329ae5deef43906005fa",
+        "prefix.bias": "4fb493250fc33df64b057f38e6d7ee687f69aaf7fce084496118c4aa7b821df3"
+      },
+      "buffers": {
+        "persistent": "d88c86f15bbea365d658ad95a81d45367c465f7af6f7264fb077f01747ddc77d"
+      },
+      "modes": {
+        "": false,
+        "decode_head": false,
+        "decode_head.layer": false,
+        "decode_head.layer.fc1": false,
+        "decode_head.layer.act": false,
+        "decode_head.layer.fc2": false,
+        "decode_head.layer.drop": false,
+        "prefix": false
+      },
+      "requires_grad": {
+        "decode_head.layer.fc1.weight": true,
+        "decode_head.layer.fc1.bias": true,
+        "decode_head.layer.fc2.weight": true,
+        "decode_head.layer.fc2.bias": true,
+        "prefix.weight": false,
+        "prefix.bias": false
+      },
+      "rng": "d090f5f0c6a7e0538a83b9acb5d53b6b261d7884d1d672958ceab05764aec4be"
+    },
+    "counts": {
+      "full_forward": 0,
+      "FC_forward": 2,
+      "loss": 2,
+      "backward": 2,
+      "optimizer_step": 2,
+      "autograd_grad": 2,
+      "exposures": 16,
+      "dropped_positions": 0
+    },
+    "note": "Partial trained FC retained in process; no rollback, retry or resume."
+  }
+]

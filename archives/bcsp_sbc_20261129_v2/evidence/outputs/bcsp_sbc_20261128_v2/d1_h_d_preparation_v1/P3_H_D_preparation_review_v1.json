@@ -1,0 +1,46 @@
+{
+  "status": "H_D_MINIMAL_ENTRY_CPU_PAIRING_AND_READINESS_REVIEW_PASS",
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_h_d_preparation_v1\\CPU_validation_v1\\receipt_v1.json",
+    "bytes": 3097,
+    "sha256": "0274b3bf111f8dd6be1bb96eda2fface9feab94531df5eb5e6b954639f919677"
+  },
+  "current_readiness": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_h_d_preparation_v1\\server_readonly_mt93wz_v1\\readiness_receipt_v1.json",
+    "bytes": 3693,
+    "sha256": "c5112b8382117eb68df38c5fd479cbcaa186cb4da06abbe3251d8c361202e7e1"
+  },
+  "paired_R_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\post_training_freeze_audit_v1\\formal_post_training_freeze_receipt_v1.json",
+    "bytes": 3105,
+    "sha256": "560ceb440c403a4b22cb3071b3d722234cac65ada54849c0db3a2f200f1e3546"
+  },
+  "checks": {
+    "six_CPU_checks_pass": true,
+    "actual315_training_cache_GT_label_loading_verified": true,
+    "actual_batch_region_binding_verified": true,
+    "shared_core_adapter_loss_unchanged": true,
+    "original_mother_not_trained_R_checkpoint": true,
+    "same_full_initial_state_and_starting_RNG": true,
+    "same_frozen780_batch_order": true,
+    "same6240_exposures60_drops": true,
+    "fixed_lambda_H": true,
+    "ten_monitor_autograd_calls_at_five_frozen_steps": true,
+    "only_native_FC442976_parameters_updated": true,
+    "all1041_reused_files_freshly_hashed": true,
+    "same_GPU_and_new_targets_absent": true,
+    "whole_matrix_storage_and_deadline_feasible": true,
+    "no_inherited_R_training_authorization": true
+  },
+  "disclosures": [
+    "CPU verification includes artificial FC/AdamW updates and real315-case loading/binding; no real training or GPU call was performed.",
+    "Existing admitted CUDA evidence is reused for unchanged native FC/loss/gradient paths; CPU PASS alone is not a new CUDA result or scientific effectiveness result.",
+    "H restarts original donor plus fresh optimizer, not R final trained weights. R checkpoint is bound solely as paired audit evidence.",
+    "Finite CUDA gradient nondeterminism remains disclosed; exact seed and starting RNG do not guarantee bitwise-identical training trajectories.",
+    "Readiness is a snapshot, not a GPU reservation; resources and the unchanged full-matrix deadline/storage guards must be rechecked before execution."
+  ],
+  "server_writes": 0,
+  "training_updates": 0,
+  "GPU_calls": 0,
+  "training_authorized": false
+}

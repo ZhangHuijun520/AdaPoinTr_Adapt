@@ -1,0 +1,34 @@
+{
+  "status": "ACCOUNTING_ONLY_NO_NEW_EXECUTION_REQUEST",
+  "consumed": {
+    "full_forward": 335,
+    "native_FC_calls": 335,
+    "extra_FC_forward": 22,
+    "autograd_grad": 23,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "cumulative_FC_calls_consumed": 357,
+  "remaining_under_existing_ceilings": {
+    "full_forward": 0,
+    "extra_FC_forward": 28,
+    "autograd_grad": 0,
+    "backward": 28,
+    "optimizer_step": 0
+  },
+  "continuation_design_candidate": {
+    "new_full_forward": 0,
+    "new_extra_FC_forward": 28,
+    "new_backward": 28,
+    "new_optimizer_step": 0,
+    "extra_autograd_budget": "TBD; any new numeric or weighted gradient calls require explicit new ceiling; original23 already consumed",
+    "source": "Existing frozen40 inputs/caches; four arms x(2 warmups+5 measurements).",
+    "restrictions": [
+      "No duplicate five-batch calibration forward pass.",
+      "No new full-model repeat/load-path forward pass.",
+      "Do not count partial old run as fresh independent calibration.",
+      "If actual weighted checks cannot share warmup graphs, disclose extraFC request and cap revision before implementation."
+    ]
+  },
+  "execution_authorized": false
+}

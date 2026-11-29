@@ -1,0 +1,74 @@
+{
+  "status": "P3_ISOLATED_IMPLEMENTATION_AND_CPU_REVIEW_PASS_AWAITING_DEVICE_READINESS",
+  "acceptance": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\adopted_protocol_amendment_v1.json",
+    "bytes": 2024,
+    "sha256": "bda17ee6f53187dfa718f74a83e3d71ac591263b9d3ab46ec23c73ff030d6fe9"
+  },
+  "sources": [
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\bcsp_sbc_loss_pcap_v2.py",
+      "bytes": 8525,
+      "sha256": "b74b10e64002c6f10cf12e99829dd5b83de1c1ed4a890ccf36191425e65f00dc"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\sbc_p1_continuation_core_v1.py",
+      "bytes": 10637,
+      "sha256": "11d7ee86e13af0f13424ad2fa35e3a35dcdfc7b3362167bd2a55805178da9b35"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\sbc_p1_continuation_entry_v1.py",
+      "bytes": 10146,
+      "sha256": "ab6c5303af0e25802ff4667b7a1d66cd89f613dbb97f0535fc636065b4148d68"
+    }
+  ],
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\CPU_validation_v2\\receipt_v1.json",
+    "bytes": 3248,
+    "sha256": "e68d5a4c5aae35065b386d0afcb75510dd32ea0ffb2e1c5865b91ae88b139e9f"
+  },
+  "CPU_entry_failure": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\CPU_failure_entry_v3\\receipt_v1.json",
+    "bytes": 1123,
+    "sha256": "dc7fe55b2372a6efc48b19f3d6079f0d12cdbb2a8b7e2758085fb913e0a90e9c"
+  },
+  "budget": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\P1_amendment_call_budget_v1.json",
+    "bytes": 8623,
+    "sha256": "bba8d23766da3692b43aeb06b4a6fd0103a4b2ce9b6b6f704dd7c6a9464fa1c9"
+  },
+  "checks": {
+    "unique_analytic_Pcap_for_H_and_common_BS": true,
+    "loss_and_band_definitions_AST_unchanged": true,
+    "frozen_five_batch_calibration_reused_without_forward": true,
+    "original_get_loss_exact_CPU_values_gradients": true,
+    "actual_original_FC442976_used_in_artificial_graph": true,
+    "exact_new28_FC13_grad28_backward0step": true,
+    "full_forward_count_zero": true,
+    "gradient_checks_share_first_warmup_graphs": true,
+    "first_R_numeric_reference_graphs_sequentially_released": true,
+    "formal_measurements_exclude_validation_warmups": true,
+    "separate_H_B_S_auxiliary_calls_verified": true,
+    "candidate_numeric_weighted_and_resource_gate_events_persist_before_verdict": true,
+    "failure_core_records_phase_counts_trace_and_terminal_state": true,
+    "real_entry_failure_json_path_tested": true,
+    "failed_numeric_and_runtime_CPU_restore_flags_head_grad_and_fingerprint": true,
+    "resource_failure_records_last_stage_and_marks_missing_terminal_fingerprint_if_unavailable": true,
+    "original_sources_and_failed_request_unchanged": true,
+    "no_optimizer_or_full_model_capture": true
+  },
+  "disclosures": [
+    "This is a user-accepted post-failure protocol amendment, not original preregistration compliance or a correction of past results.",
+    "CPU full scheduler uses artificial diagonal support distances and a native FC class extracted from frozen source; real original Chamfer/get_loss is separately exercised on small CPU tensors.",
+    "Actual full-model/Mamba/CUDA construction and current device/resources have not been checked in this implementation turn.",
+    "Old detailed native repeat and numeric records were not persisted before failure; no retroactive reconstruction or independent-repeat claim.",
+    "The fixed five historical gradient norms calibrate all batches; fresh weighted graph checks only use the fixed first batch in warmup.",
+    "Scalar-only lambda FP32 encoding checks do not prove real weighted CUDA gradients, resource timing or scientific benefit.",
+    "The first outer-entry artificial test stopped at runtime identity because the fixture omitted CUDA_VISIBLE_DEVICES; fixed only the fixture and retained v1 evidence.",
+    "A subsequent logging revision added phase to each call event; final CPU v2 and outer-entry v3 bind the final source bytes."
+  ],
+  "server_operations": 0,
+  "CUDA_operations": 0,
+  "real_checkpoint_loads": 0,
+  "new_execution_request_created": false
+}

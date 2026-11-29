@@ -1,0 +1,30 @@
+{
+  "status": "P0A_LOCAL_ASSET_DELTA_PASS_WITH_LOSS_REPORT_CORRECTION",
+  "donor": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048",
+  "FC_trainable_parameters": 442976,
+  "train_cases": 315,
+  "train_sources": 63,
+  "dev_cases": 105,
+  "dev_sources": 21,
+  "verified_target_rows": 2580480,
+  "old_D_training_order": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ejtc_20261127_v2\\d1_j_d_preparation_v1\\post_training_freeze_audit_v1\\evidence\\order_plan.json",
+    "bytes": 1248506,
+    "sha256": "4f68edd55912be0dccfb3d2a1cc72e499d3d499a36aa5f3788550145b3095720"
+  },
+  "SBC_new20epoch_order_generated": false,
+  "sources_verified": 13,
+  "labels_to_restore": 315,
+  "server_operations": 0,
+  "model_constructed": false,
+  "forward_calls": 0,
+  "loss_calls": 0,
+  "backward_calls": 0,
+  "optimizer_steps": 0,
+  "unresolved": [
+    "Real FC hook/cache/native numerical equivalence pending implementation/CPU and separately authorized CUDA",
+    "Band support and TV unmeasured; lambda_H and lambda_band undetermined",
+    "Actual runtime and new server target identity not checked; no transport or execution request generated"
+  ],
+  "correction": "EJTC report had inferred absent coarse loss from loss_sparse=0; frozen get_loss and runtime show loss_sparse is denoise and loss_dense is coarse+fine. Preserve original scientific decision, issue correction before SBC loss bridge implementation."
+}

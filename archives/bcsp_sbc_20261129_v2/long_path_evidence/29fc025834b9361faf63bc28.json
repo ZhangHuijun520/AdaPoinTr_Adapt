@@ -1,0 +1,1152 @@
+{
+  "status": "ALL15_CACHED_SUPPORT_STATISTICS_REPRODUCED",
+  "method": "Independent NumPy formula implementation on hash-verified cached G_to_P/index vectors and frozen local GT labels; no production stats import.",
+  "counts_and_decisions_exact": true,
+  "float_reduction_bound": "64*n*float64_epsilon*max(1,abs(values)); arithmetic comparison only",
+  "FP64_sanity_bound": "32-op float32 gamma squared-distance roundoff envelope; not a physical threshold or scientific gate.",
+  "support_pass_cases": 15,
+  "TV_ge_0_10": 15,
+  "TV_gate_applied": false,
+  "cases": [
+    {
+      "case_id": "train__000__bilateral",
+      "metrics": {
+        "E": {
+          "n": 7032,
+          "active_rows": 4808,
+          "active_fraction": 0.6837315130830489,
+          "distinct_parents": 249,
+          "top8_parent_fraction": 0.08756239600665558,
+          "bins_counts": [
+            1668,
+            3630,
+            1178,
+            556
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.28979031441006287,
+          "phi_prime_mean": 0.33956316158338,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.3464608080284085,
+            0.6393038137711125,
+            0.7499999667235062
+          ],
+          "saturated_loss_fraction": 0.27284252715691243,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1160,
+          "active_rows": 803,
+          "active_fraction": 0.6922413793103448,
+          "distinct_parents": 120,
+          "top8_parent_fraction": 0.27895392278953923,
+          "bins_counts": [
+            256,
+            565,
+            238,
+            101
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.3301495155321631,
+          "phi_prime_mean": 0.3480871951435174,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.3766554252172636,
+            0.6518264354858421,
+            0.74999995959582
+          ],
+          "saturated_loss_fraction": 0.2637258618323162,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.3615559104627965,
+        "TV_pass": true,
+        "saturated_rows": 657,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.0047921435257455135,
+        "max_selected_vs_global_min_distance_mm": 0.00014680521354446788,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__002__bilateral",
+      "metrics": {
+        "E": {
+          "n": 7127,
+          "active_rows": 4779,
+          "active_fraction": 0.6705486179318086,
+          "distinct_parents": 253,
+          "top8_parent_fraction": 0.0949989537560159,
+          "bins_counts": [
+            979,
+            2915,
+            1864,
+            1369
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.4723119009512868,
+          "phi_prime_mean": 0.3435855209790777,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.3614629149351656,
+            0.6540650875179268,
+            0.749999999062736
+          ],
+          "saturated_loss_fraction": 0.40669403309950103,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1065,
+          "active_rows": 678,
+          "active_fraction": 0.6366197183098592,
+          "distinct_parents": 116,
+          "top8_parent_fraction": 0.2153392330383481,
+          "bins_counts": [
+            128,
+            430,
+            248,
+            259
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.4995296140327553,
+          "phi_prime_mean": 0.31676676447034746,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.28186925808673613,
+            0.615779722664192,
+            0.7499999523437296
+          ],
+          "saturated_loss_fraction": 0.48684298474237026,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.35860758605656406,
+        "TV_pass": true,
+        "saturated_rows": 1628,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.002845092186207072,
+        "max_selected_vs_global_min_distance_mm": 0.0,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": -1,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__004__bilateral",
+      "metrics": {
+        "E": {
+          "n": 6933,
+          "active_rows": 4295,
+          "active_fraction": 0.6195009375450743,
+          "distinct_parents": 250,
+          "top8_parent_fraction": 0.09429569266589057,
+          "bins_counts": [
+            1893,
+            3489,
+            806,
+            745
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.2677925249503689,
+          "phi_prime_mean": 0.28277964830559343,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.22009546946672037,
+            0.5629267671886374,
+            0.7499999772340439
+          ],
+          "saturated_loss_fraction": 0.4012699357573707,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1259,
+          "active_rows": 844,
+          "active_fraction": 0.670373312152502,
+          "distinct_parents": 125,
+          "top8_parent_fraction": 0.26066350710900477,
+          "bins_counts": [
+            282,
+            588,
+            256,
+            133
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.3343778563319047,
+          "phi_prime_mean": 0.3366511626136085,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.33401635097882804,
+            0.6429815057305581,
+            0.7499844531150346
+          ],
+          "saturated_loss_fraction": 0.31592820620707773,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.36572433476467964,
+        "TV_pass": true,
+        "saturated_rows": 878,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.0035254902046240252,
+        "max_selected_vs_global_min_distance_mm": 0.0,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": -1,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__005__frontoorbital",
+      "metrics": {
+        "E": {
+          "n": 5523,
+          "active_rows": 2764,
+          "active_fraction": 0.5004526525439073,
+          "distinct_parents": 224,
+          "top8_parent_fraction": 0.12156295224312591,
+          "bins_counts": [
+            1753,
+            2174,
+            590,
+            1006
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.31473768735661384,
+          "phi_prime_mean": 0.2205122685096786,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.0006178560417294255,
+            0.46362829448962023,
+            0.7499999948220373
+          ],
+          "saturated_loss_fraction": 0.5787275912144387,
+          "support_pass": true
+        },
+        "J": {
+          "n": 2669,
+          "active_rows": 1487,
+          "active_fraction": 0.5571375046834021,
+          "distinct_parents": 135,
+          "top8_parent_fraction": 0.2051109616677875,
+          "bins_counts": [
+            529,
+            1007,
+            480,
+            653
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.44573765227345036,
+          "phi_prime_mean": 0.27237618521352003,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.13535617194295727,
+            0.5941707899085947,
+            0.7499999798495076
+          ],
+          "saturated_loss_fraction": 0.5488899590277916,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.17882102516134407,
+        "TV_pass": true,
+        "saturated_rows": 1659,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.004170454440309606,
+        "max_selected_vs_global_min_distance_mm": 0.00010577931712018605,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__006__frontoorbital",
+      "metrics": {
+        "E": {
+          "n": 6786,
+          "active_rows": 3246,
+          "active_fraction": 0.47833775419982316,
+          "distinct_parents": 237,
+          "top8_parent_fraction": 0.15711645101663585,
+          "bins_counts": [
+            3458,
+            2967,
+            279,
+            82
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.09027528225205328,
+          "phi_prime_mean": 0.19323010897938583,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.39236475355550515,
+            0.749999789579589
+          ],
+          "saturated_loss_fraction": 0.1338539347363748,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1406,
+          "active_rows": 735,
+          "active_fraction": 0.5227596017069701,
+          "distinct_parents": 119,
+          "top8_parent_fraction": 0.3115646258503401,
+          "bins_counts": [
+            647,
+            590,
+            145,
+            24
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.1473427398646041,
+          "phi_prime_mean": 0.23618502459136761,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.04810088692695322,
+            0.5016255334048225,
+            0.7499995252527908
+          ],
+          "saturated_loss_fraction": 0.11585030450711893,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.34794115884217797,
+        "TV_pass": true,
+        "saturated_rows": 106,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.007113362647589576,
+        "max_selected_vs_global_min_distance_mm": 0.0002491613692323311,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 2,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__008__frontoorbital",
+      "metrics": {
+        "E": {
+          "n": 6402,
+          "active_rows": 3656,
+          "active_fraction": 0.5710715401437051,
+          "distinct_parents": 253,
+          "top8_parent_fraction": 0.11734135667396062,
+          "bins_counts": [
+            2597,
+            3137,
+            519,
+            149
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.14578926557771243,
+          "phi_prime_mean": 0.24841382303812964,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.11459768316979553,
+            0.5115801301365273,
+            0.7499998999508144
+          ],
+          "saturated_loss_fraction": 0.15964122454419113,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1790,
+          "active_rows": 1186,
+          "active_fraction": 0.6625698324022347,
+          "distinct_parents": 143,
+          "top8_parent_fraction": 0.2166947723440135,
+          "bins_counts": [
+            546,
+            899,
+            287,
+            58
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.2293534586127637,
+          "phi_prime_mean": 0.32612037145570905,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.3021107379135625,
+            0.6277985186579775,
+            0.7499942875238189
+          ],
+          "saturated_loss_fraction": 0.14127641602989238,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.2991213663927193,
+        "TV_pass": true,
+        "saturated_rows": 207,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.004397369196022253,
+        "max_selected_vs_global_min_distance_mm": 0.00013486549047753027,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 1,
+          "J": 1
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__009__parietotemporal",
+      "metrics": {
+        "E": {
+          "n": 7220,
+          "active_rows": 5337,
+          "active_fraction": 0.739196675900277,
+          "distinct_parents": 256,
+          "top8_parent_fraction": 0.1036162638186247,
+          "bins_counts": [
+            1273,
+            3532,
+            1805,
+            610
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.36172581683385374,
+          "phi_prime_mean": 0.3796390123127766,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.43229500282157396,
+            0.6721794012172767,
+            0.74999999918722
+          ],
+          "saturated_loss_fraction": 0.23356788676448054,
+          "support_pass": true
+        },
+        "J": {
+          "n": 972,
+          "active_rows": 722,
+          "active_fraction": 0.742798353909465,
+          "distinct_parents": 82,
+          "top8_parent_fraction": 0.2673130193905817,
+          "bins_counts": [
+            89,
+            380,
+            342,
+            161
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.5211768058783044,
+          "phi_prime_mean": 0.40147052582847653,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.478813442368228,
+            0.6883632162195075,
+            0.7499989079404564
+          ],
+          "saturated_loss_fraction": 0.3178151026946914,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.3893494632923895,
+        "TV_pass": true,
+        "saturated_rows": 771,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.0029882141679242677,
+        "max_selected_vs_global_min_distance_mm": 0.00020539972481730436,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__010__parietotemporal",
+      "metrics": {
+        "E": {
+          "n": 6901,
+          "active_rows": 4233,
+          "active_fraction": 0.6133893638603101,
+          "distinct_parents": 251,
+          "top8_parent_fraction": 0.1339475549255847,
+          "bins_counts": [
+            2273,
+            3442,
+            791,
+            395
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.21242041492750047,
+          "phi_prime_mean": 0.28633185289998747,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.21857461611200174,
+            0.5740340104000279,
+            0.7499993280745499
+          ],
+          "saturated_loss_fraction": 0.2694565936941998,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1291,
+          "active_rows": 826,
+          "active_fraction": 0.6398140975987606,
+          "distinct_parents": 107,
+          "top8_parent_fraction": 0.2820823244552058,
+          "bins_counts": [
+            321,
+            574,
+            252,
+            144
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.3331219191472374,
+          "phi_prime_mean": 0.3184148066423476,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.3033286228812601,
+            0.6318163001612949,
+            0.7499999114247523
+          ],
+          "saturated_loss_fraction": 0.33483668990964577,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.35431607182795194,
+        "TV_pass": true,
+        "saturated_rows": 539,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.006422442988220984,
+        "max_selected_vs_global_min_distance_mm": 0.0004509803684672883,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__017__parietotemporal",
+      "metrics": {
+        "E": {
+          "n": 7068,
+          "active_rows": 4988,
+          "active_fraction": 0.7057159026598755,
+          "distinct_parents": 256,
+          "top8_parent_fraction": 0.11908580593424219,
+          "bins_counts": [
+            1253,
+            3362,
+            1626,
+            827
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.3765226330647997,
+          "phi_prime_mean": 0.3562396956178321,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.3882951841804394,
+            0.652239763391349,
+            0.7499999738063781
+          ],
+          "saturated_loss_fraction": 0.3107548257806426,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1124,
+          "active_rows": 611,
+          "active_fraction": 0.5435943060498221,
+          "distinct_parents": 100,
+          "top8_parent_fraction": 0.24386252045826515,
+          "bins_counts": [
+            89,
+            342,
+            269,
+            424
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.6213791349402504,
+          "phi_prime_mean": 0.2836470435264449,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.15371179823391395,
+            0.6104077242633319,
+            0.7499995506562979
+          ],
+          "saturated_loss_fraction": 0.6070757418086282,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.3308868981033423,
+        "TV_pass": true,
+        "saturated_rows": 1251,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.0024124183917628417,
+        "max_selected_vs_global_min_distance_mm": 0.0,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 1,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__018__random_1",
+      "metrics": {
+        "E": {
+          "n": 7091,
+          "active_rows": 5257,
+          "active_fraction": 0.7413622902270484,
+          "distinct_parents": 254,
+          "top8_parent_fraction": 0.09682328324139243,
+          "bins_counts": [
+            1222,
+            3448,
+            1809,
+            612
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.36904776706697384,
+          "phi_prime_mean": 0.386697992726109,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.4546136173949903,
+            0.6741002877503637,
+            0.7499999999663464
+          ],
+          "saturated_loss_fraction": 0.23386291292026623,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1101,
+          "active_rows": 845,
+          "active_fraction": 0.7674841053587648,
+          "distinct_parents": 108,
+          "top8_parent_fraction": 0.2153846153846154,
+          "bins_counts": [
+            185,
+            574,
+            271,
+            71
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.348986211850949,
+          "phi_prime_mean": 0.39975062570148073,
+          "phi_prime_quantiles": [
+            0.0,
+            0.02340310927855476,
+            0.4676431619227184,
+            0.6795288010486791,
+            0.74999964564968
+          ],
+          "saturated_loss_fraction": 0.18478331797803868,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.36998996362875786,
+        "TV_pass": true,
+        "saturated_rows": 683,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.002642566338049542,
+        "max_selected_vs_global_min_distance_mm": 1.6090867716351246e-05,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 2,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__019__random_1",
+      "metrics": {
+        "E": {
+          "n": 7226,
+          "active_rows": 5210,
+          "active_fraction": 0.7210074730141157,
+          "distinct_parents": 255,
+          "top8_parent_fraction": 0.090978886756238,
+          "bins_counts": [
+            1611,
+            3852,
+            1358,
+            405
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.28768964593057406,
+          "phi_prime_mean": 0.3663591289052004,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.40666519954407215,
+            0.6619518079515927,
+            0.7499999586468805
+          ],
+          "saturated_loss_fraction": 0.1948196838520407,
+          "support_pass": true
+        },
+        "J": {
+          "n": 966,
+          "active_rows": 706,
+          "active_fraction": 0.7308488612836439,
+          "distinct_parents": 84,
+          "top8_parent_fraction": 0.29036827195467424,
+          "bins_counts": [
+            67,
+            360,
+            346,
+            193
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.5694158764317739,
+          "phi_prime_mean": 0.3913776104007137,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.4596811009003423,
+            0.6842946585054449,
+            0.7499994584164079
+          ],
+          "saturated_loss_fraction": 0.35087353361926255,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.3915423906259146,
+        "TV_pass": true,
+        "saturated_rows": 598,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.006731631838257887,
+        "max_selected_vs_global_min_distance_mm": 3.8139683515347744e-05,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__021__random_1",
+      "metrics": {
+        "E": {
+          "n": 7339,
+          "active_rows": 5660,
+          "active_fraction": 0.7712222373620384,
+          "distinct_parents": 255,
+          "top8_parent_fraction": 0.07597173144876325,
+          "bins_counts": [
+            1349,
+            3987,
+            1673,
+            330
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.31097795535366807,
+          "phi_prime_mean": 0.4050948936802977,
+          "phi_prime_quantiles": [
+            0.0,
+            0.05509186088314979,
+            0.4854995829011622,
+            0.6839444531908339,
+            0.7499999912090227
+          ],
+          "saturated_loss_fraction": 0.14459305988643797,
+          "support_pass": true
+        },
+        "J": {
+          "n": 853,
+          "active_rows": 635,
+          "active_fraction": 0.7444314185228605,
+          "distinct_parents": 106,
+          "top8_parent_fraction": 0.25826771653543307,
+          "bins_counts": [
+            100,
+            378,
+            257,
+            118
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.46309858436247264,
+          "phi_prime_mean": 0.3928039987969913,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.467264086326318,
+            0.6717187919413287,
+            0.7499991963266078
+          ],
+          "saturated_loss_fraction": 0.29871671366046393,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.39101125755901966,
+        "TV_pass": true,
+        "saturated_rows": 448,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.0037167645117968376,
+        "max_selected_vs_global_min_distance_mm": 0.0004157514992005419,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 0,
+          "J": 1
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__022__random_2",
+      "metrics": {
+        "E": {
+          "n": 7376,
+          "active_rows": 4767,
+          "active_fraction": 0.6462852494577006,
+          "distinct_parents": 253,
+          "top8_parent_fraction": 0.10467799454583596,
+          "bins_counts": [
+            2379,
+            4119,
+            648,
+            230
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.16941998108603856,
+          "phi_prime_mean": 0.29339116667934245,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.24326601881830762,
+            0.5733457719081382,
+            0.7499998314079602
+          ],
+          "saturated_loss_fraction": 0.18405274502721888,
+          "support_pass": true
+        },
+        "J": {
+          "n": 816,
+          "active_rows": 524,
+          "active_fraction": 0.6421568627450981,
+          "distinct_parents": 106,
+          "top8_parent_fraction": 0.2652671755725191,
+          "bins_counts": [
+            162,
+            361,
+            163,
+            130
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.3851222719224672,
+          "phi_prime_mean": 0.3193559836917554,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.29890983028283485,
+            0.6215419761130833,
+            0.7499957145405063
+          ],
+          "saturated_loss_fraction": 0.4136705070182727,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.41370996449803044,
+        "TV_pass": true,
+        "saturated_rows": 360,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.0035729577126551843,
+        "max_selected_vs_global_min_distance_mm": 6.763560825526346e-05,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 2,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__023__random_2",
+      "metrics": {
+        "E": {
+          "n": 7049,
+          "active_rows": 4939,
+          "active_fraction": 0.7006667612427294,
+          "distinct_parents": 250,
+          "top8_parent_fraction": 0.09718566511439562,
+          "bins_counts": [
+            801,
+            2905,
+            2034,
+            1309
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.48718540815027495,
+          "phi_prime_mean": 0.3728386991990405,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.42839128212524763,
+            0.6773688090557274,
+            0.7499999980970569
+          ],
+          "saturated_loss_fraction": 0.3811692554789854,
+          "support_pass": true
+        },
+        "J": {
+          "n": 1143,
+          "active_rows": 800,
+          "active_fraction": 0.6999125109361329,
+          "distinct_parents": 112,
+          "top8_parent_fraction": 0.29,
+          "bins_counts": [
+            141,
+            461,
+            339,
+            202
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.4890363418144525,
+          "phi_prime_mean": 0.37259345680174066,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.43045747914347304,
+            0.6692978538618474,
+            0.749999533682378
+          ],
+          "saturated_loss_fraction": 0.36137990963139244,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.3603881144111343,
+        "TV_pass": true,
+        "saturated_rows": 1511,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.003174085874887897,
+        "max_selected_vs_global_min_distance_mm": 0.0,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    },
+    {
+      "case_id": "train__024__random_2",
+      "metrics": {
+        "E": {
+          "n": 7369,
+          "active_rows": 4703,
+          "active_fraction": 0.6382141403175465,
+          "distinct_parents": 254,
+          "top8_parent_fraction": 0.10844142036997662,
+          "bins_counts": [
+            2417,
+            3971,
+            732,
+            249
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.17959992797915428,
+          "phi_prime_mean": 0.29171315313354845,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.2349915547822753,
+            0.573403077706545,
+            0.7499993190711551
+          ],
+          "saturated_loss_fraction": 0.18814151307633398,
+          "support_pass": true
+        },
+        "J": {
+          "n": 823,
+          "active_rows": 473,
+          "active_fraction": 0.574726609963548,
+          "distinct_parents": 114,
+          "top8_parent_fraction": 0.24312896405919662,
+          "bins_counts": [
+            261,
+            391,
+            82,
+            89
+          ],
+          "far20_rows": 0,
+          "phi_mean": 0.24702928164435933,
+          "phi_prime_mean": 0.2589272275295078,
+          "phi_prime_quantiles": [
+            0.0,
+            0.0,
+            0.11009248679216951,
+            0.5393371378069156,
+            0.7499997603812862
+          ],
+          "saturated_loss_fraction": 0.4377657054754086,
+          "support_pass": true
+        },
+        "support_pass": true,
+        "TV": 0.38003827322136075,
+        "TV_pass": true,
+        "saturated_rows": 338,
+        "distance_direction": "G_to_P",
+        "meaning": "sampled training target rows; not official E/J area coverage"
+      },
+      "FP64_nearest_check": {
+        "max_cached_vs_selected_distance_mm": 0.005969336132450132,
+        "max_selected_vs_global_min_distance_mm": 0.00013498818691923706,
+        "squared_distance_roundoff_bound_pass": true,
+        "support_gate_equal": true,
+        "active_count_delta": {
+          "E": -2,
+          "J": 0
+        },
+        "parent_count_delta": {
+          "E": 0,
+          "J": 0
+        },
+        "note": "FP64 independent check is numerical sensitivity evidence; no replacement of frozen FP32 statistics or thresholds."
+      }
+    }
+  ]
+}

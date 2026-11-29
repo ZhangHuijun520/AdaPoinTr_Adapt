@@ -1,0 +1,84 @@
+{
+  "status": "DEPLOYMENT128_LIMITED_P3_PASS_PENDING_REAL_MEASUREMENT",
+  "review_type": "Local bounded source/CPU/readiness review; not an independent external peer review",
+  "sources": {
+    "core": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\sbc_deployment_core_v1.py",
+      "bytes": 4238,
+      "sha256": "9aa82c667bba908b8643b50db68465ea82fb2e914cf3a3f19cb8edb713e9c019"
+    },
+    "worker": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\sbc_deployment_worker_v2.py",
+      "bytes": 9426,
+      "sha256": "abb9eeced1a92adbb6b9f228a34586048b370c41c60bc799c3e8a9f34c3ba6a0"
+    },
+    "scope": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\SBC_NS_deployment128_scope_v2.json",
+      "bytes": 36338,
+      "sha256": "f815fa72fc18f5ec8d8baab5378db794dfa8c16ceca9e56d67301c69c3cc8ed9"
+    }
+  },
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\CPU_validation_v2\\CPU_validation_receipt_v1.json",
+    "bytes": 3697,
+    "sha256": "10b3ad46663390c1b0899dda95924b2639b37e2c970cb96dc5ee6f4bf3af18f8"
+  },
+  "path_regression": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\CPU_exact_training_path_binding_regression_v1.json",
+    "bytes": 627,
+    "sha256": "1e2ab7da869b9725408be4023f6ff0daab45c99bcc770671eb156e8a10b6cec2"
+  },
+  "readiness": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\deployment_ns128_preparation_v1\\server_readiness_v2\\readiness_receipt_v1.json",
+    "bytes": 1145,
+    "sha256": "f085fac33661c90e24f1b42bfcc61e17848a19d298ee993697e9b3d079d4ff00"
+  },
+  "checks": [
+    "Ten fixed training cases derived canonically from prior15-case pilot, two of each defect type; no developer-result selection",
+    "Exact128 full-forward schedule:8 warmups,120 measured,12 fixed alternating blocks; no loss/backward/update/FC replay",
+    "Original N/S models/weights/constructor/native dependencies unchanged; full model parameter/state-map checks inherited and re-enforced",
+    "Uninstrumented actual model(x) call with sync/perf_counter_ns; no observer hooks or output copy/hash/check inside timed boundary",
+    "Cold includes CPU-toGPU input transfer; hot input transfer excluded; both exclude model loading/switches and validation, each recorded separately",
+    "Two CPU models but only one onGPU; model switches fixed, untimed and disclosed;30 unfiltered samples per arm/path",
+    "Per-call allocated/reserved peaks captured before validation; original1.10/1.15/16MiB thresholds unchanged",
+    "State/buffer/mode/grad-flag/combinedRNG before-after equality, frozen output shape/finiteness and repeat bound; no random augmentation",
+    "Nine CPU checks exercise actual measure boundaries and worker loop using fakeCUDA/toy outputs; no actual CUDA/model latency proof",
+    "Original deadline preserved with full900-second run reservation; other resource guards inherited unchanged",
+    "Current vtsubp/GPU/driver,71 frozen dependencies/weights/inputs freshly hashed; both target roots absent",
+    "Original path readiness found missing training inputs in development directory; exact same-byte inputs independently verified in historical FoldD directory; initial record retained"
+  ],
+  "counts": {
+    "forward": 128,
+    "warmup_forward": 8,
+    "measured_forward": 120,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_step": 0,
+    "extra_FC_replay": 0
+  },
+  "resources": {
+    "wall_seconds": 900,
+    "monitor_interval_seconds": 2,
+    "smi_timeout_seconds": 8,
+    "rss_bytes": 8589934592,
+    "minimum_disk_bytes": 4294967296,
+    "output_bytes": 2147483648,
+    "torch_peak_bytes": 21474836480,
+    "device_used_MiB": 22000,
+    "idle_used_MiB": 256,
+    "minimum_start_free_MiB": 20480
+  },
+  "limitations": [
+    "128-forward scheduler exercised on toy output geometry and fake CUDA operations only",
+    "Timing boundary ordering tested using an injected clock; CPU tests do not establish CUDA performance, memory or model quality",
+    "Historical native construction is reused by exact source binding; no real checkpoint loaded in tests",
+    "No server operations performed in this validation",
+    "Original training-through-prediction sameGPU condition remains unmet; accepted cross-device deviation retained",
+    "Current GPU native path already executed and froze525 predictions; no extra GPU preflight is performed or claimed",
+    "Sampled SMI maximum is not a guaranteed instantaneous hardware peak",
+    "CPU tests do not exercise real CUDA numerical repeat behavior or actual performance gates"
+  ],
+  "real_model_calls": 0,
+  "installation_authorized": false,
+  "execution_authorized": false
+}

@@ -1,0 +1,345 @@
+{
+  "schema": "bcsp-sbc-C-nrhbs-cpu-score-v1",
+  "status": "AWAITING_EXPLICIT_USER_AUTHORIZATION",
+  "execution_authorized": false,
+  "device": "CPU",
+  "arms": [
+    "N",
+    "R",
+    "H",
+    "B",
+    "S"
+  ],
+  "counts": {
+    "model_rows": 525,
+    "stage_values": 1050,
+    "historical_identity_replay_rows": 105,
+    "total_score_prediction_calls": 630,
+    "case_pairs": 105,
+    "sources": 21,
+    "comparisons": 7,
+    "bootstrap_replicates": 2000
+  },
+  "comparisons": [
+    "S_minus_N",
+    "S_minus_R",
+    "S_minus_H",
+    "S_minus_B",
+    "R_minus_N",
+    "H_minus_R",
+    "B_minus_R"
+  ],
+  "bootstrap": {
+    "generator": "PCG64",
+    "seed": 2026112811,
+    "replicates": 2000,
+    "source_count": 21
+  },
+  "identity_tolerances": {
+    "normalized_coordinate_max_abs": 1e-06,
+    "distance_mm_abs_max": 0.0001,
+    "coverage_far20_pp_abs_max": 0.0001
+  },
+  "entry": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_cpu_scoring_nrhbs525_preparation_v1\\sbc_C_score525_v1.py",
+    "bytes": 16136,
+    "sha256": "0da1419c49abd1c09e7dc3953b6fb2dbbafcb71917bc7b8b8cbf770d7198de4f"
+  },
+  "interpreter": {
+    "path": "D:\\ProgramData\\anaconda3\\python.exe",
+    "bytes": 104208,
+    "sha256": "6965927a96b81d1717c1d2186de7feb9b29ebf8775464020ebc2f25de6ef8ee0"
+  },
+  "numeric_versions": [
+    "1.26.4",
+    "1.13.1"
+  ],
+  "runtime_versions": [
+    "3.12.7",
+    "1.26.4",
+    "1.13.1"
+  ],
+  "checkpoint_hashes": {
+    "N": "d75ea771d69b05484917f2464c1e3785f79efefdafe80f9b4cf56c008f8a6022",
+    "R": "5bc30af01f60a3c30ada8571732dfe9a44d375930c54125b2556294439de8a61",
+    "H": "34c2bbcb18cdcaedbba634b511240ca02860bb36c59f901567e6ecf485ec255c",
+    "B": "b3663e696734b53a35d9bb79365e60769b27c2865dfaeb9cba536fad2ef9618b",
+    "S": "77188ad23d489c5c919b1140ec761d1211f925945615174362ae9ec9096304da"
+  },
+  "historical_prediction_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p7_ba_c_v1\\P7_BA_C_formal_post_prediction_freeze_receipt_v1.json",
+    "bytes": 8816,
+    "sha256": "6d501b90296288aef46a5ec27a8e27efe1bde7bbc32aedd7f948645ff0023237"
+  },
+  "historical_archive": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_OASG\\2026-11-24_foldC_native_eval_v1\\development_predictions_v1.tar.gz",
+    "bytes": 20387415,
+    "sha256": "c904c70bd7687a2c0f2a1e9f9549e488853c82ec2c1fc15cfc6f163fa05fe50d"
+  },
+  "historical_scoring_request": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p7_cpu_scoring_v1\\OASG_BA_C_CPU_scoring_execution_request_v1.json",
+    "bytes": 5639,
+    "sha256": "1ad984df0af07d7ef8bbf058a1e565975738c94e4e9f26e6283c0507fe32420b"
+  },
+  "historical_scores": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p7_cpu_scoring_v1\\scored_once_v1\\model_scores.jsonl",
+    "bytes": 513723,
+    "sha256": "656ebc8cd228bb19270c9f764bb6b886ccd35575651f4f01f202536ba65b9419"
+  },
+  "historical_score_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p7_cpu_scoring_v1\\OASG_BA_C_formal_post_score_freeze_receipt_v1.json",
+    "bytes": 3233,
+    "sha256": "a85d885e3a0778676f245d5367dde9a80b0af6200f97e13f33a38ef93f79e618"
+  },
+  "limits": {
+    "wall_seconds": 3600,
+    "RSS_bytes": 8589934592,
+    "output_bytes": 2147483648
+  },
+  "output": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_cpu_scoring_nrhbs525_preparation_v1\\cpu_scored_once_v1",
+  "single_attempt": true,
+  "automatic_retry": false,
+  "formal_gate_executed_here": false,
+  "endpoint_policy": {
+    "original_score_prediction_unchanged": true,
+    "world_mm": true,
+    "normalization": "frozen C-only center and scale",
+    "forward_surface": "A1 area-weighted E/J",
+    "reverse": "frozen A2 reference",
+    "thresholds_mm": [
+      1,
+      2,
+      3
+    ],
+    "far20": "strict >20 mm",
+    "severe": "dense E P95 >20 mm OR dense J Cover@2 ==0",
+    "alignment": false,
+    "point_filtering": false,
+    "gate_decision": false,
+    "extra_shared_control_rows": 0
+  },
+  "primary_comparisons": [
+    "S_minus_N",
+    "S_minus_R",
+    "S_minus_H",
+    "S_minus_B"
+  ],
+  "descriptive_comparisons": [
+    "R_minus_N",
+    "H_minus_R",
+    "B_minus_R"
+  ],
+  "cross_device_limitation_retained": true,
+  "original_training_to_inference_same_GPU_criterion_met": false,
+  "resource_budget_disclosure": "630 calls to original score_prediction: 525 formal model rows (1050 model stage values) plus 105 historical-N replay rows for identity only. No GPU/model/checkpoint calls; no gate decision.",
+  "expected_outputs": [
+    "model_scores.jsonl",
+    "historical_identity_replay.jsonl",
+    "paired_summary.json",
+    "identity_summary.json",
+    "source_bootstrap_indices.npy",
+    "completion.json"
+  ],
+  "prediction_request_sha256": "a5ab68cf24717d981ccd411273f31ee47ada448632cbf4c9774398088d8a67c4",
+  "prediction_scope": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_native_nrhbs525_preparation_v1\\SBC_NRHBS_C_native525_scope_v2.json",
+    "bytes": 132830,
+    "sha256": "041db3684607fe245336b0990edecbde69725b4c78e1c8c1632c126c4c670585"
+  },
+  "prediction_freeze": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_native_nrhbs525_preparation_v1\\post_prediction_freeze_audit_v1\\formal_post_prediction_freeze_receipt_v1.json",
+    "bytes": 2589,
+    "sha256": "12a2167569d1063efbb258f047cd12d897af1461b633be1ad69a20db42a7133d"
+  },
+  "local_download_verification": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_native_nrhbs525_preparation_v1\\local_download_verification_v1\\local_download_verification_receipt_v1.json",
+    "bytes": 1421,
+    "sha256": "c8343991766997d711570512b4ff202d41b8e1b1cfcb6387b87ba6193e102a9c"
+  },
+  "archive": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_foldC_native_development_eval\\SBC_NRHBS_C_native525.tar.gz",
+    "bytes": 52879542,
+    "sha256": "954267d88099e7f3a025490fa226ed8dbada3708dbd448b1d040303f30d4af2e"
+  },
+  "member_listing": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_foldC_native_development_eval\\archive_members.json",
+    "bytes": 90053,
+    "sha256": "b8b93006baa3245e935b041478ad44f0dc375af6d0671744ac79f431d73d04a4"
+  },
+  "archive_checksum": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_foldC_native_development_eval\\SBC_NRHBS_C_native525.tar.gz.sha256",
+    "bytes": 95,
+    "sha256": "b7c3326ac1cd288ecbd82f35f1e57ae115c70fc032ea9f9310c86bfe15fc40dd"
+  },
+  "listing_checksum": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_SBC\\2026-11-29_foldC_native_development_eval\\archive_members.json.sha256",
+    "bytes": 87,
+    "sha256": "54529ce46666867c2470feb4935d43054935832d1b5813daf91cd6b93be3b583"
+  },
+  "case_ids": [
+    "train__001__bilateral",
+    "train__001__frontoorbital",
+    "train__001__parietotemporal",
+    "train__001__random_1",
+    "train__001__random_2",
+    "train__003__bilateral",
+    "train__003__frontoorbital",
+    "train__003__parietotemporal",
+    "train__003__random_1",
+    "train__003__random_2",
+    "train__012__bilateral",
+    "train__012__frontoorbital",
+    "train__012__parietotemporal",
+    "train__012__random_1",
+    "train__012__random_2",
+    "train__013__bilateral",
+    "train__013__frontoorbital",
+    "train__013__parietotemporal",
+    "train__013__random_1",
+    "train__013__random_2",
+    "train__025__bilateral",
+    "train__025__frontoorbital",
+    "train__025__parietotemporal",
+    "train__025__random_1",
+    "train__025__random_2",
+    "train__026__bilateral",
+    "train__026__frontoorbital",
+    "train__026__parietotemporal",
+    "train__026__random_1",
+    "train__026__random_2",
+    "train__036__bilateral",
+    "train__036__frontoorbital",
+    "train__036__parietotemporal",
+    "train__036__random_1",
+    "train__036__random_2",
+    "train__038__bilateral",
+    "train__038__frontoorbital",
+    "train__038__parietotemporal",
+    "train__038__random_1",
+    "train__038__random_2",
+    "train__041__bilateral",
+    "train__041__frontoorbital",
+    "train__041__parietotemporal",
+    "train__041__random_1",
+    "train__041__random_2",
+    "train__042__bilateral",
+    "train__042__frontoorbital",
+    "train__042__parietotemporal",
+    "train__042__random_1",
+    "train__042__random_2",
+    "train__047__bilateral",
+    "train__047__frontoorbital",
+    "train__047__parietotemporal",
+    "train__047__random_1",
+    "train__047__random_2",
+    "train__051__bilateral",
+    "train__051__frontoorbital",
+    "train__051__parietotemporal",
+    "train__051__random_1",
+    "train__051__random_2",
+    "train__053__bilateral",
+    "train__053__frontoorbital",
+    "train__053__parietotemporal",
+    "train__053__random_1",
+    "train__053__random_2",
+    "train__061__bilateral",
+    "train__061__frontoorbital",
+    "train__061__parietotemporal",
+    "train__061__random_1",
+    "train__061__random_2",
+    "train__066__bilateral",
+    "train__066__frontoorbital",
+    "train__066__parietotemporal",
+    "train__066__random_1",
+    "train__066__random_2",
+    "train__072__bilateral",
+    "train__072__frontoorbital",
+    "train__072__parietotemporal",
+    "train__072__random_1",
+    "train__072__random_2",
+    "train__076__bilateral",
+    "train__076__frontoorbital",
+    "train__076__parietotemporal",
+    "train__076__random_1",
+    "train__076__random_2",
+    "train__081__bilateral",
+    "train__081__frontoorbital",
+    "train__081__parietotemporal",
+    "train__081__random_1",
+    "train__081__random_2",
+    "train__094__bilateral",
+    "train__094__frontoorbital",
+    "train__094__parietotemporal",
+    "train__094__random_1",
+    "train__094__random_2",
+    "train__105__bilateral",
+    "train__105__frontoorbital",
+    "train__105__parietotemporal",
+    "train__105__random_1",
+    "train__105__random_2",
+    "train__107__bilateral",
+    "train__107__frontoorbital",
+    "train__107__parietotemporal",
+    "train__107__random_1",
+    "train__107__random_2"
+  ],
+  "source_ids": [
+    "train:001",
+    "train:003",
+    "train:012",
+    "train:013",
+    "train:025",
+    "train:026",
+    "train:036",
+    "train:038",
+    "train:041",
+    "train:042",
+    "train:047",
+    "train:051",
+    "train:053",
+    "train:061",
+    "train:066",
+    "train:072",
+    "train:076",
+    "train:081",
+    "train:094",
+    "train:105",
+    "train:107"
+  ],
+  "protocol": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\BCSP-SBC_阶段隔离分区带域覆盖监督_正式实验计划_2026-11-28_v2.md",
+    "bytes": 61115,
+    "sha256": "1ef1cfc23a49d5ef2438af0c3d1814826c6d6c16cbe5f782dde90d8bdd36fd02"
+  },
+  "case_index": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\scq_prime_foldC_training_preparation_20261122_v1\\BFS_C_cpu_scoring_preparation_v1\\BFS_C_score_case_index_v1.json",
+    "bytes": 112447,
+    "sha256": "f52d4d1f7ada21e9642e7836246d2b40ed498ec200e83838caa4cf1993b618d6"
+  },
+  "scorer": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p4_cpu_scoring_v1\\oasg_ba_d_score_v1.py",
+    "bytes": 15707,
+    "sha256": "c174aeac1ac58558b2cb00395e96a9d2b36d19d417a2dff5d40a7b18ff9625c6"
+  },
+  "metrics": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\blue_pair_eval_v1\\bcsp_eval_metrics_v1.py",
+    "bytes": 6784,
+    "sha256": "af938519125b25b6d22d862dd4967dabef3be6d97d38e60eb9995ee7e9ce9766"
+  },
+  "CPU_validation": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_cpu_scoring_nrhbs525_preparation_v1\\cpu_validation_v1\\CPU_validation_receipt_v1.json",
+    "bytes": 5930,
+    "sha256": "1166ecb0f36d77f132e83d4c3da37fb8eab4c18f67d23b1ff014277a04316d33"
+  },
+  "P3_review": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_cpu_scoring_nrhbs525_preparation_v1\\SBC_CPU_scoring_P3_review_v1.json",
+    "bytes": 5041,
+    "sha256": "77cddfc34f5eb547342d42b9ba0e609361cf91a1eb3d1d89c0ca7f643e739169"
+  },
+  "asset_preparation": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_cpu_scoring_nrhbs525_preparation_v1\\scoring_asset_preparation_receipt_v1.json",
+    "bytes": 1597,
+    "sha256": "dec6961779ac8c03b94e77a34752ad90f0c668161f7d793a23a8170a2cc8b71e"
+  },
+  "execution_policy": "Separately authorize this final full SHA256. Recheck exact interpreter, source/dependency/archive/audit/reference/point/historical bytes and fresh outputs. Run once on local CPU, fail closed, no automatic retry. No model forwards, scoring selection, gate decision or follow-on experiment."
+}

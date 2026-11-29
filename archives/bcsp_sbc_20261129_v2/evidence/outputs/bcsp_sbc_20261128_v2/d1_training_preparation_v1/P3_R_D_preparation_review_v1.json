@@ -1,0 +1,66 @@
+{
+  "status": "R_D_TRAINING_ENTRY_CPU_AND_SHARED_CONTRACT_REVIEW_PASS",
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\CPU_validation_v2\\receipt_v1.json",
+    "bytes": 4871,
+    "sha256": "d02f61884cf697dfb41d200a96e247b341578dd3a88f4fd1c7fad7a833d0045b"
+  },
+  "worker": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_D1_FC780_20261128_v1/sbc_R_D_training_entry_v1.py",
+    "bytes": 10036,
+    "sha256": "979c853ac4ffed1722d48cd27010816419af0311e6040cb171f6fa9fef2acb4e"
+  },
+  "core": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_D1_FC780_20261128_v1/sbc_fc_training_core_v1.py",
+    "bytes": 6103,
+    "sha256": "3415330b156fb329ebcb356b84d15ade233ae3373c693b625871237b3dc120ed"
+  },
+  "adapter": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_D1_FC780_20261128_v1/bcsp_sbc_train_adapter_v1.py",
+    "bytes": 3260,
+    "sha256": "285e006e6d5c64aeec406da16345e7563934efd5580cb0f06478af1d7202e89f"
+  },
+  "shared_contract": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\D1_shared_contract_v1.json",
+    "bytes": 3109,
+    "sha256": "229b31cea649fb3229088459cb6615d7d7ca6ba306d2a8d2d7b20b84835fc2eb"
+  },
+  "current_readiness": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\server_readonly_mt93wz_v2\\readiness_receipt_v1.json",
+    "bytes": 3218,
+    "sha256": "4e2a46bbbf555178e9a41705d260bc43d15f7ba01f6b385061cec030eff6380c"
+  },
+  "checks": {
+    "actual_FC_442976_only": true,
+    "common_donor_and_exact_starting_RNG_fingerprint_bound": true,
+    "fresh_one_group_AdamW": true,
+    "constant_lr780": true,
+    "fixed20x315_order_and_780_batch_contents_verified": true,
+    "exact6240_exposures60_drops": true,
+    "all315_training_cache_point_label_identities_verified": true,
+    "all1025_reused_files_fresh_hash_match": true,
+    "no_native_model_forward_in_training": true,
+    "R_has_no_auxiliary_or_monitor_autograd": true,
+    "shared_H_B_S_monitor_paths_CPU_verified": true,
+    "no_development_checkpoint_selection": true,
+    "final_step780_only": true,
+    "old_P1_authorization_not_valid_for_training": true,
+    "finite_grad_clip_and_no781st_update_verified": true,
+    "partial_update_failure_counts_and_state_evidence_CPU_verified": true,
+    "four_arm_storage_and_deadline_guard_CPU_verified": true,
+    "whole_matrix_not_pruned_by_intermediate_results": true,
+    "new_targets_absent": true
+  },
+  "disclosures": [
+    "CPU tests use actual frozen FC and real AdamW on artificial tensors; no full model, real checkpoint or GPU training was run.",
+    "Native constructor, FC CUDA graph, loss and gradients inherit admitted P1 sources and device; actual CUDA optimizer initialization and updates will be checked at separately authorized training startup/steps.",
+    "Fixed order was generated once with CPU torch2.5.1+cu118 and is transported as frozen indices; runtime torch2.4.1 must not regenerate it.",
+    "Readiness is a snapshot, not a GPU reservation. Full matrix budget/window must remain feasible before execution.",
+    "Initial readiness probe stopped locally at the2048-byte command guard; v2 removed unused embedded metadata without relaxing predicates; no extra model run.",
+    "The worker was then supplemented with explicit whole-matrix storage/deadline enforcement; CPUv2 binds those final worker bytes; frozen scientific settings and server asset targets unchanged."
+  ],
+  "server_writes": 0,
+  "real_training_updates": 0,
+  "CUDA_calls": 0,
+  "training_authorized": false
+}

@@ -1,0 +1,52 @@
+{
+  "status": "B_C_LOCAL_P3_PASS_PENDING_FRESH_SERVER_READINESS",
+  "review_type": "Bounded local source/CPU/evidence review, not independent external review",
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_b_c_preparation_v1\\CPU_validation_v1\\receipt_v1.json",
+    "bytes": 3429,
+    "sha256": "e1a1c23789d635cd4cb3b4471d31c851a7a2bbc578a376229012c868b012dc62"
+  },
+  "worker": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_b_c_preparation_v1\\sbc_B_C_training_entry_v1.py",
+    "bytes": 13483,
+    "sha256": "619f07a441b9cba26c58e14197c910c4110698db2d33b8a78616b054f3dc0963"
+  },
+  "R_credential": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_b_c_preparation_v1\\R_C_pairing_freeze_credential_v1.json",
+    "bytes": 2877,
+    "sha256": "9013dfb93dd08d9f429a1fb5ff1c36f2a947daa02b7b214eb6d09e22705148ce"
+  },
+  "H_credential": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_b_c_preparation_v1\\H_C_pairing_freeze_credential_v1.json",
+    "bytes": 2873,
+    "sha256": "7703420266fc5320545c7c220e16a0df4c57e722a1b8fd715ecdf0107118a802"
+  },
+  "checks": [
+    "Restart exact common C mother; neither trained R nor H checkpoint may initialize B.",
+    "C fold,seed and780 per-batch content keys validated; shared initial/order/lambda/core/adapter/loss bytes unchanged.",
+    "Actual315 cached H/Q/GT and frozen positive physical scales loaded and hashed on CPU; real data are not forwarded.",
+    "Fixed or reversed batch retains case/GT/scale alignment;duplicateIDs and wrong/nonfinite/nonpositive scales rejected.",
+    "Global 1-3mm smoothstep includes saturated rows in denominator;boundary and interior gradients verified.",
+    "7 CPU tests use artificial FC optimizer/gradient updates; actual B_C CUDA training is not performed.",
+    "780 FC/loss/backward/optimizer calls plus10 monitoring autograd calls;6240 exposures,60drops;no full model forward.",
+    "C checkpoint metadata and final fold checked; monitor joined before completion; lambda_band unchanged."
+  ],
+  "coefficient_band": 0.00398726344172444,
+  "counts": {
+    "full_forward": 0,
+    "FC_forward": 780,
+    "loss": 780,
+    "backward": 780,
+    "optimizer_step": 780,
+    "autograd_grad": 10,
+    "exposures": 6240,
+    "dropped_positions": 60
+  },
+  "limitations": [
+    "CPU optimizer tests do not establish CUDA scientific effect.",
+    "Fresh same-GPU,1035 reused assets,paired evidence,resources and target checks pending.",
+    "Historical donor/D-P1 device differs; existing cross-device disclosure retained."
+  ],
+  "server_writes": 0,
+  "training_authorized": false
+}

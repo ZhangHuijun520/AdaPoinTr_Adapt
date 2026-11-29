@@ -1,0 +1,59 @@
+{
+  "status": "S_C_LOCAL_P3_PASS_PENDING_FRESH_SERVER_READINESS",
+  "review_type": "Bounded local source/CPU/evidence review, not external peer review",
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_s_c_preparation_v1\\CPU_validation_v1\\receipt_v1.json",
+    "bytes": 3534,
+    "sha256": "3a6ae7de8ca18a49044c40eac20a181a05487611c136f73fd900145e9290eb0e"
+  },
+  "worker": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_s_c_preparation_v1\\sbc_S_C_training_entry_v1.py",
+    "bytes": 14030,
+    "sha256": "4c8cf129ebc30dbc5bd8ad590cb3deeddc2dc4990cd29e9d238bb1b49e80df2f"
+  },
+  "pairing_credentials": {
+    "R": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_s_c_preparation_v1\\R_C_pairing_freeze_credential_v1.json",
+      "bytes": 2877,
+      "sha256": "9013dfb93dd08d9f429a1fb5ff1c36f2a947daa02b7b214eb6d09e22705148ce"
+    },
+    "H": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_s_c_preparation_v1\\H_C_pairing_freeze_credential_v1.json",
+      "bytes": 2873,
+      "sha256": "7703420266fc5320545c7c220e16a0df4c57e722a1b8fd715ecdf0107118a802"
+    },
+    "B": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_s_c_preparation_v1\\B_C_pairing_freeze_credential_v1.json",
+      "bytes": 2877,
+      "sha256": "3ce49206802ae34c5882442d5ea5e754aeca1e7ab2c2977c9d2fc8f03cfbaea1"
+    }
+  },
+  "checks": [
+    "Restart common C mother, never trained R/H/B weights; shared FC initial/RNG/order/optimizer unchanged.",
+    "C fold/seed and780 per-batch content identities checked; altered fold or batch keys rejected.",
+    "Actual315 cached H/Q/GT/EJ-label/scales loaded and hashed locally; no real-data forward.",
+    "Batch order preserves GT,label,scale and region records; invalid/duplicate IDs or altered labels/scales rejected.",
+    "Frozen1-3mm smoothstep uses equal E/J regional means and includes saturated rows; unequal-region fixture distinguishes S from global B.",
+    "Original lambda_band0.00398726344172444 and780-step FC-only contract unchanged; no calibration or loss-based tuning.",
+    "7 CPU tests use artificial FC/AdamW updates,monitor gradients and partial-failure evidence;not actual S_C CUDA training.",
+    "Strict C donor metadata,final fold=C and monitor-before-completion ordering retained."
+  ],
+  "coefficient_band": 0.00398726344172444,
+  "counts": {
+    "full_forward": 0,
+    "FC_forward": 780,
+    "loss": 780,
+    "backward": 780,
+    "optimizer_step": 780,
+    "autograd_grad": 10,
+    "exposures": 6240,
+    "dropped_positions": 60
+  },
+  "limitations": [
+    "CPU optimizer tests do not prove CUDA efficacy.",
+    "Fresh same-GPU,1045 assets,R/H/B pairing,resource and target validation pending.",
+    "Original donor/D CUDA device continuity is not retroactively met; existing disclosure retained."
+  ],
+  "training_authorized": false,
+  "server_writes": 0
+}

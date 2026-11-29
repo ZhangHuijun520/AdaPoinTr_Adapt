@@ -1,0 +1,87 @@
+{
+  "status": "C1_CACHE315_TARGETED_CPU_CONTRACT_PASS_NOT_CUDA_OR_SUPPORT_PASS",
+  "passed": 6,
+  "checks": [
+    {
+      "check": "C01_C_seed_order315_and15_replay_budget",
+      "status": "PASS",
+      "detail": {
+        "full315": true,
+        "exact15_replays": true,
+        "D_seed_and_wrong_fold_rejected": true
+      }
+    },
+    {
+      "check": "C02_original_support_TV_source_type_gates",
+      "status": "PASS",
+      "detail": "Original joint/source/type intersection gates preserved"
+    },
+    {
+      "check": "C03_exact_separate_hash_authorization",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C04_actual_FC_H_Q_P0_consumer_and_replay",
+      "status": "PASS",
+      "detail": {
+        "real_frozen_FC_class": true,
+        "artificial_prefix": true,
+        "FC_calls_no_replay": 1,
+        "FC_calls_replay": 2
+      }
+    },
+    {
+      "check": "C05_actual_C315_worker_loop_seed_identity_cache_counts",
+      "status": "PASS",
+      "detail": {
+        "artificial_full_dispatches": 315,
+        "artificial_extra_FC_replays": 15,
+        "real_model_forwards": 0,
+        "model_checkpoint_calls_stubbed": true
+      }
+    },
+    {
+      "check": "C06_exact_training_payload_guard_and_no_update_calls",
+      "status": "PASS",
+      "detail": true
+    }
+  ],
+  "sources": {
+    "constructor": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\sbc_C_constructor_adapter_v1.py",
+      "bytes": 2770,
+      "sha256": "c4b7f4bc9d9602a7633f70293d86b44984e95609a52997a8609d2795adebdff3"
+    },
+    "entry": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\sbc_C_cache315_entry_v1.py",
+      "bytes": 12790,
+      "sha256": "7beecba01d10969eba9853597a379654f60e63570d6a9da4f6bddbc65aba25a9"
+    },
+    "capture": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0c_remaining300_preparation_v1\\bcsp_sbc_fc_capture_v3.py",
+      "bytes": 8007,
+      "sha256": "5afd7d5775ca66349e1756abcb17405359c6f7364a1327820c0f953a0231474b"
+    },
+    "support_stats": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0b_pilot15_preparation_v1\\sbc_pilot_support_v1.py",
+      "bytes": 3102,
+      "sha256": "ce0db7b1bc2e3d6b4a9b8b59c714523df39514f7b771f3eab6c8007caa90d13b"
+    }
+  },
+  "test": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_materialization_preparation_v1\\verify_C_cache315_cpu_v1.py",
+    "bytes": 11043,
+    "sha256": "0af03827edcd15777c74608d4f293841136fb558b38ae16bc2ff46ba278be379"
+  },
+  "real_model_forward_calls": 0,
+  "real_checkpoints_loaded": 0,
+  "CUDA_initialized": false,
+  "training_steps": 0,
+  "server_operations": 0,
+  "limitations": [
+    "Complete315 dispatch uses fake load/model and artificial arrays; does not establish real CUDA compatibility, support/TV or scientific efficacy",
+    "Actual frozen FC reconstruction/capture validated using artificial prefix only",
+    "C315 label independent replay is a separate evidence chain; no labels inferred from predictions"
+  ]
+}

@@ -1,0 +1,69 @@
+"""Authorized installation only; payload modules are never imported."""
+from pathlib import Path,PurePosixPath
+import argparse,ast,base64,hashlib,json,subprocess,time,zlib
+D=Path(__file__).resolve().parent;T=D/'transport_vtsubp_v1';R=D/'installation_short_calls_v2';A=D/'installation_attempt_v2'
+H='8e226e23583bfbe7272cd4a8676de9efccea0717e5154b968dc9ffecf5e3ad4a'
+MH='cb62c8f2c70a1d0d9e0446ddd95050635df3ec0fe1f6302a870ae0a52c887d9c'
+sha=lambda b:hashlib.sha256(b).hexdigest()
+def load(p):return json.loads(Path(p).read_bytes())
+def save(p,v):
+ with p.open('x',encoding='utf-8') as f:json.dump(v,f,indent=2)
+def checks():
+ mp=T/'SBC_S_C_FC780_vtsubp_install_mapping_v1.json';assert sha(mp.read_bytes())==MH;m=load(mp)
+ for x in load(T/'local_artifact_sha256_index_v1.json')['files']:
+  b=Path(x['path']).read_bytes();assert len(b)==x['bytes'] and sha(b)==x['sha256']
+ qp=D/'SBC_S_C_FC780_execution_request_vtsubp_v1.json';raw=qp.read_bytes();assert sha(raw)==H==m['request_sha256'];q=json.loads(raw)
+ assert m['identity']==q['identity'] and m['resources']==q['resources'] and m['reused_assets']==q['reused_assets'] and len(m['reused_assets'])==1045
+ assert m['directories_to_create']==[q['install_root']] and m['output_must_be_absent']==q['output'] and m['runtime_controls_must_be_absent']==q['control_paths'][1:]
+ fs=[q['bindings'][k] for k in ('worker','R_credential','H_credential','B_credential')]+[dict(path=q['control_paths'][0],bytes=len(raw),sha256=H)]
+ expected=[dict(member=PurePosixPath(x['path']).relative_to(q['install_root']).as_posix(),target=x['path'],bytes=x['bytes'],sha256=x['sha256']) for x in fs]
+ assert expected==m['files'] and len(fs)==5 and not m['execution_authorized']
+ return m
+def render(m):
+ prior=D.parent/'native_nrhbs525_preparation_v1/identity_rebinding_vtsubp_v1';old=load(prior/'transport_vtsubp_v2/SBC_NRHBS_D_native525_vtsubp_install_mapping_v2.json')
+ def convert(name):
+  s=(prior/'installation_short_calls_v1'/name).read_text(encoding='utf-8')
+  pairs=[(old['upload']['path'],m['upload']['path']),('=='+str(old['upload']['bytes']),'=='+str(m['upload']['bytes'])),(old['upload']['sha256'],m['upload']['sha256']),(old['request_sha256'],H),('SBC_NRHBS_D_native525_execution_request_vtsubp_v2.json','SBC_S_C_FC780_execution_request_vtsubp_v1.json')]
+  for suffix in ('.sha256','.size'):pairs.append((sha((prior/'transport_vtsubp_v2'/(PurePosixPath(old['upload']['path']).name+suffix)).read_bytes()),sha((T/(PurePosixPath(m['upload']['path']).name+suffix)).read_bytes())))
+  for a,b in pairs:assert a in s,a;s=s.replace(a,b)
+  s=s.replace("('worker','scope','matrix')","('worker','R_credential','H_credential','B_credential')")
+  return s
+ a=convert('A_reused168_readonly.py').replace('==168','==1045').replace('all168_assets_verified','all1045_assets_verified')
+ b=a[:a.index("assert len(q['reused_assets'])")]+"import time\nfrom datetime import datetime\ng=q['shared_matrix']['group_budget'];v=os.statvfs(root.parent);free=v.f_bavail*v.f_frsize\nassert free>=g['resource_budget']['conservative_total_remaining_storage_bytes']\nassert time.time()+g['time_budget']['total_remaining_phase_seconds']<=datetime.fromisoformat(g['time_budget']['hard_deadline_UTC']).timestamp()\nprint(json.dumps(dict(matrix_time_storage_pass=True)))\n"
+ c=convert('C_targets_resources_readonly.py').replace('+228421','+'+str(sum(x['bytes'] for x in m['files'])))
+ d=convert('D_exclusive_install_once.py').replace('len(data)<4','len(data)<5').replace('len(data)==4','len(data)==5').replace('len(files)==4','len(files)==5')
+ d=d.replace('json.dumps([4,1,','json.dumps([5,1,')
+ # Preserve the original hardening while compacting whitespace for the 2048-byte transport limit.
+ phases=[]
+ for name,s in [('A_reused1045_readonly',a),('B_group_budget_readonly',b),('C_targets_resources_readonly',c),('D_exclusive_install_once',d)]:
+  ast.parse(s);blob=base64.b64encode(zlib.compress(s.encode(),9)).decode();cmd=m['identity']['python_realpath']+' -I -S -B -c "exec(__import__(\'zlib\').decompress(__import__(\'base64\').b64decode(\''+blob+'\')))"'
+  assert len(cmd.encode())<=2048,(name,len(cmd.encode()))
+  phases.append(dict(phase=name,source=s,source_sha256=sha(s.encode()),command=cmd,command_bytes=len(cmd.encode())))
+ return phases
+def main():
+ p=argparse.ArgumentParser();p.add_argument('--execute-once',action='store_true');args=p.parse_args();m=checks();phases=render(m)
+ if not args.execute_once:
+  R.mkdir(exist_ok=False)
+  for x in phases:
+   with (R/(x['phase']+'.py')).open('x',encoding='utf-8') as f:f.write(x['source'])
+  save(R/'rendered_calls_v1.json',phases);save(R/'static_review_v1.json',dict(status='STATIC_PASS_NO_REMOTE_CALLS',mapping_sha256=MH,request_sha256=H,files=5,directories=1,command_bytes=[x['command_bytes'] for x in phases]));print('STATIC_PASS', [x['command_bytes'] for x in phases]);return
+ assert load(R/'rendered_calls_v1.json')==phases
+ A.mkdir(exist_ok=False);save(A/'user_installation_authorization_v1.json',dict(user_message='按冻结映射不覆盖安装5个文件、创建1个目录；训练执行仍另行授权',mapping_sha256=MH,request_sha256=H,installation_only=True,execution_authorized=False))
+ start=time.monotonic();last=None;x=None
+ try:
+  for j,x in enumerate(phases):
+   checks();assert time.monotonic()-start<=60
+   if j==3:assert last is not None and time.monotonic()-last<=10
+   save(A/(x['phase']+'_dispatch.json'),dict(source_sha256=x['source_sha256'],command_bytes=x['command_bytes']))
+   proc=subprocess.run(['wsl.exe','-d','Ubuntu-20.04','--exec','/home/zhj/.local/bin/hpc5000','exec','--timeout','25','--',x['command']],capture_output=True,timeout=35)
+   v=dict(returncode=proc.returncode,stdout=proc.stdout.decode('utf-8','replace'),stderr=proc.stderr.decode('utf-8','replace'));save(A/(x['phase']+'_return.json'),v);assert proc.returncode==0,(x['phase'],v)
+   got=json.loads(v['stdout'])
+   if j==0:assert got==dict(stage='all1045_assets_verified')
+   elif j==1:assert got==dict(matrix_time_storage_pass=True)
+   elif j==2:assert len(got)==4 and got[0]<=256 and got[1]>=20480 and got[2]>=4294967296 and got[3]<=8589934592;last=time.monotonic()
+   else:assert got==[5,1,H]
+  v=dict(status='S_C_FC780_NO_OVERWRITE_INSTALLATION_COMPLETE',mapping_sha256=MH,request_sha256=H,files=5,directories=1,reused_assets_freshly_verified=1045,immediate_readback_hashes_pass=True,model_imports=0,forward_calls=0,execution_authorized=False,formal_post_installation_audit=False)
+  save(A/'installation_receipt_v1.json',v);print(json.dumps(v))
+ except BaseException as e:
+  save(A/'failure_receipt_v1.json',dict(status='INSTALLATION_FAILED_STOP_NO_RETRY',phase=None if x is None else x['phase'],error=repr(e),automatic_retry=False));raise
+if __name__=='__main__':main()

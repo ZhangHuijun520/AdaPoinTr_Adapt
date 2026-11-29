@@ -1,0 +1,157 @@
+{
+  "schema": "bcsp-sbc-p1-calibration-preparation-scope-v1",
+  "status": "NOT_EXECUTABLE_AWAITING_DEDICATED_ENTRY_CPU_VALIDATION_AND_CURRENT_DEVICE_BINDING",
+  "execution_authorized": false,
+  "training_authorized": false,
+  "fixed_batches": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\P1_fixed40_batches_v1.json",
+    "bytes": 83191,
+    "sha256": "6b6eeb2e684e1080bbaf5ec25be74eae0571401d4b7fbfc35f33ac654f6a71cb"
+  },
+  "remaining_ledger": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\P1_remaining_call_ledger_v1.json",
+    "bytes": 23335,
+    "sha256": "04177af46ea357aa23c3ea7eac56d6f060f472468c0658e88a9a74f43df6292b"
+  },
+  "full315_freeze_audit": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0c_remaining300_preparation_v1\\post_collection_freeze_audit_v1\\formal_post_collection_freeze_receipt_v1.json",
+    "bytes": 3683,
+    "sha256": "dc881b5377ea5290595f959c81a034bde878363aa6863c88b9379ce37babaff8"
+  },
+  "previous_complete_request_sha256": "ca4191b6b92910377b489bcc86f117fa7c5d8a972e8af1ce7c0e9ef46fac0ff7",
+  "mother": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/ckpt-last.pth",
+    "bytes": 478859115,
+    "sha256": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048"
+  },
+  "construction": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v2/sbc_constructor_adapter_v1.py",
+    "bytes": 2718,
+    "sha256": "caa4acbecb1ced54289b32fe3a28ce9b5d36157941739593124b1007da044594"
+  },
+  "native_loader": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/oasg_sf_native_v2.py",
+    "bytes": 21010,
+    "sha256": "0d1f30ac43fb6b5002429100bafd54e117156f9a40989e153aaf3da4c7c9a3d5"
+  },
+  "loss_contract": {
+    "loss": "L0=CD_L1(Q,G)+CD_L1(P,G); retain frozen-Q constant numerically and in calibration denominator",
+    "loss_abs_max": 1e-06,
+    "gradient_max_abs": 1e-06,
+    "gradient_relative_L2_max": 0.0001,
+    "repeat_noise_cannot_expand_bounds": true,
+    "CPU_phi_abs_max": 1e-10,
+    "CPU_finite_difference_grad_max": 1e-05,
+    "Q_priority": "byte equality; if repeat nondeterminism observed, apply pre-frozen numeric geometry contract and report decisions",
+    "cache_native_max_abs": "<=max(1e-6 normalized,2*native_repeat_error), with1e-5 hard upper bound",
+    "no_sqrt_epsilon_or_backend_change": true,
+    "no_FP64_substitution_for_frozen_FP32_training_path": true
+  },
+  "calibration": {
+    "loss_core": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_isolated_cpu_v1\\bcsp_sbc_loss_v1.py",
+      "bytes": 8447,
+      "sha256": "31260f15cfa03e1936c6b2ae4135d0ac88a5d30dd64fa8bb8d265f97386d662e"
+    },
+    "H": "mean_b[(TopCeil10percent_E(d)+TopCeil10percent_J(d))/2]",
+    "B": "mean_b mean_all_G smoothstep_1_to3mm(s_D*d)",
+    "S": "mean_b[(mean_E_phi+mean_J_phi)/2]",
+    "lambda_H": "min(0.10,0.20/max(W/L0),0.25/max(norm(grad_FC W)/norm(grad_FC L0)))",
+    "lambda_band": "min(0.10,0.20/max over U,V of A/L0,0.25/max over U,V of norm(grad_FC A)/norm(grad_FC L0))",
+    "denominator_min_exclusive": 1e-12,
+    "max_weighted_loss_ratio": 0.2,
+    "max_weighted_FC_grad_ratio": 0.25,
+    "minimum_weighted_FC_grad_ratio": 0.02,
+    "minimum_effective_batches": 4,
+    "batches": 5,
+    "max_weighted_P_grad_ratio": 0.5,
+    "fixed_ratio_numerical_tolerance": 1e-06,
+    "zero_maximum_ratio_ceiling": "positive infinity; effectiveness gates still required",
+    "FC_and_P_gradients_in_same_call": true,
+    "grad_cosines_and_per_parameter_coverage_recorded": true,
+    "lambda_H_value": null,
+    "lambda_band_value": null,
+    "freeze_decimal_binary64_JSON_and_effective_FP32_values": true
+  },
+  "resource_and_timing": {
+    "resources_from_prior": {
+      "wall_seconds": 1800,
+      "monitor_interval_seconds": 2,
+      "smi_timeout_seconds": 8,
+      "rss_bytes": 8589934592,
+      "minimum_disk_bytes": 4294967296,
+      "output_bytes": 2147483648,
+      "torch_peak_bytes": 21474836480,
+      "device_used_MiB": 22000,
+      "idle_used_MiB": 256,
+      "minimum_start_free_MiB": 20480
+    },
+    "training_batch_size": 8,
+    "AMP": false,
+    "TF32": false,
+    "trainable_only": "decode_head,442976 parameters",
+    "whole_eval": true,
+    "frozen_upstream_buffers": true,
+    "timed_arms": [
+      "R",
+      "H",
+      "B",
+      "S"
+    ],
+    "warmups_per_arm": 2,
+    "measured_per_arm": 5,
+    "timing_batch": [
+      "train__000__bilateral",
+      "train__017__frontoorbital",
+      "train__028__parietotemporal",
+      "train__042__random_1",
+      "train__057__random_2",
+      "train__001__bilateral",
+      "train__018__frontoorbital",
+      "train__031__parietotemporal"
+    ],
+    "forward_loss_backward_only": true,
+    "optimizer_steps": 0,
+    "P50_ratio_max_vs_R": 1.25,
+    "peak_extra_bytes_vs_R_max": 536870912,
+    "absolute_torch_peak_bytes_max": 21474836480,
+    "minimum_free_reserve_bytes": 1073741824,
+    "numeric_peak_and_resource_logging_required": true,
+    "deployment_inference_timing_not_part_of_P1": true
+  },
+  "historical_identity_for_revalidation_only": {
+    "hostname": "shu-common-25721452-notebook-mt93wz-0",
+    "uid": 1000,
+    "gpu_uuid": "GPU-34a1b996-2bd7-88e6-9dca-164b718caea6",
+    "gpu_name": "NVIDIA GeForce RTX 4090 D",
+    "driver_version": "570.190",
+    "total_MiB": "24564",
+    "python_realpath": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+    "python_version": "3.10.20",
+    "torch_version": "2.4.1+cu118",
+    "numpy_version": "2.2.6",
+    "timm_version": "1.0.27",
+    "torch_cuda_version": "11.8"
+  },
+  "worker": null,
+  "launcher": null,
+  "final_request_sha256": null,
+  "holds": [
+    "Dedicated P1 graph/numeric/calibration/timing entry has not been implemented or verified.",
+    "Actual source/read bindings and current device/targets must be verified after implementation.",
+    "Three additional numeric autograd calls explicitly disclosed; final executable ledger must bind exactly23, not silently assume20.",
+    "No lambda, gradient or GPU-resource pass inferred from P0 support."
+  ],
+  "boundary": {
+    "GPU_execution": false,
+    "training": false,
+    "development": false,
+    "BNCal": false,
+    "retry": false,
+    "resume": false,
+    "parameter_updates": false,
+    "band_or_lambda_formula_search": false,
+    "case_reselection": false
+  },
+  "future_output_rule": "Use new isolated P1 install/control/output paths; preserve all P0 and failure evidence."
+}

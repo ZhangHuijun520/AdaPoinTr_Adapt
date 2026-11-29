@@ -1,0 +1,192 @@
+{
+  "status": "SBC_SCORE525_TARGETED_CPU_VALIDATION_PASS",
+  "passed": 27,
+  "checks": [
+    {
+      "check": "C01_exact_five_arm_authorization",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "C02_526_or_extra_historical_row_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C03_wrong_arm_order_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C04_wrong_bootstrap_seed_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C05_wrong_comparison_or_tolerance_rejected",
+      "status": "PASS",
+      "detail": [
+        true,
+        true
+      ]
+    },
+    {
+      "check": "C06_missing_explicit_hash_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C07_real_archive_all_hashes_and_105_five_arm_pairs",
+      "status": "PASS",
+      "detail": {
+        "members": 530,
+        "paired_cases": 105,
+        "real_distance_scores": 0
+      }
+    },
+    {
+      "check": "C08_wrong_weight_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C09_coordinate_contract_drift_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C10_wrong_case_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C11_actual_FC_input_mismatch_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C12_all525_saved_payloads_shapes_dtypes_indices",
+      "status": "PASS",
+      "detail": {
+        "decoded": 525,
+        "distance_calls": 0
+      }
+    },
+    {
+      "check": "C13_NaN_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C14_parent_index_mismatch_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C15_S_delta_coarse_mismatch_rejected",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C16_historical_A_audits_weight_and_reference_binding",
+      "status": "PASS",
+      "detail": {
+        "real_historical_payloads_decoded": 105,
+        "real_distance_scores": 0,
+        "coordinate_comparisons": 0
+      }
+    },
+    {
+      "check": "C17_original_score_prediction_exact_equivalence",
+      "status": "PASS",
+      "detail": "Original score_prediction byte-unchanged; original result values exactly equal on artificial geometry"
+    },
+    {
+      "check": "C18_area_thresholds_zero_distance_and_ties",
+      "status": "PASS",
+      "detail": "Area-weighted <=1/2/3 thresholds, zero/duplicate nearest neighbors; no parameter fitting"
+    },
+    {
+      "check": "C19_historical_coordinate_and_row_order_gate",
+      "status": "PASS",
+      "detail": "Fixed 1e-6 normalized bound, no best alignment or row permutation"
+    },
+    {
+      "check": "C20_metric_pp_units_and_severe_identity",
+      "status": "PASS",
+      "detail": "1e-4 pp translates to 1e-6 fraction; severe flip always rejected"
+    },
+    {
+      "check": "C21_shared_PCG64_source_bootstrap",
+      "status": "PASS",
+      "detail": "072f835c960d7bab4f6a1645399ae31dfd2af543806609fa959c8308dd4fdee0"
+    },
+    {
+      "check": "C22_all_seven_comparison_signs_pp_CI_and_LOO",
+      "status": "PASS",
+      "detail": "Seven left-minus-right comparisons, pp, CIs, source LOO and strict improvement signs"
+    },
+    {
+      "check": "C23_source_ties_not_improvements",
+      "status": "PASS",
+      "detail": "Ties not counted as improvements; 21 sources, not 105 independent patients"
+    },
+    {
+      "check": "C24_resource_budget_fail_closed",
+      "status": "PASS",
+      "detail": true
+    },
+    {
+      "check": "C25_actual525_loop_105_replays_seven_summaries",
+      "status": "PASS",
+      "detail": {
+        "artificial_model_rows": 525,
+        "artificial_historical_replays": 105,
+        "total_sentinel_calls": 630,
+        "real_distance_scores": 0
+      }
+    },
+    {
+      "check": "C26_actual_main_authorization_and_no_overwrite",
+      "status": "PASS",
+      "detail": {
+        "actual_main_called": true,
+        "failure_fixture": false,
+        "no_retry": true
+      }
+    },
+    {
+      "check": "C27_actual_main_failure_evidence_single_attempt",
+      "status": "PASS",
+      "detail": {
+        "actual_main_called": true,
+        "failure_fixture": true,
+        "no_retry": true
+      }
+    }
+  ],
+  "entry": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_cpu_scoring_nrhbs525_preparation_v1\\sbc_C_score525_v1.py",
+    "bytes": 16136,
+    "sha256": "0da1419c49abd1c09e7dc3953b6fb2dbbafcb71917bc7b8b8cbf770d7198de4f"
+  },
+  "test": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_cpu_scoring_nrhbs525_preparation_v1\\verify_C_score525_CPU_v1.py",
+    "bytes": 13887,
+    "sha256": "45674fa5a8f7b838300255a9c7d33c1c35407335b4939a5e4690de91172affc5"
+  },
+  "real_archive_payloads_validated": 525,
+  "real_historical_payloads_validated": 105,
+  "real_prediction_distance_scores": 0,
+  "real_historical_distance_scores": 0,
+  "synthetic_full_loop_model_rows": 525,
+  "synthetic_full_loop_history_rows": 105,
+  "torch_imported": false,
+  "server_operations": 0,
+  "limitations": [
+    "Original geometry equivalence and numerical thresholds verified on artificial geometries only",
+    "Real saved arrays decoded and identities/archives verified; no distances to real GT or reference faces computed",
+    "Full loop uses explicit artificial files and scoring sentinel; no scientific efficacy conclusion",
+    "Cross-device deviation remains; historical N numerical/metric identity will be checked only during separately authorized real scoring"
+  ]
+}

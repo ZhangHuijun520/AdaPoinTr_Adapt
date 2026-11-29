@@ -1,0 +1,813 @@
+{
+  "schema": "bcsp-sbc-p0b-pilot15-v1",
+  "status": "AWAITING_EXPLICIT_USER_AUTHORIZATION",
+  "execution_authorized": false,
+  "identity": {
+    "hostname": "shu-common-25721452-notebook-mt93wz-0",
+    "uid": 1000,
+    "gpu_uuid": "GPU-34a1b996-2bd7-88e6-9dca-164b718caea6",
+    "gpu_name": "NVIDIA GeForce RTX 4090 D",
+    "driver_version": "570.190",
+    "total_MiB": "24564",
+    "python_realpath": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+    "python_version": "3.10.20",
+    "torch_version": "2.4.1+cu118",
+    "numpy_version": "2.2.6",
+    "timm_version": "1.0.27",
+    "torch_cuda_version": "11.8"
+  },
+  "resources": {
+    "wall_seconds": 1800,
+    "monitor_interval_seconds": 2,
+    "smi_timeout_seconds": 8,
+    "rss_bytes": 8589934592,
+    "minimum_disk_bytes": 4294967296,
+    "output_bytes": 2147483648,
+    "torch_peak_bytes": 21474836480,
+    "device_used_MiB": 22000,
+    "idle_used_MiB": 256,
+    "minimum_start_free_MiB": 20480
+  },
+  "output": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_P0b_pilot15_mt93wz_v1",
+  "install_root": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1",
+  "control_paths": [
+    "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/SBC_P0b_pilot15_execution_request_mt93wz_v1.json",
+    "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/authorization_v1.json",
+    "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/runtime_v1.json"
+  ],
+  "bindings": {
+    "worker": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/sbc_pilot15_entry_v1.py",
+      "bytes": 7891,
+      "sha256": "05cdfc29a148db27985305808903717f9be36cdf06b27f52333b53d95f4bc8b4"
+    },
+    "stats": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/sbc_pilot_support_v1.py",
+      "bytes": 3102,
+      "sha256": "ce0db7b1bc2e3d6b4a9b8b59c714523df39514f7b771f3eab6c8007caa90d13b"
+    },
+    "fc": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/bcsp_sbc_fc_v2.py",
+      "bytes": 7870,
+      "sha256": "58bded1ad11a9ee224cfeb186d204a08674523aabfd498ffb6e19c2ba29528e4"
+    },
+    "native": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/oasg_sf_native_v2.py",
+      "bytes": 21010,
+      "sha256": "0d1f30ac43fb6b5002429100bafd54e117156f9a40989e153aaf3da4c7c9a3d5"
+    },
+    "prefix": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/rbss_prefix16_v1.py",
+      "bytes": 17030,
+      "sha256": "1541ed8b285a8088afc0dd9c0f9b40ca0245bf5fdca3ce4674bd2ad6b18469ad"
+    }
+  },
+  "parent": {
+    "schema": "bcsp-oasg-seed2-a-d-train-v1",
+    "status": "AWAITING_EXPLICIT_USER_AUTHORIZATION",
+    "execution_authorized": false,
+    "run": {
+      "variant": "A",
+      "fold": "D",
+      "seed": 2026112102
+    },
+    "counts": {
+      "batch": 8,
+      "cases": 315,
+      "sources": 63,
+      "epochs": 100,
+      "batches_per_epoch": 39,
+      "updates": 3900,
+      "exposures": 31200,
+      "drop_slots": 300
+    },
+    "boundary": {
+      "retry": false,
+      "resume": false,
+      "development": false,
+      "BNCal": false
+    },
+    "identity": {
+      "hostname": "shu-common-25721452-notebook-a7jkrj-0",
+      "uid": 1000,
+      "gpu_uuid": "GPU-3fea2502-c54e-30e1-ae67-8696c29238d2",
+      "gpu_name": "NVIDIA GeForce RTX 4090 D",
+      "driver_version": "570.190",
+      "total_MiB": "24564",
+      "python_realpath": "/opt/conda/envs/adapointr-mamba/bin/python3.10",
+      "python_version": "3.10.20",
+      "torch_version": "2.4.1+cu118",
+      "numpy_version": "2.2.6",
+      "timm_version": "1.0.27",
+      "torch_cuda_version": "11.8"
+    },
+    "project": "/home/jovyan/adapointr_work/PoinTr",
+    "model_root": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3",
+    "data_root": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1",
+    "output": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1",
+    "site_packages": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages",
+    "resources": {
+      "wall_seconds": 86400,
+      "monitor_interval_seconds": 2,
+      "smi_timeout_seconds": 8,
+      "rss_bytes": 8589934592,
+      "minimum_disk_bytes": 4294967296,
+      "output_bytes": 2147483648,
+      "torch_peak_bytes": 21474836480,
+      "device_used_MiB": 22528,
+      "idle_used_MiB": 256,
+      "minimum_start_free_MiB": 20480
+    },
+    "environment": {
+      "CUDA_VISIBLE_DEVICES": "GPU-3fea2502-c54e-30e1-ae67-8696c29238d2",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_CACHE_DISABLE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "MPLBACKEND": "Agg",
+      "TMPDIR": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/tmp",
+      "XDG_CACHE_HOME": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/cache",
+      "MPLCONFIGDIR": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/mplconfig",
+      "TRITON_CACHE_DIR": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/triton",
+      "HF_HOME": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/hf"
+    },
+    "dependencies": [
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/__init__.py",
+        "bytes": 264,
+        "sha256": "6d3fee6ff8e8ec4dcab0f7af6c7890ff81f3d9319707865f5a651239aee9ae0a"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/modules/mamba_simple.py",
+        "bytes": 11710,
+        "sha256": "a17e4c51b582dc0d4d690a649eba521cd0c1ee3dc8f0473a0967cdc9ec0874e3"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py",
+        "bytes": 20025,
+        "sha256": "543edd077f11c80cccd5c5e2f926420d9105fd238d9e8960e53660cfa234dce8"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d/__init__.py",
+        "bytes": 118,
+        "sha256": "af95401837aff56ae3749c2237eaff7df8c6a4328d7c5cc6a6731287ac27152c"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d/causal_conv1d_interface.py",
+        "bytes": 8850,
+        "sha256": "221f41aa963a8f84683d9c6b2b4bf448692feb963fefcd778fa1b4ed2688c859"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/mamba_ssm-2.3.1.dist-info/METADATA",
+        "bytes": 25449,
+        "sha256": "de580cd29b3bf2c8d81240fad9255978be1835884b82ab8e84f17f4ba720effd"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d-1.6.2.post1.dist-info/METADATA",
+        "bytes": 1625,
+        "sha256": "3b4a001f4ad6f856465746601e4b0dda9b2d088bd8e81b6376e4a707fcf4ca7b"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/selective_scan_cuda.cpython-310-x86_64-linux-gnu.so",
+        "bytes": 526135264,
+        "sha256": "5e6a5bfabe7628720631568ec364426e6066da9a9a0946302ebe9fb86f4aa58c"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d_cuda.cpython-310-x86_64-linux-gnu.so",
+        "bytes": 166702752,
+        "sha256": "6ac9c334498773ee337503094d7b5aae4b0f38fa3ba8a0dcd81cca707f48a79a"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/torch/version.py",
+        "bytes": 248,
+        "sha256": "b10649fd636e7404398d608b84a2cacc6645e3952f043b439d4c50c95a26a1b5"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/torch-2.4.1+cu118.dist-info/METADATA",
+        "bytes": 26707,
+        "sha256": "11606497a9792f0d040ad062064ee1c024dde8b10fc38bed361134d0b7ec429a"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/timm-1.0.27.dist-info/METADATA",
+        "bytes": 40196,
+        "sha256": "b6ecaedbcaea5d0d5e431983c3df8e05113a51a2dad062e51dab0500ac6f2bb4"
+      },
+      {
+        "path": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/numpy-2.2.6.dist-info/METADATA",
+        "bytes": 62026,
+        "sha256": "22d648f53848429464ca643b40d73b49a920d47876fc77c395d4dca4e834904a"
+      }
+    ],
+    "provider": [
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/__init__.py",
+        "exists": true,
+        "bytes": 123,
+        "sha256": "d8a0921aeb90349a0659799a22ccf00ccd31707b226426ff4118eeb65ae0ada2"
+      },
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/pointnet2_utils.py",
+        "exists": true,
+        "bytes": 9943,
+        "sha256": "ec597d77b1215fbc87bdb452b8ce04b85eb0b816d5e39e7696fc792a2f61ea5b"
+      },
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/_ext.cpython-310-x86_64-linux-gnu.so",
+        "exists": true,
+        "bytes": 301640,
+        "sha256": "e70d00108bacba4a905dc011f4b8c4868f06ec2d44d8e322148e2e452578fbb5"
+      },
+      {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/wheelhouse/pointnet2_ops-3.0.0-cp310-cp310-linux_x86_64.whl",
+        "exists": true,
+        "bytes": 123291,
+        "sha256": "530496a0d1d5dea6151a466b7c0874632322223308a7016910fb1bfbaaaab1e5"
+      }
+    ],
+    "implementation": {
+      "encoder": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_mamba_encoder_v1.py",
+        "bytes": 3546,
+        "sha256": "5c5d32ccaead239ca4db542a8041f0f81ac1596e8f5c6519788a879642111bd8"
+      },
+      "factory": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_p1_model_factory_v1.py",
+        "bytes": 4396,
+        "sha256": "59ce47093ce97c217dfe46d7075e460e798fe552adaeec54740c75d84ce405e4"
+      },
+      "lqi_decoder": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_decoder_v1.py",
+        "bytes": 6053,
+        "sha256": "92a52949ec037edd13bac7bfae7395bfafad84c5ffc204e1d178ea1f68507ea8"
+      },
+      "lqi_factory": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_factory_v1.py",
+        "bytes": 3864,
+        "sha256": "56d4cbe89660106f255a0d58e28c7cbaf38374c7788219d5a21779bd97aaf106"
+      },
+      "scq_residual": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_residual_v1.py",
+        "bytes": 3552,
+        "sha256": "2f3a86c5daf7ad00c01dc405b4a3b7011faae06f5766da3dcfe72d645b730404"
+      },
+      "scq_factory": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_factory_v1.py",
+        "bytes": 14176,
+        "sha256": "fe5f7229aa40ba2b7e599c2bea32982f6bb33cf5f1db115b222a581c1d4af1c5"
+      },
+      "prime_entry": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_entry_v1.py",
+        "bytes": 4570,
+        "sha256": "7489645de3adaaf3c6a7e03f9eb79177e0b22810358975ae5d9230f0f2afdefd"
+      },
+      "prime_seeded_parent": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_seeded_parent_v1.py",
+        "bytes": 4461,
+        "sha256": "69bfbf311e6b22e5e09ce45927ac784abfb184a0fd4e6054dff3820a69fa5250"
+      },
+      "preflight_helper": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/bcsp_artificial_gpu_preflight_v3.py",
+        "bytes": 32728,
+        "sha256": "7e645e4638624bb172567e39291da81edb6b762f0d5628844998d52e5f643291"
+      },
+      "oasg_head": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/bcsp_oasg_head_v1.py",
+        "bytes": 2508,
+        "sha256": "ee92fbca3ee04bfde3c2921526bef640ca6151354acfa64029beb84b6c7b5d93"
+      },
+      "oasg_entry": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_b_d_20261124_v1/bcsp_oasg_entry_seed2_v1.py",
+        "bytes": 9891,
+        "sha256": "ef64b942396ab7ba52b3cd7aa4ab41e2b0f77dceda3a6832cd086b4312f3c15f"
+      },
+      "contract": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/bcsp_training_contract_01dt08_v3.py",
+        "bytes": 16531,
+        "sha256": "08a9af361ef0279cfccf27f9d094020501bfcc9859692ca64322d8dd4c7fd499"
+      },
+      "training_runtime": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_foldC_training_20261122_v1/bcsp_scq_prime_runtime_v1.py",
+        "bytes": 11729,
+        "sha256": "09973e15bfebe820f39bed550b809e814a4b14c022b22863946ad25f3c5dd292"
+      }
+    },
+    "module_names": {
+      "encoder": "bcsp_mamba_encoder_v1",
+      "factory": "bcsp_p1_model_factory_v1",
+      "lqi_decoder": "bcsp_lqi_decoder_v1",
+      "lqi_factory": "bcsp_lqi_factory_v1",
+      "scq_residual": "bcsp_scq_residual_v1",
+      "scq_factory": "bcsp_scq_factory_v1",
+      "prime_entry": "bcsp_scq_prime_entry_v1",
+      "prime_seeded_parent": "bcsp_scq_prime_seeded_parent_v1",
+      "oasg_head": "bcsp_oasg_head_v1",
+      "oasg_entry": "bcsp_oasg_entry_seed2_v1",
+      "contract": "bcsp_training_contract_v1",
+      "training_runtime": "bcsp_training_runtime_v1"
+    },
+    "parent_scope": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/evidence/frozen_scope_v3.json",
+      "bytes": 23220,
+      "sha256": "c6edb9bfcf833d2abf98eb18749d03b49a490579d79475e4823750df6a8311e6"
+    },
+    "static_config": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_training_foldc_8192_seed0_v1/static_training_config_v1.json",
+      "bytes": 2024,
+      "sha256": "86dbbb7b216a932209abd446bdd28408ad5327433834336f2584b087c1b35647"
+    },
+    "fold": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/fold_binding.json",
+      "bytes": 35012,
+      "sha256": "cbd96c29002b959e6a05e0ccbf6d57e7a6134e4394f2013472c3944b1a641f90"
+    },
+    "point_manifest": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/manifest_8192.jsonl",
+      "bytes": 427975,
+      "sha256": "f94dbe21cb9e406db49a51f6578496db3228d783f15c07b28e3d8ae234a33758"
+    },
+    "order": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/shared_order_foldD_seed0_v1.json",
+      "bytes": 1248506,
+      "sha256": "4f68edd55912be0dccfb3d2a1cc72e499d3d499a36aa5f3788550145b3095720"
+    },
+    "p2_support": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/oasg_p2_worker_v1.py",
+      "bytes": 13035,
+      "sha256": "1622238a71861c842617733c9d5e1c47a1bb22b02491f0e0a48369997d651dfb"
+    },
+    "p2_receipt": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p3_b_d_20261124_v1/P2_formal_post_CUDA_freeze_receipt_v1.json",
+      "bytes": 4046,
+      "sha256": "3cda2082e6de2de2a3b6557211e4d3fd44bb11e663df98c528aa7c4e1142c79b"
+    },
+    "shared_initial_state_sha256": "44054d598cee5b192f87e17bfeee7ae2eae7afe9681f15d8eb50a6b6525f1ce8",
+    "worker": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/oasg_train_seed2_a_d_v1.py",
+      "bytes": 20936,
+      "sha256": "18941ad63040fcfa082e0db387699a64e09cb80c9f792e722df04f3f87ffffe3"
+    },
+    "launcher": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/launch_oasg_seed2_a_d_once_v1.sh",
+      "bytes": 1405,
+      "sha256": "da5231129fd640d7fc1e744003feaa74f21af96ffbe6456bfb2cb41f5510537a"
+    },
+    "controls": {
+      "request": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/OASG_seed2_A_D_training_execution_request_v1.json",
+      "authorization": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/authorization_v1.json",
+      "runtime": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/runtime_v1.json"
+    },
+    "evidence": {
+      "second_seed_protocol": {
+        "path": "outputs/bcsp_oasg_20261124_v1/OASG_第二种子验证协议_zh_v1.md",
+        "bytes": 8144,
+        "sha256": "1bdff41eb567e781b4c786bce84f92f047768e57305a1b881b162177c21df281"
+      },
+      "fresh_reverification_required": true,
+      "seed2_B_formal_freeze": {
+        "path": "outputs/bcsp_oasg_20261124_v1/seed2_training_v1/seed2_B_D_formal_post_training_freeze_receipt_v1.json",
+        "bytes": 7783,
+        "sha256": "ff02807e6935ccb37b60ba3e8078f41de67a9010a7a7093b9aec8114c07fd29a"
+      },
+      "local_cpu_P3": {
+        "path": "outputs/bcsp_oasg_20261124_v1/seed2_training_v1/seed2_A_D_local_P3_receipt_v1.json",
+        "bytes": 1562,
+        "sha256": "ecc1ced763b5e169ee633863daf7c397319a12d530fe60325ed3bd4d87ea7156"
+      },
+      "readiness": {
+        "path": "outputs/bcsp_oasg_20261124_v1/seed2_training_v1/seed2_A_D_readiness_v1.json",
+        "bytes": 1267,
+        "sha256": "12c08bfb9addb3c2bfab5bc637c3f02958ce9b7b0852440d77630cf2a710de71"
+      }
+    },
+    "execution_policy": {
+      "single_attempt": true,
+      "n_input": 8192,
+      "n_output": 8192,
+      "checkpoint": "only_epoch99_step3900",
+      "install_separate_non_overwrite": true,
+      "A_requires_B_freeze": true,
+      "session": "OASG_A_D_2026112102_a7jkrj_v1",
+      "minimum_free_bytes_prelaunch": 6442450944
+    },
+    "initialization": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/OASG_head_init_seed2026112402_v1.bin",
+      "bytes": 7362572,
+      "sha256": "a445481a3400d4c8ef6d07af164d64430d9fc2c9ec30a80f0d339bb5a636966b",
+      "seed": 2026112402
+    },
+    "seed2_cpu_receipt": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_b_d_20261124_v1/seed2_cpu_initialization_receipt_v1.json",
+      "bytes": 2418,
+      "sha256": "8d7bd86957b522f243a5cae9c0067a382c189b9558dea7e2407535fd3bae7fe0"
+    },
+    "paired_B_request_sha256": "8fed49808c23943185b974128b5b4f31223a0daaa02778f296034786e06b9ff5",
+    "paired_B_checkpoint": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_B_D_seed2026112102_a7jkrj_v1/ckpt-last.pth",
+      "bytes": 478810547,
+      "sha256": "16ddf4e86f39a03447a414e46655ede09c9609509e69f8244808a2ab109701b3"
+    },
+    "baseline_receipt": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_seed2_a_d_20261124_v1/seed2_B_D_formal_post_training_freeze_receipt_v1.json",
+      "bytes": 7783,
+      "sha256": "ff02807e6935ccb37b60ba3e8078f41de67a9010a7a7093b9aec8114c07fd29a"
+    }
+  },
+  "cases": [
+    {
+      "case_id": "train__000__bilateral",
+      "source_id": "train:000",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__000__bilateral_8192.npz",
+        "bytes": 158057,
+        "sha256": "90f41c3044029658eccde2d7e3f3182b6aac9f2af5fa3977c7d723af95acec98"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__000__bilateral_labels.npz",
+        "bytes": 76134,
+        "sha256": "fabede6e1e970e151f983e3ad17951668fff8e3f49f5399c801bcc4e4b0759a5"
+      },
+      "target_sha256": "f91ddfd26a7418bd8cb77481025dadcb984154a85855f234fd6de530cbafc516",
+      "partial_sha256": "1f98b4473120c1aef6af254e1a727915190dae8f3482f0628dcdab52779fae15",
+      "labels_array_sha256": "e93802e899be1913bffac1c0a6869de27fb59ff9e5b348830d9d39fc1eaad151",
+      "center": [
+        102.20000000000002,
+        98.4,
+        55.2
+      ],
+      "scale": 121.89520088994482
+    },
+    {
+      "case_id": "train__001__bilateral",
+      "source_id": "train:001",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__bilateral_8192.npz",
+        "bytes": 157079,
+        "sha256": "a8afe1793a9338478662b1d9b18df2bedb337dd60c3bf133c1c4284b7a22654e"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__001__bilateral_labels.npz",
+        "bytes": 75386,
+        "sha256": "2c08c6ec4adffd762d8259510cd26a145625f89c33b142d7d6646db7cede76d8"
+      },
+      "target_sha256": "2ca14612cdfac2ff54aaef87dc8ecc73adef1d1c31076bd5f14c894960e13a9c",
+      "partial_sha256": "25bc9831751d053d65baff74d89f9236582673c1b32f4c559e3c5dcffd39acc2",
+      "labels_array_sha256": "1f33fca64ec9141e59493ca775dec106db1d2c69b370c7364c1008da209c1d22",
+      "center": [
+        100.80000000000001,
+        99.0,
+        54.6
+      ],
+      "scale": 125.20031948841024
+    },
+    {
+      "case_id": "train__002__bilateral",
+      "source_id": "train:002",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__002__bilateral_8192.npz",
+        "bytes": 158217,
+        "sha256": "bc620999c2f1edadf80ec03431a4dd8e85b162818d96f835f1c9544a2d16f6b0"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__002__bilateral_labels.npz",
+        "bytes": 78781,
+        "sha256": "f14dfb97f180f8aca53d88b7682ceb3432a5498096d7491aaf7f2202f4cfbc5f"
+      },
+      "target_sha256": "94d4798d765b444853cd80cd1996cf52e50bcea0c499279e861b153bf0609d7e",
+      "partial_sha256": "0a924d137d40e33d15a50051e510e70d00945c1385756ee49fac68126ec972b3",
+      "labels_array_sha256": "27d7abdb47a9a4095e2004c5800bd8cb82c69b2eeaa0e3a51535367038bd8cd8",
+      "center": [
+        103.20000000000002,
+        101.2,
+        54.6
+      ],
+      "scale": 120.57279958597627
+    },
+    {
+      "case_id": "train__003__frontoorbital",
+      "source_id": "train:003",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__003__frontoorbital_8192.npz",
+        "bytes": 153120,
+        "sha256": "898596343e103cce19b82ba01ee9779ed1f3fde7e71737abe77300c33f8def26"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__003__frontoorbital_labels.npz",
+        "bytes": 73535,
+        "sha256": "556aec4a7dc93dae85489f9e87a3a688abc2d193416cf1bb5e26b6906792201b"
+      },
+      "target_sha256": "c4357273ec1a9a07de8ce2f0f9f9ff7f0a874c2c7573d2cf5942aa736c48b4fb",
+      "partial_sha256": "bd3b6c8456eef08984bcfc42888a9d453396652f298ed1daecbb3bc6f4366de1",
+      "labels_array_sha256": "435cf8bb7b03bd3f42f8844014edb62e09b74b3911b98de691efe26f7dab6c7e",
+      "center": [
+        101.4,
+        89.4,
+        59.400000000000006
+      ],
+      "scale": 129.9838451500801
+    },
+    {
+      "case_id": "train__006__frontoorbital",
+      "source_id": "train:006",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__006__frontoorbital_8192.npz",
+        "bytes": 156481,
+        "sha256": "2ac249ac7272d564bb27f5593829b3227c811fbd775ab411486ec84a4a9716d0"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__006__frontoorbital_labels.npz",
+        "bytes": 70100,
+        "sha256": "476780f860acdc0f7146c68c1b5a940c417772ad342b13aaa57e8c7f31933f70"
+      },
+      "target_sha256": "5871e7132c459c3a00deb16c88cfcd0a48cdf6b756cf140e0d39183dffc2a003",
+      "partial_sha256": "0745e1d97f7771e2343d985c29ae47f472f4953f36c65cc4ddc370874fb0da5c",
+      "labels_array_sha256": "e66ad1ded0fe61d15cdcea52122c776a43168fcdae51ea3d9ec916a9c114cc37",
+      "center": [
+        102.80000000000001,
+        97.4,
+        62.800000000000004
+      ],
+      "scale": 133.36641256328372
+    },
+    {
+      "case_id": "train__009__frontoorbital",
+      "source_id": "train:009",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__009__frontoorbital_8192.npz",
+        "bytes": 155532,
+        "sha256": "cb2711ff823e7e725d18d9dd369ed08ba2a8ba3550a11ad53788617ec15a3504"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__009__frontoorbital_labels.npz",
+        "bytes": 72479,
+        "sha256": "f8d97b9db603544edf9d49245323acf95d9e7d9b64b367a67c45b3483a7eb174"
+      },
+      "target_sha256": "435c176e9df3d8d54b3a9b2a201ecc081de33ec639da5b4d3aefc5b263730334",
+      "partial_sha256": "dacd3485276d8f39c93d985eb82b06756f0c9f7ae94d321aaab6086d5d7464a6",
+      "labels_array_sha256": "deff0b1bea0b96b8f9601dc051e2f7841abcb1eaa4dbbddf2ecb396bccc6f2c6",
+      "center": [
+        102.4,
+        100.0,
+        63.6
+      ],
+      "scale": 140.356688476182
+    },
+    {
+      "case_id": "train__012__parietotemporal",
+      "source_id": "train:012",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__012__parietotemporal_8192.npz",
+        "bytes": 156038,
+        "sha256": "0db510a5776ff89c3f9b16e9d6a8783ac17dffe1878093027b255dcb69384cd5"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__012__parietotemporal_labels.npz",
+        "bytes": 74592,
+        "sha256": "0d4ce6ff4772b59a309953c624584c74e634ebd65a2d03fe1e127d96d95e8b9c"
+      },
+      "target_sha256": "57a94bb1a5152a48f749122f193af8125c05e67325b9709bdcc83982c6091a52",
+      "partial_sha256": "4ed4a6a52fad76db3ca60e7a4642391e4a7bd780efb8ab9672772a1ef2f6e7f6",
+      "labels_array_sha256": "6bcf3f687db4a4da44579fe70796ff4a11da4908f73c75e0bcb1bd3eda39df10",
+      "center": [
+        101.8,
+        97.8,
+        61.400000000000006
+      ],
+      "scale": 131.50984754002263
+    },
+    {
+      "case_id": "train__013__parietotemporal",
+      "source_id": "train:013",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__013__parietotemporal_8192.npz",
+        "bytes": 157205,
+        "sha256": "ce5b56127150dfd47bf27b5307c8609c3f4fe6b79360892f9415b3058a0da2ff"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__013__parietotemporal_labels.npz",
+        "bytes": 72251,
+        "sha256": "c9775f8171daa0424098f5f95760ac198a251e2f34d8b0469f9f0787b272a01f"
+      },
+      "target_sha256": "f702951dfffb2f20f00c04272efa7a42837d7b0d21d533de7008dac435aefaf4",
+      "partial_sha256": "7231df7ab1e52bf3992c6c47ccc73af5b5d4f4b67938066e8499299a558e0da3",
+      "labels_array_sha256": "c2f7541f3f7f60bf1571527b90d64063c213a93dc497bbb8b4eb7c0c7bd75b4d",
+      "center": [
+        101.20000000000002,
+        99.60000000000001,
+        58.2
+      ],
+      "scale": 128.17753313276083
+    },
+    {
+      "case_id": "train__017__parietotemporal",
+      "source_id": "train:017",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__017__parietotemporal_8192.npz",
+        "bytes": 157403,
+        "sha256": "c179af90f57040bac6222703f2a0e7d82826a4ea21840526982e0a2fb8afbc38"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__017__parietotemporal_labels.npz",
+        "bytes": 76562,
+        "sha256": "63c155d1e82e6a45f2deed242dfb7875565a25ef0607b9d7f2e26f2680c0a263"
+      },
+      "target_sha256": "81ac2d85d71c612c5f1e272a47ae58b07142d7a22d67b800b05ad99149436257",
+      "partial_sha256": "17a8b322bf992cbfc395f40f1aef69c87a9d2071bcd03c7f58d4d489c15f570c",
+      "labels_array_sha256": "a6d67d1c87988c662650fef93aa5f44cdba57625b9bc2b874ebb2dc06199ef41",
+      "center": [
+        99.20000000000002,
+        99.60000000000001,
+        57.400000000000006
+      ],
+      "scale": 125.53708615385337
+    },
+    {
+      "case_id": "train__018__random_1",
+      "source_id": "train:018",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__018__random_1_8192.npz",
+        "bytes": 158045,
+        "sha256": "82e1271d6b85a185966b3a787efa849f7d708398c3cbad9faa8cdd1c5c453919"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__018__random_1_labels.npz",
+        "bytes": 77079,
+        "sha256": "345519d8ee924ce191cd007ac9feff1fb247fb8ac481b356abf1e8a0150a64c9"
+      },
+      "target_sha256": "055b990a3193f1fed8f355a404fa1de45682fc3cc7bbe964be98cae211d78faa",
+      "partial_sha256": "1682ea5d28dbecd35311985e8a5cfeb609a971cf8cd4a3f216bd6a414665d845",
+      "labels_array_sha256": "6d83a0a945bd5d164002e46c116089028cc01fd0dde78281238ddfd9288b0d20",
+      "center": [
+        98.80000000000001,
+        99.00000000000001,
+        55.6
+      ],
+      "scale": 124.6224698840462
+    },
+    {
+      "case_id": "train__019__random_1",
+      "source_id": "train:019",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__019__random_1_8192.npz",
+        "bytes": 155718,
+        "sha256": "a597b2ad768d701b123c13b5ff2b79a28532a08b566c64843b0626d033e1ee4c"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__019__random_1_labels.npz",
+        "bytes": 76817,
+        "sha256": "3100c01228df113ae7f2152e38615f9b88c0bf6e9130250e74ce5079217245a7"
+      },
+      "target_sha256": "031915c274c65be8c83483d14ad9367fc79569775c5faa2e1e94b2a7df62e164",
+      "partial_sha256": "e714a8391f7d3393f83130f59c1968018155e45f8a692927c21e14aebfbf73c1",
+      "labels_array_sha256": "66ed6e7241c34af0417b2fc943daa506b99ba18ad88ee79b0ad7a54de4221e4b",
+      "center": [
+        102.4,
+        96.4,
+        56.800000000000004
+      ],
+      "scale": 128.46415842560913
+    },
+    {
+      "case_id": "train__021__random_1",
+      "source_id": "train:021",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__021__random_1_8192.npz",
+        "bytes": 157644,
+        "sha256": "f90c5b1c146e7c335a1fc84159a7df6dc479f5d43d0e6b8f24751750e2c5eb37"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__021__random_1_labels.npz",
+        "bytes": 77146,
+        "sha256": "34350cc4760786effea485d4cc6908bcd096fffd85bc718ddde53fac30ca5991"
+      },
+      "target_sha256": "2701af63116ef6d7a0779c613bf5fdab597c6f63443fac2f4273e553d6c079f7",
+      "partial_sha256": "cc7a52e21d2f2b822920f9b627fb91840fae905dd4bd816bd61481255e0bdae3",
+      "labels_array_sha256": "f982612ffcaf0daa43941585fb1cf1cfe835de39b914821c1f4d26dfb68e2f95",
+      "center": [
+        104.80000000000001,
+        90.4,
+        53.400000000000006
+      ],
+      "scale": 120.9126957767463
+    },
+    {
+      "case_id": "train__023__random_2",
+      "source_id": "train:023",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__023__random_2_8192.npz",
+        "bytes": 158413,
+        "sha256": "98f9aa6669b69123dd3440125bc625e35115b0bab820188700c37733c41f2787"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__023__random_2_labels.npz",
+        "bytes": 78381,
+        "sha256": "782549f03e98e41547324e6583220dd13f2d3b8dcb0b61f1be9e8c72596e2932"
+      },
+      "target_sha256": "f9482098ce7617fec35a5e618bc0e7b7125465a12fd528458a0fcc18b648328e",
+      "partial_sha256": "5e269d97d46007a901069a0a7929e4979b6e65c456974a5898c303a0acd61646",
+      "labels_array_sha256": "239a965e74cf287347e6cfbca41c760df1e4d8ce07f326a5947126bd8a77a959",
+      "center": [
+        99.4,
+        101.4,
+        59.6
+      ],
+      "scale": 136.97503422156902
+    },
+    {
+      "case_id": "train__024__random_2",
+      "source_id": "train:024",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__024__random_2_8192.npz",
+        "bytes": 157781,
+        "sha256": "34c820b91e30226f8231eac8529f1079660c16e9e1dcba5273b7bb4c6c3a0b54"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__024__random_2_labels.npz",
+        "bytes": 75765,
+        "sha256": "e693cbce9ad15e9e271b46dbeb2fdc19b11186be55fe52070ba0a1c3e752b03d"
+      },
+      "target_sha256": "a275b78fe3d41102aa30afb661151ded9de0dc1efe22be21a2b15609dec0aed4",
+      "partial_sha256": "fa7941ad02be76c3c68d940253c54381a21aa33f99971880c4c6a056fdf5e92b",
+      "labels_array_sha256": "155ece6e0e572829aba32c3391d43cf22cf2e3a4e03f3d4565d9fc96e0733a7f",
+      "center": [
+        101.0,
+        97.2,
+        57.2
+      ],
+      "scale": 120.63515242250081
+    },
+    {
+      "case_id": "train__025__random_2",
+      "source_id": "train:025",
+      "point": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__025__random_2_8192.npz",
+        "bytes": 157159,
+        "sha256": "981276918a0cd52260392aac120cb798aac63a7a29c7bc5b1758f61de84f9a29"
+      },
+      "labels": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_p0b_20261128_v1/labels/train__025__random_2_labels.npz",
+        "bytes": 74115,
+        "sha256": "c5c34df313d98ae5be9e698efdf57be62650c453fb0d54aa525774a121015902"
+      },
+      "target_sha256": "59cf103ce868da3b616fe5b06825a9e343acc34722e6330a5e5a6d1269f77ec4",
+      "partial_sha256": "4fe88cc4ee13507ab948351715d656954b42eca654f34ff61fdf738eaf3a8976",
+      "labels_array_sha256": "087fd44a86fa5a793cfc3488bab3c215697abf88caaaa49def8806c8387d39ce",
+      "center": [
+        103.60000000000001,
+        93.4,
+        59.0
+      ],
+      "scale": 120.12027305996271
+    }
+  ],
+  "checkpoint": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/OASG_A_D_seed2026112102_a7jkrj_v1/ckpt-last.pth",
+    "bytes": 478859115,
+    "sha256": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048"
+  },
+  "counts": {
+    "full_forward": 15,
+    "cache_FC_replay": 15,
+    "loss": 0,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "support_gate": {
+    "per_region_active_rows_min": 32,
+    "per_region_active_fraction_min": 0.1,
+    "per_region_distinct_parent_groups_min": 16,
+    "pilot_pass_cases_min": 12,
+    "TV_gate": false
+  },
+  "evidence": {
+    "pilot_scope": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0b_pilot15_preparation_v1\\pilot15_scope_v1.json",
+      "bytes": 18050,
+      "sha256": "26008b71e9bee196ff78cf28c86cffbf7f1f21c5441f85f5f38750587b1cb8b0"
+    },
+    "CPU": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0b_pilot15_preparation_v1\\pilot_cpu_validation_v2\\receipt.json",
+      "bytes": 2881,
+      "sha256": "8c62367ed09867a093e86e0dada1b487b31d8784f638d688517b39d2b7898242"
+    },
+    "readiness": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0b_pilot15_preparation_v1\\pilot_preparation_receipt_v1.json",
+      "bytes": 1419,
+      "sha256": "e9951835b675f4456495dc42822b7703177767e9f9947acf27f75532a3e39f48"
+    }
+  },
+  "boundary": {
+    "training": false,
+    "development": false,
+    "BNCal": false,
+    "retry": false,
+    "resume": false,
+    "extra_cases": false,
+    "changed_band": false,
+    "changed_donor": false
+  },
+  "qualification": "Artificial CPU implementation verified; actual Mamba/CUDA and band support unmeasured."
+}

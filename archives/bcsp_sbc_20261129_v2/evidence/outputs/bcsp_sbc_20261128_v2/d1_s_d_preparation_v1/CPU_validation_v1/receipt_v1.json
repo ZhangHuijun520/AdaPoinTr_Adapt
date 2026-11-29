@@ -1,0 +1,56 @@
+{
+  "status": "CPU_FAILED_STOP_NO_AUTOMATIC_RETRY",
+  "checks": [
+    {
+      "check": "01_frozen_shared_sources_and_S_route",
+      "status": "PASS",
+      "details": "R sources/shared core unchanged; S selected in actual run and final checkpoint; exact admitted lambda_band"
+    },
+    {
+      "check": "02_pairing_and_training_budget",
+      "status": "PASS",
+      "details": "Same mother (not trained R), exact RNG/order/lambda bindings and780/10 contract; substitutions rejected"
+    },
+    {
+      "check": "03_no_inherited_execution_authorization",
+      "status": "PASS",
+      "details": "R training authorization cannot authorize S; new exact S hash required"
+    },
+    {
+      "check": "04_actual_315_GT_scale_and_label_loading_path",
+      "status": "PASS",
+      "details": {
+        "real_training_rows_verified": 2580480,
+        "real_scales_verified": 315,
+        "actual_loader_H_Q_GT_scale_labels": true,
+        "model_calls": 0
+      }
+    },
+    {
+      "check": "05_actual_batch_scale_binding_and_negative_cases",
+      "status": "PASS",
+      "details": "Actual fixed/reversed batch retains frozen GT/physical-scale alignment; duplicate IDs, wrong scales, zero/negative/nonfinite scales rejected; E/J labels byte-bound; changed labels and wrong case IDs rejected"
+    },
+    {
+      "check": "06_actual_S_FC_optimizer_monitor_and_failure_path",
+      "status": "PASS",
+      "details": {
+        "artificial_FC_updates": 2,
+        "monitor_autograd": 2,
+        "actual_lambda_band": true,
+        "prefix_buffers_RNG_preserved": true,
+        "no_real_data_model_forward": true
+      }
+    },
+    {
+      "check": "07_equal_EJ_band_physical_units_and_gradient_contract",
+      "status": "FAIL",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_s_d_preparation_v1\\verify_S_D_CPU_v1.py\", line 21, in check\n    try:r=fn();checks.append(dict(check=n,status='PASS',details=r));save('RUNNING');print('PASS',n,flush=True)\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_s_d_preparation_v1\\verify_S_D_CPU_v1.py\", line 112, in band_numeric\n    regions=loss.bind_regions(g,labels,ids,records)\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\bcsp_sbc_loss_pcap_v2.py\", line 91, in bind_regions\n    result.validate(target)\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\bcsp_sbc_loss_pcap_v2.py\", line 77, in validate\n    require(int((self.labels[i] == 0).sum()) >= 32\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\bcsp_sbc_loss_pcap_v2.py\", line 18, in require\n    raise ValueError(message)\nValueError: region support below 32\n"
+    }
+  ],
+  "seconds": 7.8530261999999995,
+  "CUDA_calls": 0,
+  "full_model_forwards": 0,
+  "real_checkpoint_loads": 0,
+  "real_case_FC_forwards": 0
+}

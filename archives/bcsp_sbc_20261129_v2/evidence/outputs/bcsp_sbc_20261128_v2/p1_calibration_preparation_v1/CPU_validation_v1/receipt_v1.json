@@ -1,0 +1,30 @@
+{
+  "status": "FAILED_STOP_NO_RETRY",
+  "checks": [
+    {
+      "name": "01_source_identity_and_no_optimizer",
+      "status": "PASS",
+      "details": "frozen FC/MLP/Chamfer/config exact; new entry/core compile; no optimizer calls"
+    },
+    {
+      "name": "02_actual_ledger_and_constructor_seed_contract",
+      "status": "PASS",
+      "details": "real frozen 40-case order, mixed B8, donor seeds; wrong budget/seed rejected"
+    },
+    {
+      "name": "03_real_authorize_and_file_hash",
+      "status": "PASS",
+      "details": "real authorize path; foreign hash and bad control digest rejected"
+    },
+    {
+      "name": "04_actual_unmodified_get_loss_numeric_and_gradient",
+      "status": "FAIL",
+      "traceback": "Traceback (most recent call last):\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\verify_p1_cpu_v1.py\", line 19, in check\n    try:r=f();checks.append(dict(name=name,status='PASS',details=r));print('PASS',name,flush=True);save()\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_preparation_v1\\verify_p1_cpu_v1.py\", line 58, in numeric\n    v,c,d,dist=bridge.l0(q,p,g);a,b=original.get_loss((q,q[:,:0],p[:,:0],p),g,0);ref=a+b\n  File \"E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_publish_20261104_v2\\models\\AdaPoinTr.py\", line 2152, in get_loss\n    assert pred_fine.size(1) == gt.size(1)\nAssertionError\n"
+    }
+  ],
+  "CUDA_operations": 0,
+  "real_case_forwards": 0,
+  "checkpoint_loads": 0,
+  "optimizer_steps": 0,
+  "seconds": 0.20782560000000005
+}

@@ -1,0 +1,41 @@
+{
+  "status": "CPU_FAILED_STOP_NO_AUTOMATIC_RETRY",
+  "checks": [
+    {
+      "check": "01_frozen_source_hashes_CPU_only",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "02_actual_original_get_loss_FP32_FP64_equivalence",
+      "status": "FAIL",
+      "error": "AssertionError()"
+    }
+  ],
+  "full_model_constructed": false,
+  "real_checkpoint_loaded": false,
+  "real_case_forward_calls": 0,
+  "server_operations": 0,
+  "CUDA_operations": 0,
+  "real_training_updates": 0,
+  "synthetic_FC_optimizer_steps": 0,
+  "source_bindings": {
+    "model": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_publish_20261104_v2\\models\\AdaPoinTr.py",
+      "sha256": "1f3eb07ad0c3e2f78756682dcb273d745939dc7efda5563c6528915d6d89a1d4"
+    },
+    "mlp": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\implementation_candidate_v4\\overlay\\models\\Transformer_utils.py",
+      "sha256": "cd562e02755ffd46382cc539cdb361225b844b12e89df9d98741d37238a6bf5f"
+    },
+    "chamfer": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\work\\PoinTr_mamba_v12_dev\\extensions\\chamfer_dist\\__init__.py",
+      "sha256": "6456934164750c2d326236effe4827dc37c77a7d6d915d3c28fa65a90a9b1c50"
+    },
+    "config": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\first_run_freeze_foldC_8192_v1\\static_training_config_v1.json",
+      "sha256": "86dbbb7b216a932209abd446bdd28408ad5327433834336f2584b087c1b35647"
+    }
+  },
+  "seconds": 0.14015000000000022
+}

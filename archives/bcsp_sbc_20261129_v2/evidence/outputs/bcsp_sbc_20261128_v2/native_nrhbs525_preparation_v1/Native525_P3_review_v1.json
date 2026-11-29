@@ -1,0 +1,70 @@
+{
+  "status": "NATIVE525_ENTRY_CPU_AND_FROZEN_MATRIX_REVIEW_PASS",
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\native_nrhbs525_preparation_v1\\CPU_validation_v3\\receipt_v1.json",
+    "bytes": 2930,
+    "sha256": "4ad3c60fb3ce541bcdb9781e85c0df6f9c44dd86b0dd94cbd15293c6f59789c8"
+  },
+  "worker": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_native525_20261129_v1/sbc_native525_v1.py",
+    "bytes": 15914,
+    "sha256": "41d6fccf73451868afb1ae43720c6ad58f94464f4d17b154ea22984242d2af96"
+  },
+  "scope": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_native525_20261129_v1/SBC_NRHBS_D_native525_scope_v2.json",
+    "bytes": 133686,
+    "sha256": "40e0fc3e9a87270a0909bf30a1a9ac996143230ebf40f9ec060133e193bf5673"
+  },
+  "matrix": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_native525_20261129_v1/D1_four_arm_training_matrix_freeze_receipt_v1.json",
+    "bytes": 5707,
+    "sha256": "fadf4b35fd3cdc4813b7de3cd11873bc29632a4b16893afba1f84c8d00585902"
+  },
+  "current_readiness": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\native_nrhbs525_preparation_v1\\final_server_readonly_mt93wz_v1\\readiness_receipt_v1.json",
+    "bytes": 1029,
+    "sha256": "e9777ece9e9347428265c26346738707e378cb834336e31ce539ccb76b3378a9"
+  },
+  "checks": {
+    "actual_N_original_donor_and_four_FC780_arms_bound": true,
+    "all_five_actual_checkpoint_files_hashed": true,
+    "all_four_training_audits_and_matrix_verified": true,
+    "same_native_model_constructor_seeds_and39907012_parameters": true,
+    "full_tensor_map_hashes_and_non_FC_merge_bound": true,
+    "strict_FC780_metadata_for_RHBS": true,
+    "exact105case_21source_development_split": true,
+    "actual105_partial_input_paths_and_frames_hash_verified": true,
+    "partial_only_array_access_spy_pass": true,
+    "no_GT_EJ_training_cache_in_forward_data_boundary": true,
+    "five_by105_order_and526th_call_rejection": true,
+    "actual_FC_input_object_byte_hash_and_shape_hooks_CPU_verified": true,
+    "actual22module36SSM_call_observer_contract_CPU_verified": true,
+    "no_MultiheadAttention_calls_observed_in_toy_contract": true,
+    "Native_parent_major256x32_slots_verified": true,
+    "parameter_buffer_mode_and_RNG_snapshots_per_arm": true,
+    "no_backward_optimizer_loss_or_FC_replay_calls": true,
+    "no_warmup_or_extra_model_calls": true,
+    "monitor_stopped_before_archiving": true,
+    "exact530_archive_member_contract_CPU_verified": true,
+    "unchanged_generic_single_attempt_launcher_verified": true,
+    "all168_prediction_dependencies_weights_inputs_fresh_hash_verified": true,
+    "same_device_resources_and_new_targets_readonly_verified": true
+  },
+  "disclosures": [
+    "Native525 uses actual original complete model;CPU toy tests are not an actual CUDA or prediction result.",
+    "No repeated GPU preflight;existing unchanged model/native sources and device are reused.",
+    "Developer inputs are on an already hash-verified directory named foldc;foldD identities are defined by frozen105case IDs/source split,not the directory name.",
+    "Scopev1 checkpoint field mismatch and CPUv2 Windows fixture path issue are preserved;scopev2 and CPUv3 correct only preparation/schema/fixture details.",
+    "N historical replay and five-arm coarse identity must be checked after prediction freeze;no result/tolerance-driven tuning.",
+    "CPU actual construct/load function was exercised with tiny tensor dictionaries and a constructor stub;the full real model/checkpoint was not run by this CPU suite.",
+    "FC/SSM observer CPU test uses a toy22-module graph with36 hook invocations;it is not a fresh actual CUDA/Mamba result. Actual Native inference validates those counts in each authorized forward.",
+    "Native data files are existing complete NPZ containers;only partial is decoded into the model. Container SHA256 may cover other arrays;that does not authorize reading GT payloads.",
+    "The resource snapshot is not a reservation. Recheck168 frozen assets,new targets,remaining whole-matrix time/storage and device before separately authorized installation/execution.",
+    "N historical and cross-arm coarse numerical/score identity checks remain mandatory after prediction freeze;no threshold changes are authorized."
+  ],
+  "model_calls": 0,
+  "CUDA_calls": 0,
+  "parameter_updates": 0,
+  "server_writes": 0,
+  "execution_authorized": false
+}

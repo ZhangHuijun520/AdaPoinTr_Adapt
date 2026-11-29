@@ -1,0 +1,295 @@
+{
+  "status": "C1_COMMON_CONTRACT_REQUIREMENTS_IDENTIFIED_NOT_MATERIALIZED_FOR_EXECUTION",
+  "fold": "C",
+  "mother_seed": 2026112101,
+  "head_seed": 2026112402,
+  "refinement_seed": 2026112807,
+  "mother": {
+    "path": "E:\\ResearchBackups\\AdaPoinTr\\BCSP_OASG\\2026-11-25_archive_v1\\checkpoints\\OASG_A_C_seed2026112101_epoch99_step3900.pth",
+    "bytes": 478859115,
+    "sha256": "d75ea771d69b05484917f2464c1e3785f79efefdafe80f9b4cf56c008f8a6022"
+  },
+  "arms": [
+    "R",
+    "H",
+    "B",
+    "S"
+  ],
+  "N_updates": 0,
+  "FC_trainable_parameters": 442976,
+  "FC_parameter_tensors": 4,
+  "whole_model_parameters": 39907012,
+  "all_eval": true,
+  "FP32": true,
+  "AMP": false,
+  "TF32": false,
+  "augmentation": false,
+  "per_arm": {
+    "updates": 780,
+    "epochs": 20,
+    "batch": 8,
+    "exposures": 6240,
+    "drops": 60
+  },
+  "total_four_arms": {
+    "updates": 3120,
+    "exposures": 24960,
+    "drops": 240
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 3e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "clip_max_norm": 10.0,
+    "groups": 1,
+    "parameter_tensors": 4,
+    "lr_schedule": "constant"
+  },
+  "loss": "CD_L1(Q,G) + CD_L1(P,G)",
+  "lambdas_inherit_exact_record": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\D1_shared_lambda_freeze_v1.json",
+    "bytes": 1651,
+    "sha256": "671a4a2248bf8460895b82ad4ea25089f2e7745d9406962570b7d3fee2221a97"
+  },
+  "lambda_H": {
+    "value": 0.028274069723659118,
+    "binary64_hex": "3f9cf3e0b326d9a8",
+    "float_hex": "0x1.cf3e0b326d9a8p-6",
+    "effective_FP32": 0.028274070471525192,
+    "effective_FP32_hex": "3ce79f06"
+  },
+  "lambda_band": {
+    "value": 0.00398726344172444,
+    "binary64_hex": "3f7054f2e152ea30",
+    "float_hex": "0x1.054f2e152ea30p-8",
+    "effective_FP32": 0.003987263422459364,
+    "effective_FP32_hex": "3b82a797"
+  },
+  "new_lambda_calibration_allowed": false,
+  "order": {
+    "seed": 2026112807,
+    "prior_frozen_index_permutations": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\D1_shared_order_v1.json",
+      "bytes": 503970,
+      "sha256": "abdaf19e6cc1a870d9289e200c85d0f7416840967f1cfa6325c901923e048ce9"
+    },
+    "indices_reuse_permitted_only_after_C_ID_binding": true,
+    "C_case_order_materialized": false,
+    "do_not_reuse_D_case_ID_steps": true
+  },
+  "initial": {
+    "rule": "Strict C mother state inherited, no FC reinitialization. One C-specific initial/RNG evidence shared across all four arms after actual C construction/collection.",
+    "D_initial_fingerprint_reusable": false,
+    "C_initial_fingerprint_frozen": false
+  },
+  "thresholds": {
+    "primary_J_Cover_at_2_pp": {
+      "S_minus_N": 2.0,
+      "S_minus_R": 2.0,
+      "S_minus_H": 1.0,
+      "S_minus_B": 1.0
+    },
+    "improved_sources_min": 14,
+    "source_count": 21,
+    "CI95_lower_strictly_positive": true,
+    "LOO_min_strictly_positive": true,
+    "all_other_G0_G8_from_original_plan": true,
+    "source_bootstrap_seed": 2026112811,
+    "bootstrap_repeats": 2000
+  },
+  "unchanged_sources": [
+    {
+      "key": "encoder",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_mamba_p1_20261104\\minimal_implementation_v1\\bcsp_mamba_encoder_v1.py",
+        "bytes": 3546,
+        "sha256": "5c5d32ccaead239ca4db542a8041f0f81ac1596e8f5c6519788a879642111bd8"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_mamba_encoder_v1.py",
+        "bytes": 3546,
+        "sha256": "5c5d32ccaead239ca4db542a8041f0f81ac1596e8f5c6519788a879642111bd8"
+      }
+    },
+    {
+      "key": "factory",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_mamba_p1_20261104\\minimal_implementation_v1\\bcsp_p1_model_factory_v1.py",
+        "bytes": 4396,
+        "sha256": "59ce47093ce97c217dfe46d7075e460e798fe552adaeec54740c75d84ce405e4"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_f0_cuda_20261110_v1/bcsp_p1_model_factory_v1.py",
+        "bytes": 4396,
+        "sha256": "59ce47093ce97c217dfe46d7075e460e798fe552adaeec54740c75d84ce405e4"
+      }
+    },
+    {
+      "key": "lqi_decoder",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_fullmamba_20261110\\lqi_implementation_v1\\bcsp_lqi_decoder_v1.py",
+        "bytes": 6053,
+        "sha256": "92a52949ec037edd13bac7bfae7395bfafad84c5ffc204e1d178ea1f68507ea8"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_decoder_v1.py",
+        "bytes": 6053,
+        "sha256": "92a52949ec037edd13bac7bfae7395bfafad84c5ffc204e1d178ea1f68507ea8"
+      }
+    },
+    {
+      "key": "lqi_factory",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_fullmamba_20261110\\lqi_implementation_v1\\bcsp_lqi_factory_v1.py",
+        "bytes": 3864,
+        "sha256": "56d4cbe89660106f255a0d58e28c7cbaf38374c7788219d5a21779bd97aaf106"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_lqi_cuda_20261111_v1/bcsp_lqi_factory_v1.py",
+        "bytes": 3864,
+        "sha256": "56d4cbe89660106f255a0d58e28c7cbaf38374c7788219d5a21779bd97aaf106"
+      }
+    },
+    {
+      "key": "scq_residual",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_scq_implementation_20261113_v1\\bcsp_scq_residual_v1.py",
+        "bytes": 3552,
+        "sha256": "2f3a86c5daf7ad00c01dc405b4a3b7011faae06f5766da3dcfe72d645b730404"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_residual_v1.py",
+        "bytes": 3552,
+        "sha256": "2f3a86c5daf7ad00c01dc405b4a3b7011faae06f5766da3dcfe72d645b730404"
+      }
+    },
+    {
+      "key": "scq_factory",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_scq_implementation_20261113_v1\\bcsp_scq_factory_v1.py",
+        "bytes": 14176,
+        "sha256": "fe5f7229aa40ba2b7e599c2bea32982f6bb33cf5f1db115b222a581c1d4af1c5"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_cuda_20261113_v1/bcsp_scq_factory_v1.py",
+        "bytes": 14176,
+        "sha256": "fe5f7229aa40ba2b7e599c2bea32982f6bb33cf5f1db115b222a581c1d4af1c5"
+      }
+    },
+    {
+      "key": "prime_entry",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\scq_prime_entry_20261121_v1\\bcsp_scq_prime_entry_v1.py",
+        "bytes": 4570,
+        "sha256": "7489645de3adaaf3c6a7e03f9eb79177e0b22810358975ae5d9230f0f2afdefd"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_entry_v1.py",
+        "bytes": 4570,
+        "sha256": "7489645de3adaaf3c6a7e03f9eb79177e0b22810358975ae5d9230f0f2afdefd"
+      }
+    },
+    {
+      "key": "prime_seeded_parent",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\scq_prime_entry_20261121_v1\\bcsp_scq_prime_seeded_parent_v1.py",
+        "bytes": 4461,
+        "sha256": "69bfbf311e6b22e5e09ce45927ac784abfb184a0fd4e6054dff3820a69fa5250"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_cuda_20261122_v1/bcsp_scq_prime_seeded_parent_v1.py",
+        "bytes": 4461,
+        "sha256": "69bfbf311e6b22e5e09ce45927ac784abfb184a0fd4e6054dff3820a69fa5250"
+      }
+    },
+    {
+      "key": "preflight_helper",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_geov1_20261024\\gpu_preflight_plotting_lazy_v3\\bcsp_artificial_gpu_preflight_v3.py",
+        "bytes": 32728,
+        "sha256": "7e645e4638624bb172567e39291da81edb6b762f0d5628844998d52e5f643291"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_geov1_isolated_preflight_v3/bcsp_artificial_gpu_preflight_v3.py",
+        "bytes": 32728,
+        "sha256": "7e645e4638624bb172567e39291da81edb6b762f0d5628844998d52e5f643291"
+      }
+    },
+    {
+      "key": "oasg_head",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p1_implementation_v1\\bcsp_oasg_head_v1.py",
+        "bytes": 2508,
+        "sha256": "ee92fbca3ee04bfde3c2921526bef640ca6151354acfa64029beb84b6c7b5d93"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p2_20261124_v1/bcsp_oasg_head_v1.py",
+        "bytes": 2508,
+        "sha256": "ee92fbca3ee04bfde3c2921526bef640ca6151354acfa64029beb84b6c7b5d93"
+      }
+    },
+    {
+      "key": "oasg_entry",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_oasg_20261124_v1\\p6_b_c_v1\\bcsp_oasg_entry_foldc_v1.py",
+        "bytes": 9311,
+        "sha256": "fc2b8e8305c259cf89cf213fc384cbfd0f2447f75ce9b37f79b4a773c5d4fc97"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_oasg_p6_b_c_20261124_v1/bcsp_oasg_entry_foldc_v1.py",
+        "bytes": 9311,
+        "sha256": "fc2b8e8305c259cf89cf213fc384cbfd0f2447f75ce9b37f79b4a773c5d4fc97"
+      }
+    },
+    {
+      "key": "contract",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\cranial_bcsp_scq_foldC_training_preparation_20261113_v1\\candidate_payload\\bcsp_training_contract_01dt08_v3.py",
+        "bytes": 16531,
+        "sha256": "08a9af361ef0279cfccf27f9d094020501bfcc9859692ca64322d8dd4c7fd499"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_foldC_training_20261113_v1/bcsp_training_contract_01dt08_v3.py",
+        "bytes": 16531,
+        "sha256": "08a9af361ef0279cfccf27f9d094020501bfcc9859692ca64322d8dd4c7fd499"
+      }
+    },
+    {
+      "key": "training_runtime",
+      "local": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\scq_prime_entry_20261121_v1\\bcsp_scq_prime_runtime_v1.py",
+        "bytes": 11729,
+        "sha256": "09973e15bfebe820f39bed550b809e814a4b14c022b22863946ad25f3c5dd292"
+      },
+      "remote": {
+        "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_scq_prime_foldC_training_20261122_v1/bcsp_scq_prime_runtime_v1.py",
+        "bytes": 11729,
+        "sha256": "09973e15bfebe820f39bed550b809e814a4b14c022b22863946ad25f3c5dd292"
+      }
+    }
+  ],
+  "constructor_delta": {
+    "current_adapter": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p0b_pilot15_preparation_v1\\sbc_constructor_adapter_v1.py",
+      "bytes": 2718,
+      "sha256": "caa4acbecb1ced54289b32fe3a28ce9b5d36157941739593124b1007da044594"
+    },
+    "current_hardcoded_mother_seed": 2026112102,
+    "required_mother_seed": 2026112101,
+    "original_seeded_parent_supports_both_registered_seeds": true,
+    "isolated_C_adapter_and_capture_entry_still_required": true,
+    "model_architecture_change_required": false
+  },
+  "loss_bridge_source": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\p1_calibration_amendment_v1\\bcsp_sbc_loss_pcap_v2.py",
+    "bytes": 8525,
+    "sha256": "b74b10e64002c6f10cf12e99829dd5b83de1c1ed4a890ccf36191425e65f00dc"
+  },
+  "CPU_and_GPU_execution_authorized": false,
+  "training_request_created": false
+}

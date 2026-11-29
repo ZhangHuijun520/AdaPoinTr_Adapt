@@ -1,0 +1,85 @@
+{
+  "status": "AMENDED_P1_CACHE_NUMERIC_GRADIENT_RESOURCE_PASS",
+  "counts": {
+    "full_forward": 0,
+    "native_FC_calls": 0,
+    "extra_FC_forward": 28,
+    "autograd_grad": 13,
+    "backward": 28,
+    "optimizer_step": 0
+  },
+  "request_sha256": "3e875892714b6fef8beb15e7f153c48c69251da56d53a4c3fe63a5a8191186eb",
+  "lambda_freeze": {
+    "lambda_H": {
+      "value": 0.028274069723659118,
+      "binary64_hex": "3f9cf3e0b326d9a8",
+      "float_hex": "0x1.cf3e0b326d9a8p-6",
+      "effective_FP32": 0.028274070471525192,
+      "effective_FP32_hex": "3ce79f06"
+    },
+    "lambda_band": {
+      "value": 0.00398726344172444,
+      "binary64_hex": "3f7054f2e152ea30",
+      "float_hex": "0x1.054f2e152ea30p-8",
+      "effective_FP32": 0.003987263422459364,
+      "effective_FP32_hex": "3b82a797"
+    }
+  },
+  "timing": {
+    "R": {
+      "samples": [
+        0.08827059250324965,
+        0.08779171761125326,
+        0.08674710243940353,
+        0.0881266538053751,
+        0.09379793424159288
+      ],
+      "P50": 0.0881266538053751,
+      "peak_allocated_bytes": 11002710016,
+      "free_bytes": 12567969792
+    },
+    "H": {
+      "samples": [
+        0.10111371893435717,
+        0.10055724810808897,
+        0.09410469979047775,
+        0.10413862392306328,
+        0.09600263740867376
+      ],
+      "P50": 0.10055724810808897,
+      "peak_allocated_bytes": 11002983424,
+      "free_bytes": 12565872640
+    },
+    "B": {
+      "samples": [
+        0.08800613787025213,
+        0.08811206929385662,
+        0.08950581680983305,
+        0.09065351355820894,
+        0.08683523628860712
+      ],
+      "P50": 0.08811206929385662,
+      "peak_allocated_bytes": 11002782720,
+      "free_bytes": 12565872640
+    },
+    "S": {
+      "samples": [
+        0.09075858909636736,
+        0.09787995461374521,
+        0.09748451597988605,
+        0.09012379962950945,
+        0.09740136936306953
+      ],
+      "P50": 0.09740136936306953,
+      "peak_allocated_bytes": 11002979328,
+      "free_bytes": 12565872640
+    }
+  },
+  "torch_peak_allocated_bytes_all_phases": 11002983424,
+  "seconds": 19.368355264887214,
+  "state_before_after_equal": true,
+  "numeric_checks": 3,
+  "weighted_gradient_checks": 3,
+  "failure_file_exists": false,
+  "formal_post_CUDA_audit": false
+}

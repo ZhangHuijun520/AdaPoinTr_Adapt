@@ -1,0 +1,54 @@
+{
+  "status": "REAL_SEED_BUILDER_CPU_REGRESSION_PASS_NOT_CUDA_ADMISSION",
+  "checks": [
+    {
+      "check": "01_verified_original_function_returned_by_identity",
+      "status": "PASS",
+      "details": {
+        "returned_original_function": true,
+        "original_code_not_recompiled_or_mutated": true
+      }
+    },
+    {
+      "check": "02_exact_historical_seed_builder_reproduces_failure",
+      "status": "PASS",
+      "details": {
+        "old_RBSS_guard_rejects_seed2_before_legacy": true
+      }
+    },
+    {
+      "check": "03_real_seeded_build_accepts_seed2_private_RNG_restored",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "04_invalid_seed_variant_type_and_source_hash_still_rejected",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "05_build_model_body_AST_matches_original_except_fixed_seed_guard",
+      "status": "PASS",
+      "details": {
+        "only_addition_to_build_model_body": "fixed donor/head seed identity guard",
+        "graph_install_and_parameter_assertions_unchanged": true
+      }
+    },
+    {
+      "check": "06_actual_adapter_to_real_builder_path_and_wrong_donor_head_rejection",
+      "status": "PASS",
+      "details": null
+    },
+    {
+      "check": "07_historical_sources_request_and_CUDA_boundary_unchanged",
+      "status": "PASS",
+      "details": null
+    }
+  ],
+  "CUDA_initialized": false,
+  "actual_full_models_built": 0,
+  "full_forwards": 0,
+  "checkpoint_loaded": false,
+  "optimizer_steps": 0,
+  "scope": "Actual frozen _source/_compile/_build and original RBSS seed_builder executed; legacy builder intentionally aborts before model/Mamba construction."
+}

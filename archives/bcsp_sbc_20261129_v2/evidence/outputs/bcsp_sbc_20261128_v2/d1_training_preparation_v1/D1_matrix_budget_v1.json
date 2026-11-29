@@ -1,0 +1,67 @@
+{
+  "status": "FOUR_ARM_FULL_MATRIX_BUDGET_LOCK_NOT_EXECUTION_AUTHORIZATION",
+  "arm_order": [
+    "R",
+    "H",
+    "B",
+    "S"
+  ],
+  "N_updates": 0,
+  "per_arm": {
+    "optimizer_steps": 780,
+    "FC_forward": 780,
+    "backward": 780,
+    "exposures": 6240,
+    "dropped_positions": 60,
+    "full_model_forward": 0
+  },
+  "total_training": {
+    "optimizer_steps": 3120,
+    "FC_forward": 3120,
+    "backward": 3120,
+    "exposures": 24960,
+    "dropped_positions": 240,
+    "full_model_forward": 0,
+    "autograd_grad": 30
+  },
+  "gradient_monitor_steps": [
+    1,
+    39,
+    195,
+    390,
+    780
+  ],
+  "gradient_monitor": {
+    "R": 0,
+    "H": 10,
+    "B": 10,
+    "S": 10
+  },
+  "prediction_not_authorized": {
+    "N_R_H_B_S_native_forward": 525,
+    "per_arm_cases": 105
+  },
+  "time_budget": {
+    "training_per_arm_wall_seconds": 1800,
+    "total_training_wall_seconds": 7200,
+    "native_prediction_seconds": 3600,
+    "CPU_scoring_seconds": 7200,
+    "archive_transfer_seconds": 3600,
+    "freeze_audit_reserve_seconds": 14400,
+    "total_remaining_phase_seconds": 36000,
+    "hard_deadline_Asia_Shanghai": "2026-11-30T23:59:00+08:00",
+    "hard_deadline_UTC": "2026-11-30T15:59:00+00:00"
+  },
+  "resource_budget": {
+    "training_output_cap_each_bytes": 2147483648,
+    "prediction_output_reserve_bytes": 2147483648,
+    "minimum_disk_reserve_bytes": 4294967296,
+    "conservative_total_remaining_storage_bytes": 15032385536
+  },
+  "timing_basis": "Admitted measured FC+loss+backward P50 only; 30-minute per-arm ceilings are conservative budgets including optimizer, fingerprints and I/O, not measured duration predictions.",
+  "GPU_reservation_guaranteed": false,
+  "same_GPU_group_window_confirmation_required_before_first_training_execution": true,
+  "no_partial_matrix_for_candidate_selection": true,
+  "deadline_or_resource_insufficiency": "TIME_BUDGET_STOP; do not drop controls or extend training",
+  "training_authorized": false
+}

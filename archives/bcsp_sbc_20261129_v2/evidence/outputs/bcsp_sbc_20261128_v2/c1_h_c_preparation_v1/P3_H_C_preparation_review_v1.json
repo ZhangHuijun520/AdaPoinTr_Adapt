@@ -1,0 +1,61 @@
+{
+  "status": "H_C_LOCAL_P3_PASS_PENDING_FRESH_SERVER_READINESS",
+  "review_type": "Bounded local source/CPU/evidence review; not external peer review",
+  "CPU": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_h_c_preparation_v1\\CPU_validation_v1\\receipt_v1.json",
+    "bytes": 3089,
+    "sha256": "ef3d841472c4715f75d46680f5dc94975950ee8d9a63fdcdf1de4edfde8acd52"
+  },
+  "worker": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_h_c_preparation_v1\\sbc_H_C_training_entry_v1.py",
+    "bytes": 13040,
+    "sha256": "377594a6f93153e5823d53d156482631eedd8e8bca0d3a35f430d306f89fa552"
+  },
+  "R_credential": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_h_c_preparation_v1\\R_C_pairing_freeze_credential_v1.json",
+    "bytes": 2877,
+    "sha256": "9013dfb93dd08d9f429a1fb5ff1c36f2a947daa02b7b214eb6d09e22705148ce"
+  },
+  "shared_initial": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_FC780_20261129_v1/C1_shared_initial_state_v1.json",
+    "bytes": 104982,
+    "sha256": "3b7c01332468892e6c000150ab33510a178bfa867d0d5d09a558c2b6c5af91d0"
+  },
+  "shared_order": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_FC780_20261129_v1/C1_shared_order_v1.json",
+    "bytes": 561355,
+    "sha256": "2653d9091b50d51f7eb819e7d8721ed848859825e8e3e1d81bf9f5f90c7bc438"
+  },
+  "shared_lambdas": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/third_party/bcsp_sbc_C1_FC780_20261129_v1/C1_shared_lambda_freeze_v1.json",
+    "bytes": 1651,
+    "sha256": "671a4a2248bf8460895b82ad4ea25089f2e7745d9406962570b7d3fee2221a97"
+  },
+  "checks": [
+    "Actual315 C training cache/H/Q/GT/EJ-label loading verified locally; no model forward on real cases.",
+    "Exact8-case region/GT/label binding tested including duplicate IDs,changed label bytes and wrong case ID rejection.",
+    "C fold/seed and780 batch-content keys checked; shared order and RNG required.",
+    "Restart common C donor, never trained R checkpoint; frozen R checkpoint is pairing evidence only.",
+    "Original H coefficient0.028274069723659118 and L0 plus H objective unchanged; no lambda recalibration.",
+    "780 FC forwards/losses/backwards/steps,10 monitoring autograd calls,6240 exposures,60drops; zero full-model forwards.",
+    "Actual frozen FC/AdamW on artificial data verifies H monitoring and partial-failure evidence, not real CUDA performance.",
+    "C mother metadata strict; final fold=C; monitor stopped before completion."
+  ],
+  "counts": {
+    "full_forward": 0,
+    "FC_forward": 780,
+    "loss": 780,
+    "backward": 780,
+    "optimizer_step": 780,
+    "autograd_grad": 10,
+    "exposures": 6240,
+    "dropped_positions": 60
+  },
+  "limitations": [
+    "CPU tests are artificial for optimizer/forward; true H_C CUDA updates not performed.",
+    "Fresh device/assets/resources/targets and full-matrix budget still require revalidation.",
+    "Historical donor and original D CUDA admission use another GPU/driver; existing cross-device disclosure retained."
+  ],
+  "server_writes": 0,
+  "training_authorized": false
+}

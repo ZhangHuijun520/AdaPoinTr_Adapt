@@ -1,0 +1,70 @@
+{
+  "status": "FORMAL_READONLY_B_C_FC780_TRAINING_FREEZE_AUDIT_PASS",
+  "request_sha256": "97ac6912cf17b06a2d18139832218b1141f83b5821fbe5a8cc76fa4a302bf27d",
+  "arm": "B",
+  "fold": "C",
+  "measured_final_checkpoint": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_B_C_FC780_vtsubp_v1/ckpt-last.pth",
+    "bytes": 163416154,
+    "sha256": "b3663e696734b53a35d9bb79365e60769b27c2865dfaeb9cba536fad2ef9618b"
+  },
+  "measured_initial_checkpoint": {
+    "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/SBC_B_C_FC780_vtsubp_v1/initial-FC-state.pth",
+    "bytes": 1885768,
+    "sha256": "5992c7f5dfc4e0a067ee2f717f136090f9f423b68bb257653ea9333af560e749"
+  },
+  "exact_four_output_files": true,
+  "exact_output_directories": true,
+  "output_snapshots_identical": true,
+  "no_live_workers": true,
+  "installed_files_fresh_hash_verified": 4,
+  "reused_files_fresh_hash_verified": 1035,
+  "total_frozen_files_fresh_hashed": 1044,
+  "common_initial_FC_tensor_hashes_verified_from_checkpoint": true,
+  "initial_RNG_verified_from_saved_CPU_CUDA_numpy_python_states": true,
+  "initial_RNG_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+  "fresh_optimizer_empty_at_start": true,
+  "all_four_final_AdamW_states_step780": true,
+  "full_final_model_tensor_hashes_verified_on_CPU": true,
+  "only_FC_changed": true,
+  "FC_changed": {
+    "decode_head.layer.fc1.weight": true,
+    "decode_head.layer.fc1.bias": true,
+    "decode_head.layer.fc2.weight": true,
+    "decode_head.layer.fc2.bias": true
+  },
+  "frozen_upstream_buffers_RNG_modes_preserved": true,
+  "exact780_batch_order": true,
+  "counts": {
+    "full_forward": 0,
+    "FC_forward": 780,
+    "loss": 780,
+    "backward": 780,
+    "optimizer_step": 780,
+    "autograd_grad": 10,
+    "exposures": 6240,
+    "dropped_positions": 60
+  },
+  "resource_records": 1003,
+  "seconds": 454.73617968615144,
+  "independent_reconstruction": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_b_c_preparation_v1\\post_training_freeze_audit_v1\\independent_order_count_and_resource_reconstruction_v1.json",
+    "bytes": 15704,
+    "sha256": "53880ae30a371e6b524c5f589d574c56cbe737d6cbb782f38d66e221da89622c"
+  },
+  "no_forward_or_update_during_audit": true,
+  "checkpoint_inspection_device": "CPU only; CUDA not initialized",
+  "old_P1_failure_preserved": true,
+  "post_failure_lambda_amendment_disclosed": true,
+  "training_next_arm_authorized": false,
+  "pairing_verification": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_b_c_preparation_v1\\post_training_freeze_audit_v1\\R_C_H_C_B_C_pairing_verification_v1.json",
+    "bytes": 2827,
+    "sha256": "5216830502872cb3d1c788bc9387aaaab2e0e1f7e597984a73b6b58b25470f8a"
+  },
+  "limitations": [
+    "Audit compares actual checkpoint tensors to frozen/recorded fingerprints and independently reconstructs logged order/counters; it does not replay training or establish completion accuracy.",
+    "Tail-drop count57 in the final step record precedes the final epoch event; final60 is independently reconciled, not patched.",
+    "Local checkpoint-inspection rendering was compacted into three short calls before remote dispatch; experimental sources/request/thresholds remained unchanged."
+  ]
+}

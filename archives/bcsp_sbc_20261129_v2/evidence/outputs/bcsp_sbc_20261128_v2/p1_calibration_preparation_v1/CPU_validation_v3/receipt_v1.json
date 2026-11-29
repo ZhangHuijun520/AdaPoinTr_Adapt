@@ -1,0 +1,64 @@
+{
+  "status": "ARTIFICIAL_CPU_CONTRACT_PASS_NOT_CUDA_OR_SCIENCE_PASS",
+  "checks": [
+    {
+      "name": "01_source_identity_and_no_optimizer",
+      "status": "PASS",
+      "details": "frozen FC/MLP/Chamfer/config exact; new entry/core compile; no optimizer calls"
+    },
+    {
+      "name": "02_actual_ledger_and_constructor_seed_contract",
+      "status": "PASS",
+      "details": "real 40-case order, B8, donor seeds; wrong budget/seed/stale GPU selector rejected"
+    },
+    {
+      "name": "03_real_authorize_and_file_hash",
+      "status": "PASS",
+      "details": "real authorize path; foreign hash and bad control digest rejected"
+    },
+    {
+      "name": "04_actual_unmodified_get_loss_numeric_and_gradient",
+      "status": "PASS",
+      "details": {
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "coarse_constant": 1.2557330131530762
+      }
+    },
+    {
+      "name": "05_band_formula_finite_difference_and_ties",
+      "status": "PASS",
+      "details": "FP64 formula1e-10, finite difference1e-5; stable row tie and saturated band gradients"
+    },
+    {
+      "name": "06_full_counted_graph_actual_FC_autograd_and_backward",
+      "status": "PASS",
+      "details": {
+        "actual_calls": {
+          "native": 20,
+          "fc": 55,
+          "autograd": 23,
+          "backward": 28
+        },
+        "whole_eval": true,
+        "state_RNG_flags_restored": true,
+        "artificial_only": true
+      }
+    },
+    {
+      "name": "07_fail_stop_boundaries",
+      "status": "PASS",
+      "details": "optimizer/budget, degenerate denominator, ineffective arm, NaN gradient stop"
+    }
+  ],
+  "CUDA_operations": 0,
+  "real_case_forwards": 0,
+  "checkpoint_loads": 0,
+  "optimizer_steps": 0,
+  "seconds": 3.1189857,
+  "source_sha256": {
+    "sbc_p1_core_v1.py": "1f6d75c33c35f97fa1eca7a1c67e7b3a4922dfc7d88f6bec07274fead20c4217",
+    "sbc_p1_entry_v1.py": "77d426b846459429bc50bcdab646de0c95aa92152749879d2012ca4b9ca90bb0",
+    "verify_p1_cpu_v3.py": "a7b99f9eef0c108345472391ab6abce99744a27e9e267ea54f805e7ad876939c"
+  }
+}

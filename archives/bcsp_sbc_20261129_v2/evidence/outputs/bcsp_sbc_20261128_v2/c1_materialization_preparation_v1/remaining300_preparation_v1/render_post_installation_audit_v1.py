@@ -1,0 +1,10 @@
+"""Render fresh stdlib-only 302-file installation freeze audit."""
+from pathlib import Path
+D=Path(__file__).resolve().parent
+s=(D.parent/'audit_C1_post_installation_v1.py').read_text(encoding='utf-8')
+pairs=[('08c5d8cb1cea0b9dd12050572f5be11a57511e18ceb91c94a583768b887f9375','92577820b15859ca4518539939e98109ca993f1e6253552616c48deee4da4b93'),('0df063c1c3830d91f718dfa35c29190668d5e7eeddd033fd4ad5ebeb04baff7e','418a1af0e198140ee8e039947170032912c1f6b9037c651910f41f77364bedca'),('SBC_C1_pilot15_vtsubp_install_mapping_v1.json','SBC_C1_remaining300_vtsubp_install_mapping_v1.json'),('SBC_C1_pilot15_execution_request_vtsubp_v1.json','SBC_C1_remaining300_execution_request_vtsubp_v1.json'),('C1_PILOT15_NO_OVERWRITE_INSTALLATION_COMPLETE','C1_REMAINING300_NO_OVERWRITE_INSTALLATION_COMPLETE'),("len(m['files'])==19","len(m['files'])==302"),("len(m['reused_assets'])==75","len(m['reused_assets'])==409"),('dict(full_forward=15,cache_FC_replay=15,loss=0,backward=0,optimizer_step=0)','dict(full_forward=300,native_FC_calls=300,cache_FC_replay=0,loss=0,backward=0,optimizer_step=0)'),('len(b)==61058','len(b)==465774'),("[q['bindings'][k] for k in ('worker','prefix','scope')]","[q['bindings']['worker']]"),("len(files)==len({r['path'] for r in files})==19","len(files)==len({r['path'] for r in files})==302"),("len(rows)==len({r['path'] for r in rows})==75","len(rows)==len({r['path'] for r in rows})==409"),('count=75','count=409'),('reused75_fresh_hashes','reused409_fresh_hashes'),("stage='SBC_C1_PILOT15'","stage='SBC_C1_REMAINING300'"),('installed_files_hash_verified=19','installed_files_hash_verified=302'),('reused_assets_fresh_hash_verified=75','reused_assets_fresh_hash_verified=409'),('total_unique_fresh_file_hashes=97','total_unique_fresh_file_hashes=714')]
+for old,new in pairs:
+ assert old in s,old;s=s.replace(old,new)
+compile(s,'audit_C1_remaining300_post_installation_v1.py','exec')
+with (D/'audit_C1_remaining300_post_installation_v1.py').open('x',encoding='utf-8') as f:f.write(s)
+print('STATIC_INSTALLATION_AUDIT_RENDER_PASS')
