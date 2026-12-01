@@ -1,0 +1,151 @@
+{
+  "status": "PASS_FORMAL_K_C_POST_TRAINING_FREEZE",
+  "request_sha256": "005a3c0e577862ade6899c60e378177d3fab71aa0d158d82013a7c15bc410f0f",
+  "remote_writes": 0,
+  "forward_calls_during_audit": 0,
+  "results": {
+    "outputs": {
+      "files": {
+        "ckpt-last.pth": {
+          "file": "ckpt-last.pth",
+          "bytes": 163416218,
+          "sha256": "fd32f80bfa9fa96aaa8e76538ae007ac5dad23069944993a01fdcad114d8325f"
+        },
+        "completion.json": {
+          "file": "completion.json",
+          "bytes": 203672,
+          "sha256": "9f050a3b618e9d9e30ad15c8d3c3858610aac8fb09e9ec1301a4b66993ca79d2"
+        },
+        "events.jsonl": {
+          "file": "events.jsonl",
+          "bytes": 3443343,
+          "sha256": "9f636687c4fba73906c767fc1caf3b7b1f707a7401a08ef688ecbb69c2f371fe"
+        },
+        "initial-FC-state.pth": {
+          "file": "initial-FC-state.pth",
+          "bytes": 1885768,
+          "sha256": "1cec3cc66a355d01b000045192439203390385f4d86fd1b82d16220381d9cb29"
+        }
+      },
+      "controls": [
+        {
+          "file": "NCP_K_C_FC780_execution_request_v1.json",
+          "bytes": 399495,
+          "sha256": "005a3c0e577862ade6899c60e378177d3fab71aa0d158d82013a7c15bc410f0f"
+        },
+        {
+          "file": "K_C_authorization_once_v1.json",
+          "bytes": 429,
+          "sha256": "d14875edfa79cda40f9a5cbf60aa0b5c11040b5a22af7f77c494db4a2215877b"
+        },
+        {
+          "file": "K_C_runtime_once_v1.json",
+          "bytes": 227,
+          "sha256": "b9d2435abf55c549421748d345e9d3bf8397dbeac711b32c8c354bebb0aae0f9"
+        }
+      ],
+      "empty_directories": [
+        "HF_HOME",
+        "MPLCONFIGDIR",
+        "TMPDIR",
+        "TRITON_CACHE_DIR",
+        "XDG_CACHE_HOME"
+      ],
+      "exit_code": 0,
+      "seconds": 464.7656021574512,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    },
+    "order_and_counts": {
+      "events_sha256": "9f636687c4fba73906c767fc1caf3b7b1f707a7401a08ef688ecbb69c2f371fe",
+      "steps": 780,
+      "epochs": 20,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10,
+        "exposures": 6240,
+        "dropped_positions": 60
+      },
+      "batch_content_keys_sha256": "a088302d237ad6a3a431368750b08c2fd5996565ed5ba3d3e4f5aa185238f79e"
+    },
+    "initial_and_rng": {
+      "initial_sha256": "1cec3cc66a355d01b000045192439203390385f4d86fd1b82d16220381d9cb29",
+      "initial_FC_keys": [
+        "decode_head.layer.fc1.bias",
+        "decode_head.layer.fc1.weight",
+        "decode_head.layer.fc2.bias",
+        "decode_head.layer.fc2.weight"
+      ],
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "RNG_values_match_frozen": true,
+      "empty_optimizer_state": true,
+      "CUDA_initialized": false
+    },
+    "call_ledger": {
+      "events_sha256": "9f636687c4fba73906c767fc1caf3b7b1f707a7401a08ef688ecbb69c2f371fe",
+      "calls": {
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10
+      },
+      "monitor_steps": [
+        1,
+        39,
+        195,
+        390,
+        780
+      ],
+      "keep_loss_logged_steps": 780
+    },
+    "R_C_pair": {
+      "prior_request_sha256": "d529bcf0df883896f815b36c15c155832b9df736079906212b017c18d531dafc",
+      "events_sha256": "9f636687c4fba73906c767fc1caf3b7b1f707a7401a08ef688ecbb69c2f371fe",
+      "paired_steps": 780,
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "batch_content_keys_sha256": "a088302d237ad6a3a431368750b08c2fd5996565ed5ba3d3e4f5aa185238f79e",
+      "shared_initial_state_and_optimizer_defaults": true,
+      "prior_counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 0,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    },
+    "S_C_pair": {
+      "prior_request_sha256": "1281ce87982ee1edac658a2dd28c8015a59ff8609c45d1c2cc219997ae6f59f7",
+      "events_sha256": "9f636687c4fba73906c767fc1caf3b7b1f707a7401a08ef688ecbb69c2f371fe",
+      "paired_steps": 780,
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "batch_content_keys_sha256": "a088302d237ad6a3a431368750b08c2fd5996565ed5ba3d3e4f5aa185238f79e",
+      "shared_initial_state_and_optimizer_defaults": true,
+      "prior_counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    }
+  }
+}

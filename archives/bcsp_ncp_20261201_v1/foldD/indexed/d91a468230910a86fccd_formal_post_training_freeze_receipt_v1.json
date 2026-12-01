@@ -1,0 +1,144 @@
+{
+  "status": "PASS_FORMAL_NCP_S_D_POST_TRAINING_FREEZE",
+  "request_sha256": "f316213d377f8ba3c12fe9fa0cade230d60ad89185a17a559787ef12d72804f5",
+  "remote_writes": 0,
+  "forward_calls_during_audit": 0,
+  "results": {
+    "outputs": {
+      "files": {
+        "ckpt-last.pth": {
+          "file": "ckpt-last.pth",
+          "bytes": 163416218,
+          "sha256": "1dc053e872f81090f4d0998fedd75ceee86fc62dde3e267fe1e1a3b649ced593",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_S_D_FC780_o1g2ql_20261201_v1/ckpt-last.pth"
+        },
+        "completion.json": {
+          "file": "completion.json",
+          "bytes": 203673,
+          "sha256": "443466b55d0b3a2cc11c6a2bce1fb737caf2249d9224e9dc6ab3e291b9be99e6",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_S_D_FC780_o1g2ql_20261201_v1/completion.json"
+        },
+        "events.jsonl": {
+          "file": "events.jsonl",
+          "bytes": 2003919,
+          "sha256": "1d5b73ae3243150dd15e05d6b18f87e56106a59202eb18b603c8296fad130ce6",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_S_D_FC780_o1g2ql_20261201_v1/events.jsonl"
+        },
+        "initial-FC-state.pth": {
+          "file": "initial-FC-state.pth",
+          "bytes": 1885768,
+          "sha256": "a5b123abee58ef1bb67430dfd2d220a0a7423b65c603234503d24f7edd696307",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_S_D_FC780_o1g2ql_20261201_v1/initial-FC-state.pth"
+        }
+      },
+      "controls": [
+        {
+          "file": "NCP_S_D_FC780_execution_request_v1.json",
+          "bytes": 393544,
+          "sha256": "f316213d377f8ba3c12fe9fa0cade230d60ad89185a17a559787ef12d72804f5"
+        },
+        {
+          "file": "S_D_authorization_once_v1.json",
+          "bytes": 429,
+          "sha256": "37cb5c0a94408bc721e4db586a4c8c3bb81165058ad1d24e7f2eaebd114ba89f"
+        },
+        {
+          "file": "S_D_runtime_once_v1.json",
+          "bytes": 227,
+          "sha256": "a6c691e04ef615ed33cb7b3e7ca3e86ddd72110c50c4a56eff4ece18ea04b5b2"
+        }
+      ],
+      "empty_directories": [
+        "HF_HOME",
+        "MPLCONFIGDIR",
+        "TMPDIR",
+        "TRITON_CACHE_DIR",
+        "XDG_CACHE_HOME"
+      ],
+      "exit_code": 0,
+      "seconds": 454.28406070452183,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    },
+    "order_and_counts": {
+      "events_sha256": "1d5b73ae3243150dd15e05d6b18f87e56106a59202eb18b603c8296fad130ce6",
+      "steps": 780,
+      "epochs": 20,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10,
+        "exposures": 6240,
+        "dropped_positions": 60
+      },
+      "batch_content_keys_sha256": "7d23bc6c3b6e5d7b9aa0fa7499959a42e6023e42311aae9f61ae9c77a9dc74f2"
+    },
+    "initial_and_rng": {
+      "initial_sha256": "a5b123abee58ef1bb67430dfd2d220a0a7423b65c603234503d24f7edd696307",
+      "initial_FC_keys": [
+        "decode_head.layer.fc1.bias",
+        "decode_head.layer.fc1.weight",
+        "decode_head.layer.fc2.bias",
+        "decode_head.layer.fc2.weight"
+      ],
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "RNG_values_match_frozen": true,
+      "empty_optimizer_state": true,
+      "changed_FC_tensors": [
+        "decode_head.layer.fc1.bias",
+        "decode_head.layer.fc1.weight",
+        "decode_head.layer.fc2.bias",
+        "decode_head.layer.fc2.weight"
+      ],
+      "frozen_non_FC_tensors": 412,
+      "CUDA_initialized": false
+    },
+    "call_ledger": {
+      "events_sha256": "1d5b73ae3243150dd15e05d6b18f87e56106a59202eb18b603c8296fad130ce6",
+      "calls": {
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10
+      },
+      "monitor_steps": [
+        1,
+        39,
+        195,
+        390,
+        780
+      ],
+      "band_loss_logged_steps": 780
+    },
+    "R_D_pair": {
+      "R_D_request_sha256": "f1a35c12accf368d115eba685ca7866f389e6bf720ae76c07ed2728f5f62ffad",
+      "events_sha256": "1d5b73ae3243150dd15e05d6b18f87e56106a59202eb18b603c8296fad130ce6",
+      "paired_steps": 780,
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "batch_content_keys_sha256": "7d23bc6c3b6e5d7b9aa0fa7499959a42e6023e42311aae9f61ae9c77a9dc74f2",
+      "shared_initial_state_and_optimizer_defaults": true,
+      "R_D_counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 0,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    }
+  }
+}

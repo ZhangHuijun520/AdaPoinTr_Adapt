@@ -1,0 +1,115 @@
+{
+  "status": "PASS_FORMAL_NCP_R_D_POST_TRAINING_FREEZE",
+  "request_sha256": "f1a35c12accf368d115eba685ca7866f389e6bf720ae76c07ed2728f5f62ffad",
+  "source_order_sha256": "abdaf19e6cc1a870d9289e200c85d0f7416840967f1cfa6325c901923e048ce9",
+  "remote_writes": 0,
+  "forward_calls_during_audit": 0,
+  "results": {
+    "outputs": {
+      "files": {
+        "ckpt-last.pth": {
+          "file": "ckpt-last.pth",
+          "bytes": 163416218,
+          "sha256": "a8fb225bdae1e4dac8fde084bdd3dbcde6fd824cd23e21a704fc83b4c7e4304b",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_R_D_FC780_o1g2ql_20261201_v1/ckpt-last.pth"
+        },
+        "completion.json": {
+          "file": "completion.json",
+          "bytes": 203671,
+          "sha256": "b38ee50d469288433ec7f551cc77f1909d7177dc2393e6c345f85609237bd46c",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_R_D_FC780_o1g2ql_20261201_v1/completion.json"
+        },
+        "events.jsonl": {
+          "file": "events.jsonl",
+          "bytes": 1963125,
+          "sha256": "677896ee750833776bffbe08dfe415e576c89b97e39420e265e4be835235d32a",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_R_D_FC780_o1g2ql_20261201_v1/events.jsonl"
+        },
+        "initial-FC-state.pth": {
+          "file": "initial-FC-state.pth",
+          "bytes": 1885768,
+          "sha256": "dc873f230d6078ce9043e06b5656ed4f2a5bee6402b1896d72a046154c1d5ba5",
+          "path": "/home/jovyan/adapointr_work/PoinTr/logs/cranial_bcsp_fullmamba/NCP_R_D_FC780_o1g2ql_20261201_v1/initial-FC-state.pth"
+        }
+      },
+      "controls": [
+        {
+          "file": "NCP_R_D_FC780_execution_request_v1.json",
+          "bytes": 382124,
+          "sha256": "f1a35c12accf368d115eba685ca7866f389e6bf720ae76c07ed2728f5f62ffad"
+        },
+        {
+          "file": "R_D_authorization_once_v1.json",
+          "bytes": 429,
+          "sha256": "8fc2d9880c0128c28ed5e222298eeecaec7f95a6742d5e6aa12189b0cf4b0503"
+        },
+        {
+          "file": "R_D_runtime_once_v1.json",
+          "bytes": 227,
+          "sha256": "963be58bf5e6ae08bd1211213cc2f5a650227bd51734cbf4ae7d6519aef928e4"
+        }
+      ],
+      "empty_directories": [
+        "HF_HOME",
+        "MPLCONFIGDIR",
+        "TMPDIR",
+        "TRITON_CACHE_DIR",
+        "XDG_CACHE_HOME"
+      ],
+      "exit_code": 0,
+      "seconds": 445.8581104623154,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 0,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    },
+    "order_and_counts": {
+      "events_sha256": "677896ee750833776bffbe08dfe415e576c89b97e39420e265e4be835235d32a",
+      "steps": 780,
+      "calls": {
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780
+      },
+      "epochs": 20,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 0,
+        "exposures": 6240,
+        "dropped_positions": 60
+      },
+      "batch_content_keys_sha256": "7d23bc6c3b6e5d7b9aa0fa7499959a42e6023e42311aae9f61ae9c77a9dc74f2"
+    },
+    "initial_and_rng": {
+      "initial_sha256": "dc873f230d6078ce9043e06b5656ed4f2a5bee6402b1896d72a046154c1d5ba5",
+      "initial_FC_keys": [
+        "decode_head.layer.fc1.bias",
+        "decode_head.layer.fc1.weight",
+        "decode_head.layer.fc2.bias",
+        "decode_head.layer.fc2.weight"
+      ],
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "RNG_values_match_frozen": true,
+      "empty_optimizer_state": true,
+      "changed_FC_tensors": [
+        "decode_head.layer.fc1.bias",
+        "decode_head.layer.fc1.weight",
+        "decode_head.layer.fc2.bias",
+        "decode_head.layer.fc2.weight"
+      ],
+      "frozen_non_FC_tensors": 412,
+      "CUDA_initialized": false
+    }
+  }
+}

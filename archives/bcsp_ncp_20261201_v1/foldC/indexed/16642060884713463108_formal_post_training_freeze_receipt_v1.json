@@ -1,0 +1,133 @@
+{
+  "status": "PASS_FORMAL_S_C_POST_TRAINING_FREEZE",
+  "request_sha256": "1281ce87982ee1edac658a2dd28c8015a59ff8609c45d1c2cc219997ae6f59f7",
+  "remote_writes": 0,
+  "forward_calls_during_audit": 0,
+  "results": {
+    "outputs": {
+      "files": {
+        "ckpt-last.pth": {
+          "file": "ckpt-last.pth",
+          "bytes": 163416218,
+          "sha256": "31ca8fbfddc8cd5c8071133500e4a6972276559993d9575e96ad30754c21039d"
+        },
+        "completion.json": {
+          "file": "completion.json",
+          "bytes": 203673,
+          "sha256": "e984f03365bf2759d88d16c9934a0d0102ea34f77a100c2b254063260ab74c1c"
+        },
+        "events.jsonl": {
+          "file": "events.jsonl",
+          "bytes": 2003907,
+          "sha256": "fcb87aa85f30637a147689a311f871828886160f5563f090aa20612e5e3ba6fb"
+        },
+        "initial-FC-state.pth": {
+          "file": "initial-FC-state.pth",
+          "bytes": 1885768,
+          "sha256": "baa41723432e2d80a1df0a696e85548ba2d744a9f7e7cd469f43ad6e4d0309b7"
+        }
+      },
+      "controls": [
+        {
+          "file": "NCP_S_C_FC780_execution_request_v1.json",
+          "bytes": 396379,
+          "sha256": "1281ce87982ee1edac658a2dd28c8015a59ff8609c45d1c2cc219997ae6f59f7"
+        },
+        {
+          "file": "S_C_authorization_once_v1.json",
+          "bytes": 429,
+          "sha256": "6c0a829a38cdaebf784db77b545d352504c0b4f771e240117cd21987904f545a"
+        },
+        {
+          "file": "S_C_runtime_once_v1.json",
+          "bytes": 227,
+          "sha256": "a3a3e4f78a69d0b60db97c8dac71db477e1ab32ca9a1de8772126e65fe266c13"
+        }
+      ],
+      "empty_directories": [
+        "HF_HOME",
+        "MPLCONFIGDIR",
+        "TMPDIR",
+        "TRITON_CACHE_DIR",
+        "XDG_CACHE_HOME"
+      ],
+      "exit_code": 0,
+      "seconds": 453.45628420170397,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    },
+    "order_and_counts": {
+      "events_sha256": "fcb87aa85f30637a147689a311f871828886160f5563f090aa20612e5e3ba6fb",
+      "steps": 780,
+      "epochs": 20,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10,
+        "exposures": 6240,
+        "dropped_positions": 60
+      },
+      "batch_content_keys_sha256": "a088302d237ad6a3a431368750b08c2fd5996565ed5ba3d3e4f5aa185238f79e"
+    },
+    "initial_and_rng": {
+      "initial_sha256": "baa41723432e2d80a1df0a696e85548ba2d744a9f7e7cd469f43ad6e4d0309b7",
+      "initial_FC_keys": [
+        "decode_head.layer.fc1.bias",
+        "decode_head.layer.fc1.weight",
+        "decode_head.layer.fc2.bias",
+        "decode_head.layer.fc2.weight"
+      ],
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "RNG_values_match_frozen": true,
+      "empty_optimizer_state": true,
+      "CUDA_initialized": false
+    },
+    "call_ledger": {
+      "events_sha256": "fcb87aa85f30637a147689a311f871828886160f5563f090aa20612e5e3ba6fb",
+      "calls": {
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 10
+      },
+      "monitor_steps": [
+        1,
+        39,
+        195,
+        390,
+        780
+      ],
+      "band_loss_logged_steps": 780
+    },
+    "R_C_pair": {
+      "R_C_request_sha256": "d529bcf0df883896f815b36c15c155832b9df736079906212b017c18d531dafc",
+      "events_sha256": "fcb87aa85f30637a147689a311f871828886160f5563f090aa20612e5e3ba6fb",
+      "paired_steps": 780,
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "batch_content_keys_sha256": "a088302d237ad6a3a431368750b08c2fd5996565ed5ba3d3e4f5aa185238f79e",
+      "shared_initial_state_and_optimizer_defaults": true,
+      "R_C_counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 0,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    }
+  }
+}

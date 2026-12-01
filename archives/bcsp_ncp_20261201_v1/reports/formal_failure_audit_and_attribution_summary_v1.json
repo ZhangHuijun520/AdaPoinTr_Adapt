@@ -1,0 +1,218 @@
+{
+  "status": "FORMAL_FAILURE_FREEZE_AND_SAVED30_ATTRIBUTION_COMPLETE_NOT_ADMITTED",
+  "request_sha256": "41c1ad0a6dde826457d12d2835c9c57145887dbf47fb913fc9cb7f1d8ffce8b3",
+  "artifact_files": 45,
+  "control_files": 4,
+  "gradient_records": 30,
+  "native_references": 10,
+  "counts": {
+    "FC_forward": 30,
+    "L0_graphs": 30,
+    "pairwise_calls": 60,
+    "autograd_grad": 90
+  },
+  "backward": 0,
+  "optimizer_step": 0,
+  "restoration_pass": true,
+  "groups": [
+    {
+      "fold": "C",
+      "state": "N",
+      "batches": 5,
+      "failed": {
+        "value": [],
+        "FC_vector": [],
+        "P_vector": []
+      },
+      "max_ratios": {
+        "value": 0.09769428151868649,
+        "FC_vector": 0.20772052616030331,
+        "P_vector": 0.47664345763272187
+      }
+    },
+    {
+      "fold": "C",
+      "state": "R",
+      "batches": 5,
+      "failed": {
+        "value": [],
+        "FC_vector": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "P_vector": [
+          2
+        ]
+      },
+      "max_ratios": {
+        "value": 0.10509284112192631,
+        "FC_vector": 0.3204123761750049,
+        "P_vector": 0.5262392543376356
+      }
+    },
+    {
+      "fold": "C",
+      "state": "S",
+      "batches": 5,
+      "failed": {
+        "value": [],
+        "FC_vector": [
+          2,
+          3,
+          4
+        ],
+        "P_vector": [
+          2
+        ]
+      },
+      "max_ratios": {
+        "value": 0.09443016028537693,
+        "FC_vector": 0.307186411171464,
+        "P_vector": 0.5061797025151169
+      }
+    },
+    {
+      "fold": "D",
+      "state": "N",
+      "batches": 5,
+      "failed": {
+        "value": [],
+        "FC_vector": [],
+        "P_vector": []
+      },
+      "max_ratios": {
+        "value": 0.09441554246371969,
+        "FC_vector": 0.23092244548270807,
+        "P_vector": 0.5000000000000246
+      }
+    },
+    {
+      "fold": "D",
+      "state": "R",
+      "batches": 5,
+      "failed": {
+        "value": [],
+        "FC_vector": [
+          1,
+          2
+        ],
+        "P_vector": [
+          2,
+          4
+        ]
+      },
+      "max_ratios": {
+        "value": 0.09550071021863578,
+        "FC_vector": 0.27236995171369077,
+        "P_vector": 0.5326637696133775
+      }
+    },
+    {
+      "fold": "D",
+      "state": "S",
+      "batches": 5,
+      "failed": {
+        "value": [],
+        "FC_vector": [
+          4
+        ],
+        "P_vector": [
+          4
+        ]
+      },
+      "max_ratios": {
+        "value": 0.08439464096892604,
+        "FC_vector": 0.25361000047936366,
+        "P_vector": 0.5223058261345365
+      }
+    }
+  ],
+  "total_failed": {
+    "value": 0,
+    "FC_vector": 11,
+    "P_vector": 5
+  },
+  "first_failure": {
+    "fold": "C",
+    "batch_index": 0,
+    "arm": "R",
+    "case_ids": [
+      "train__046__frontoorbital",
+      "train__002__parietotemporal",
+      "train__112__random_2",
+      "train__039__random_1",
+      "train__052__parietotemporal",
+      "train__080__random_2",
+      "train__063__random_2",
+      "train__029__parietotemporal"
+    ],
+    "values": {
+      "dense_cd": 0.01152254268527031,
+      "band": 0.2462220937013626,
+      "keep": 0.0005152920493856072
+    },
+    "norms": {
+      "dense_cd": {
+        "FC_vector": 0.033307021737907574,
+        "P_vector": 0.0041153964332177155
+      },
+      "band": {
+        "FC_vector": 2.451776448606782,
+        "P_vector": 0.4890392994070064
+      },
+      "keep": {
+        "FC_vector": 0.02174747350225866,
+        "P_vector": 0.0037449799858110338
+      }
+    },
+    "weighted_band_ratios": {
+      "value": 0.08520275251531963,
+      "FC_vector": 0.2935080379667998,
+      "P_vector": 0.4738130461389095
+    },
+    "gates": {
+      "value": true,
+      "FC_vector": false,
+      "P_vector": true
+    },
+    "failed": [
+      "FC_vector"
+    ],
+    "native_replay_max_abs": null
+  },
+  "resources": {
+    "resource_samples": 5,
+    "max_rss_bytes": 1129598976,
+    "max_recorded_torch_peak_bytes": 10834557440,
+    "recorded_device_peak_MiB": 11956
+  },
+  "interpretation": [
+    "Band coefficient unchanged; its weighted gradient exceeds caps in historical drift states even without NCP.",
+    "All ten native N states pass band ceilings and have zero keep value/gradient.",
+    "Current stop is the fixed band-alone numerical calibration gate; no scientific completion-accuracy claim can be made.",
+    "No nonzero NCP lambda has been admitted or materialized; no cancellation or threshold relaxation applied.",
+    "Interpretation does not prove NCP efficacy or inefficacy; no new model/distance/gradient computation performed."
+  ],
+  "next_scope": "Review numerical protocol based only on frozen records before deciding whether to stop or propose a separately authorized amendment; no automatic rerun.",
+  "evidence": [
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\p1_cuda_preparation_v1\\post_CUDA_failure_freeze_audit_v1\\freeze_receipt_v1.json",
+      "bytes": 12181,
+      "sha256": "fe52cdec16d6aba4211bf48d712af7ddc4714c301fca499cc2b6e5de2cdc985b"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\p1_cuda_preparation_v1\\post_CUDA_failure_freeze_audit_v1\\native_reference_python310_receipt_v1.json",
+      "bytes": 13778,
+      "sha256": "5f4d63d963b5d713b4862f59e0672fa57a924a6bef3c23ae12e64de4bcb2d452"
+    },
+    {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\p1_cuda_preparation_v1\\post_CUDA_failure_freeze_audit_v1\\saved_vector_analysis_python310_receipt_v1.json",
+      "bytes": 39520,
+      "sha256": "1ce698b874e5dde0d8be17004c26d960547fa7012908909187201d9730282b2d"
+    }
+  ],
+  "audit_import_failure_preserved": true
+}

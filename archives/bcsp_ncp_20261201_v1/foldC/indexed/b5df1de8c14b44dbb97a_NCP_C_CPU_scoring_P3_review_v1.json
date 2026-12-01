@@ -1,0 +1,68 @@
+{
+  "status": "PASS_NCP_C_CPU_SCORING_P3_READY_FOR_SEPARATE_AUTHORIZATION",
+  "fold": "C",
+  "arms": [
+    "N",
+    "R",
+    "S",
+    "K",
+    "T"
+  ],
+  "counts": {
+    "model_rows": 525,
+    "stage_values": 1050,
+    "historical_identity_replay_rows": 105,
+    "total_score_prediction_calls": 630,
+    "case_pairs": 105,
+    "sources": 21,
+    "comparisons": 7,
+    "bootstrap_replicates": 2000
+  },
+  "comparisons": [
+    "T_minus_N",
+    "T_minus_R",
+    "T_minus_S",
+    "T_minus_K",
+    "K_minus_R",
+    "R_minus_N",
+    "S_minus_R"
+  ],
+  "evidence": {
+    "scoring_entry": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\training_preparation_v1\\c_native525_preparation_v1\\cpu_scoring_preparation_v1\\ncp_C_score525_v1.py",
+      "bytes": 20454,
+      "sha256": "058d4479e9a1930d05ee901530aa7972cffb8d56f4d99d2bd11f27e142ae8f6f"
+    },
+    "launcher": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\training_preparation_v1\\c_native525_preparation_v1\\cpu_scoring_preparation_v1\\launch_NCP_C_score525_once_v1.py",
+      "bytes": 5527,
+      "sha256": "c816cacc7b71ddbddcbdeb8cfe5b0de3177c05598f01715228a59ccd12ea6bfd"
+    },
+    "targeted_CPU_validation": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\training_preparation_v1\\c_native525_preparation_v1\\cpu_scoring_preparation_v1\\cpu_validation_v2\\passed_checks.json",
+      "bytes": 4453,
+      "sha256": "14b646e8644ef97e54f58b7841d52fb55dfeb97d18cf2473ee4cc5d344ea8d58"
+    },
+    "validator": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\training_preparation_v1\\c_native525_preparation_v1\\cpu_scoring_preparation_v1\\verify_NCP_C_score525_CPU_v1.py",
+      "bytes": 12400,
+      "sha256": "56e6b502aee7c59b40ab4b31343a8ee6f0013baca43c91cb6a868a66a0d91063"
+    },
+    "validation_fixture": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\training_preparation_v1\\c_native525_preparation_v1\\cpu_scoring_preparation_v1\\NCP_C_CPU_scoring_validation_fixture_v2.json",
+      "bytes": 14312,
+      "sha256": "25451ec7f603f8572e9a0bc06a8e81cb794eefe177b326747ed949a8cf1ee29b"
+    },
+    "first_regression": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\training_preparation_v1\\c_native525_preparation_v1\\cpu_scoring_preparation_v1\\cpu_validation_v1\\failed_checks.json",
+      "bytes": 831,
+      "sha256": "3bf45a37df78cfae9a8e5ddcc89f998340d0ccee4496c0f904e13d6eb2ef192f"
+    }
+  },
+  "correction": "The Native scope reference_index_sha256 binds the 630-case training reference index. The CPU case_index separately binds the 105-case development scoring index. Confirmed case, input-byte and normalization matching independently.",
+  "real_scores": 0,
+  "model_forwards": 0,
+  "training_updates": 0,
+  "formal_gate_executed": false,
+  "fresh_targets": true
+}

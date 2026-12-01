@@ -1,0 +1,114 @@
+{
+  "status": "CONTRACT_LOCKED_NOT_EXECUTION_READY",
+  "matrix": {
+    "C": {
+      "mother_sha256": "d75ea771d69b05484917f2464c1e3785f79efefdafe80f9b4cf56c008f8a6022",
+      "shared_initial_authority": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\C1_shared_initial_state_v1.json",
+        "bytes": 104982,
+        "sha256": "3b7c01332468892e6c000150ab33510a178bfa867d0d5d09a558c2b6c5af91d0"
+      },
+      "shared_order": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\c1_training_preparation_v1\\C1_shared_order_v1.json",
+        "bytes": 561355,
+        "sha256": "2653d9091b50d51f7eb819e7d8721ed848859825e8e3e1d81bf9f5f90c7bc438"
+      },
+      "optimizer": {
+        "name": "AdamW",
+        "lr": 3e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.01,
+        "clip_max_norm": 10.0,
+        "groups": 1,
+        "parameter_tensors": 4,
+        "lr_schedule": "constant"
+      },
+      "fold_initial_states_must_not_be_equal_across_folds": true,
+      "per_arm_steps": 780,
+      "exposures_each": 6240,
+      "drops_each": 60,
+      "arms": [
+        "R",
+        "S",
+        "K",
+        "T"
+      ],
+      "restart_from_N_each_arm": true,
+      "reuse_historical_R_S_as_paired_arms": false,
+      "initialization_rule": "restore authoritative frozen FC/CPU-CUDA-Python-numpy RNG bytes, verify full frozen mother fingerprint; do not regenerate seed states as authority"
+    },
+    "D": {
+      "mother_sha256": "90de5ef5b9a20bd141b098ce95f6aafc88f9ab62e4285cef21682c60141c4048",
+      "shared_initial_authority": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\D1_shared_initial_state_v1.json",
+        "bytes": 104491,
+        "sha256": "a629dba6789c0436c35e64b23724bc9eec3e8d5d6c6ebcc055c74667b6d69d5b"
+      },
+      "shared_order": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_sbc_20261128_v2\\d1_training_preparation_v1\\D1_shared_order_v1.json",
+        "bytes": 503970,
+        "sha256": "abdaf19e6cc1a870d9289e200c85d0f7416840967f1cfa6325c901923e048ce9"
+      },
+      "optimizer": {
+        "name": "AdamW",
+        "lr": 3e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.01,
+        "clip_max_norm": 10.0,
+        "groups": 1,
+        "parameter_tensors": 4,
+        "lr_schedule": "constant"
+      },
+      "fold_initial_states_must_not_be_equal_across_folds": true,
+      "per_arm_steps": 780,
+      "exposures_each": 6240,
+      "drops_each": 60,
+      "arms": [
+        "R",
+        "S",
+        "K",
+        "T"
+      ],
+      "restart_from_N_each_arm": true,
+      "reuse_historical_R_S_as_paired_arms": false,
+      "initialization_rule": "restore authoritative frozen FC/CPU-CUDA-Python-numpy RNG bytes, verify full frozen mother fingerprint; do not regenerate seed states as authority"
+    }
+  },
+  "lambda_band": 0.00398726344172444,
+  "lambda_NCP": 0.09999999403953552,
+  "lambda_NCP_FP32_hex": "3dcccccc",
+  "frozen_upstream": [
+    "OASG",
+    "LQI",
+    "coarse Q",
+    "cached H"
+  ],
+  "trainable": "nativeFC only442976 parameters4 tensors",
+  "full_forward_training": 0,
+  "monitor_steps": [
+    1,
+    39,
+    195,
+    390,
+    780
+  ],
+  "diagnostic_autograd_each_nonR": 10,
+  "training_dynamic_gates": "nonfinite/identity/resource stop; no new efficacy gates or lambda adjustment from loss",
+  "full_reference_required_before_first_arm": true,
+  "deadline_Beijing": "2026-12-02 23:59",
+  "group_budget_seconds": 72000,
+  "GPU_reserved_seconds": 21600,
+  "accepted_protocol_amendment": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\bcsp_ncp_p0_20261130_v2\\p1_cuda_preparation_v1\\incremental_budget_amendment_v1\\accepted_incremental_budget_amendment_v1.json",
+    "bytes": 1177,
+    "sha256": "a9df643882ced15e5ffb9b8fea37346bf7c8a35f6424c1b68efb1c9a41000692"
+  }
+}

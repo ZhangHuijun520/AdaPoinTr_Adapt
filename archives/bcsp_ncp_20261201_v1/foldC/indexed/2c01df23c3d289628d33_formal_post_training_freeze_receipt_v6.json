@@ -1,0 +1,103 @@
+{
+  "status": "PASS_FORMAL_R_C_V6_POST_TRAINING_FREEZE",
+  "request_sha256": "d529bcf0df883896f815b36c15c155832b9df736079906212b017c18d531dafc",
+  "remote_writes": 0,
+  "forward_calls_during_audit": 0,
+  "results": {
+    "outputs": {
+      "files": {
+        "ckpt-last.pth": {
+          "file": "ckpt-last.pth",
+          "bytes": 163416218,
+          "sha256": "b1df283985d270b3bc12d246205272af37175e2883915ed6c0f7b984cd9135cf"
+        },
+        "completion.json": {
+          "file": "completion.json",
+          "bytes": 203672,
+          "sha256": "37a16b6b969f1370d84143a4acf6c97d320bad461cbcae60aec743894d4b02b8"
+        },
+        "events.jsonl": {
+          "file": "events.jsonl",
+          "bytes": 1963273,
+          "sha256": "1c4cbad7ed8d4172ca4039cc0263650677afa8494f420c437ca9689a1fb11b06"
+        },
+        "initial-FC-state.pth": {
+          "file": "initial-FC-state.pth",
+          "bytes": 1885768,
+          "sha256": "272fe8938a9314c70ca9b88a52a77c48a60a99d220cff31fc798afc1d9f36411"
+        }
+      },
+      "controls": [
+        {
+          "file": "NCP_R_C_FC780_execution_request_v6.json",
+          "bytes": 394459,
+          "sha256": "d529bcf0df883896f815b36c15c155832b9df736079906212b017c18d531dafc"
+        },
+        {
+          "file": "R_C_authorization_once_v6.json",
+          "bytes": 445,
+          "sha256": "14feca2aa613532ab462d5b748dfd9aedfd4ba6cf22fc20642aa1f1417f5158c"
+        },
+        {
+          "file": "R_C_runtime_once_v6.json",
+          "bytes": 227,
+          "sha256": "48b77efa4b43f9ff9dee42d5fbc17c95f69b9ed99ebb8a94303dccd09aa3c409"
+        }
+      ],
+      "empty_directories": [
+        "HF_HOME",
+        "MPLCONFIGDIR",
+        "TMPDIR",
+        "TRITON_CACHE_DIR",
+        "XDG_CACHE_HOME"
+      ],
+      "exit_code": 0,
+      "seconds": 447.80155949573964,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 0,
+        "exposures": 6240,
+        "dropped_positions": 60
+      }
+    },
+    "order_and_counts": {
+      "events_sha256": "1c4cbad7ed8d4172ca4039cc0263650677afa8494f420c437ca9689a1fb11b06",
+      "steps": 780,
+      "calls": {
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780
+      },
+      "epochs": 20,
+      "counts": {
+        "full_forward": 0,
+        "FC_forward": 780,
+        "loss": 780,
+        "backward": 780,
+        "optimizer_step": 780,
+        "autograd_grad": 0,
+        "exposures": 6240,
+        "dropped_positions": 60
+      },
+      "batch_content_keys_sha256": "a088302d237ad6a3a431368750b08c2fd5996565ed5ba3d3e4f5aa185238f79e"
+    },
+    "initial_and_rng": {
+      "initial_sha256": "272fe8938a9314c70ca9b88a52a77c48a60a99d220cff31fc798afc1d9f36411",
+      "initial_FC_keys": [
+        "decode_head.layer.fc1.bias",
+        "decode_head.layer.fc1.weight",
+        "decode_head.layer.fc2.bias",
+        "decode_head.layer.fc2.weight"
+      ],
+      "starting_rng_sha256": "c2e1dc2df35e167329d5b213dcdc1c779cd82b92c541626dc03d9f8bfe810325",
+      "RNG_values_match_frozen": true,
+      "empty_optimizer_state": true,
+      "CUDA_initialized": false
+    }
+  }
+}
