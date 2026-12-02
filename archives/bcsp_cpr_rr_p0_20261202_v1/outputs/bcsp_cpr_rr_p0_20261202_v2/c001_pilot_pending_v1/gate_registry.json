@@ -1,0 +1,962 @@
+{
+  "plan": {
+    "bytes": 27468,
+    "sha256": "2916eaf4ccaa6868b0ece2105df99c4a1316f2ed9beec2446f347a0a14031771"
+  },
+  "scope": "Full Fold C only; pilot checks contracts without efficacy verdict",
+  "bootstrap": {
+    "bytes": 336128,
+    "sha256": "65d7a200118dc5181e20fdac0e18aec9679148b3243c1d0f31f74c08ada76273"
+  },
+  "common_modules": [
+    "RR0",
+    "RR1",
+    "RR2"
+  ],
+  "atomic": [
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR3",
+      "metric": "reverse_A2_P95_mm",
+      "direction": "<=",
+      "threshold": -0.5,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR3",
+      "metric": "strict_improved",
+      "direction": ">=",
+      "threshold": 14,
+      "unit": "sources",
+      "aggregation": "strict_source_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR3",
+      "metric": "CI95_upper",
+      "direction": "<",
+      "threshold": 0,
+      "unit": "mm",
+      "aggregation": "frozen_paired_bootstrap"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR3",
+      "metric": "LOO_max",
+      "direction": "<",
+      "threshold": 0,
+      "unit": "mm",
+      "aggregation": "leave_one_source_out"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "CD_L1_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR6",
+      "metric": "severe_new",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR6",
+      "metric": "severe_total_delta",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": 2,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "strict_improved",
+      "direction": ">=",
+      "threshold": 14,
+      "unit": "sources",
+      "aggregation": "strict_source_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "CI95_lower",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "frozen_paired_bootstrap"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "LOO_min",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "leave_one_source_out"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "reverse_A2_P95_mm",
+      "direction": "<=",
+      "threshold": 0.5,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "far20",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "CD_L1_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR6",
+      "metric": "severe_new",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR6",
+      "metric": "severe_total_delta",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": 1,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "strict_improved",
+      "direction": ">=",
+      "threshold": 14,
+      "unit": "sources",
+      "aggregation": "strict_source_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "CI95_lower",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "frozen_paired_bootstrap"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "LOO_min",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "leave_one_source_out"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "reverse_A2_P95_mm",
+      "direction": "<=",
+      "threshold": 0.5,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "far20",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR5",
+      "metric": "E_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR5",
+      "metric": "J_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR5",
+      "metric": "CD_L1_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR6",
+      "metric": "severe_new",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "O-RR",
+      "reference": "O1",
+      "gate": "RR6",
+      "metric": "severe_total_delta",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR3",
+      "metric": "reverse_A2_P95_mm",
+      "direction": "<=",
+      "threshold": -0.5,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR3",
+      "metric": "strict_improved",
+      "direction": ">=",
+      "threshold": 14,
+      "unit": "sources",
+      "aggregation": "strict_source_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR3",
+      "metric": "CI95_upper",
+      "direction": "<",
+      "threshold": 0,
+      "unit": "mm",
+      "aggregation": "frozen_paired_bootstrap"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR3",
+      "metric": "LOO_max",
+      "direction": "<",
+      "threshold": 0,
+      "unit": "mm",
+      "aggregation": "leave_one_source_out"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "CD_L1_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR6",
+      "metric": "severe_new",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR6",
+      "metric": "severe_total_delta",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": 2,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "strict_improved",
+      "direction": ">=",
+      "threshold": 14,
+      "unit": "sources",
+      "aggregation": "strict_source_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "CI95_lower",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "frozen_paired_bootstrap"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR4",
+      "metric": "LOO_min",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "leave_one_source_out"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "reverse_A2_P95_mm",
+      "direction": "<=",
+      "threshold": 0.5,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "far20",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "E_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "N",
+      "gate": "RR5",
+      "metric": "J_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "CD_L1_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR6",
+      "metric": "severe_new",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR6",
+      "metric": "severe_total_delta",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": 1,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "strict_improved",
+      "direction": ">=",
+      "threshold": 14,
+      "unit": "sources",
+      "aggregation": "strict_source_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "CI95_lower",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "frozen_paired_bootstrap"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR4",
+      "metric": "LOO_min",
+      "direction": ">",
+      "threshold": 0,
+      "unit": "pp",
+      "aggregation": "leave_one_source_out"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "reverse_A2_P95_mm",
+      "direction": "<=",
+      "threshold": 0.5,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "far20",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "E_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_0.5",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_1",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_2",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "S",
+      "gate": "RR5",
+      "metric": "J_Cover_at_3",
+      "direction": ">=",
+      "threshold": -0.5,
+      "unit": "pp",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR5",
+      "metric": "E_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR5",
+      "metric": "J_P95_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR5",
+      "metric": "CD_L1_mm",
+      "direction": "<=",
+      "threshold": 0.25,
+      "unit": "mm",
+      "aggregation": "source_equal_mean"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR6",
+      "metric": "severe_new",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    },
+    {
+      "arm": "F-RR",
+      "reference": "F",
+      "gate": "RR6",
+      "metric": "severe_total_delta",
+      "direction": "<=",
+      "threshold": 0,
+      "unit": "cases",
+      "aggregation": "case_count"
+    }
+  ],
+  "legacy": {
+    "bytes": 32483,
+    "sha256": "1cbdb8cf309da482d078f358cbadcbaf65d42f97eb401ae4b35ce38197a3fe59"
+  }
+}

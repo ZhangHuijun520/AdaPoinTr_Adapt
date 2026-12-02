@@ -1,0 +1,134 @@
+{
+  "status": "PASS_FORMAL_READONLY_C001_PILOT_FREEZE",
+  "timestamp": "2026-12-02T17:36:58.755290+08:00",
+  "request": {
+    "bytes": 10630,
+    "sha256": "7d5f6eb8b540de0972601495d295ac6bf03a6af02cf614de75dd0fed5bc05ad7"
+  },
+  "authorization": {
+    "bytes": 165,
+    "sha256": "5895184250c68a8aca8e953f9d740bf232b1564995898c5019de3c003bcea959"
+  },
+  "pilot_json": {
+    "bytes": 8083,
+    "sha256": "8a9120fe0fb9bb66c1f6b96899d37ea89a7915e68d8c6c3b0764e9f5eddb3f16"
+  },
+  "arrays": {
+    "bytes": 2835030,
+    "sha256": "ec710b754d87de24f13a8d5c2891392e640078d3e0367bc25bb19735ada80f60"
+  },
+  "files_verified": 26,
+  "case": "train__001__bilateral",
+  "historical_dense_scores": 4,
+  "independently_recomputed_rr_scores": 2,
+  "model_calls": 0,
+  "updates": 0,
+  "phases_saved_s": {
+    "load": 0.2649999999994179,
+    "native_history": 0.9380000000019209,
+    "O1_count": 0.0,
+    "O1_score_and_parent_replay": 0.9369999999980791,
+    "O1_audit": 0.5,
+    "F_count": 0.0,
+    "F_score_and_parent_replay": 0.9530000000013388,
+    "F_audit": 0.5159999999996217,
+    "arrays_write_and_readback": 0.0319999999992433
+  },
+  "peak_sampled_rss_bytes": 121835520,
+  "findings": {
+    "O1": {
+      "counts": {
+        "line": 4.099656143564161,
+        "h": 772,
+        "k": 525,
+        "rejected_supported": 0,
+        "rejected_mate_high": 247,
+        "rejected_occupied": 0,
+        "h_after": 247,
+        "p95_before": 5.461186391966385,
+        "p95_after": 3.7355776380566703,
+        "far20_before": 0,
+        "far20_after": 0
+      },
+      "p95_vs_S_mm": 0.1359214944925089,
+      "cover_gain_vs_parent_pp": {
+        "E@0.5": 0.26462535825145805,
+        "J@0.5": 0.10637758978775136,
+        "E@1": 0.9147430203917186,
+        "J@1": 0.36472316498657603,
+        "E@2": 0.0,
+        "J@2": 0.0,
+        "E@3": 0.0,
+        "J@3": 0.0
+      },
+      "native_loss_pp": {
+        "E@0.5": 0.2820228731538031,
+        "J@0.5": 0.1469023858973709,
+        "E@1": 1.2086694563734417,
+        "J@1": 0.8763487158705232,
+        "E@2": 0.0,
+        "J@2": 0.0,
+        "E@3": 0.0,
+        "J@3": 0.0
+      },
+      "J2_vs_parent_pp": 0.0,
+      "CD_vs_parent_mm": -0.1151498919413032
+    },
+    "F": {
+      "counts": {
+        "line": 4.099656143564161,
+        "h": 866,
+        "k": 230,
+        "rejected_supported": 0,
+        "rejected_mate_high": 368,
+        "rejected_occupied": 268,
+        "h_after": 636,
+        "p95_before": 5.700615471295934,
+        "p95_after": 5.15301332310234,
+        "far20_before": 0,
+        "far20_after": 0
+      },
+      "p95_vs_S_mm": 1.5533571795381786,
+      "cover_gain_vs_parent_pp": {
+        "E@0.5": 0.12727655639083968,
+        "J@0.5": 0.08611519173294156,
+        "E@1": 0.45416670481911153,
+        "J@1": 0.2786079732536345,
+        "E@2": 0.009156586790707893,
+        "J@2": 0.1317055873562636,
+        "E@3": 0.0,
+        "J@3": 0.0
+      },
+      "native_loss_pp": {
+        "E@0.5": 2.7964216058821907,
+        "J@0.5": 1.0941694949597285,
+        "E@1": 7.881989909441354,
+        "J@1": 4.209513195886733,
+        "E@2": 0.3818296691725191,
+        "J@2": 0.6230687401854009,
+        "E@3": 0.04028898187911472,
+        "J@3": 0.10637758978775136
+      },
+      "J2_vs_parent_pp": 0.1317055873562678,
+      "CD_vs_parent_mm": -0.05431830930064652
+    }
+  },
+  "budget": {
+    "cap_s": 1800,
+    "pilot_s": 4.406999999999243,
+    "audit_measured_s": 1.6337715000045137,
+    "case_multiplier_sum": 126.64481925449812,
+    "max_case_multiplier": 2.180582858304597,
+    "estimate_remaining_execution_s": 725.5608339908206,
+    "estimate_remaining_independent_audit_s": 254.8155654731779,
+    "extra_reserve_s": 120,
+    "estimate_remaining_total_s": 1100.3763994639985,
+    "maximum_prior_active_seconds_for_fit": 699.6236005360015,
+    "memory_available_bytes": 9450188800,
+    "disk_free_bytes": 371856150528,
+    "caveat": "Projection uses a single specimen and byte-ratio proxies. Historical RR-a active timer was not persisted. Freeze the known cumulative usage before full-fold authorization."
+  },
+  "limits": "Resource receipt has aggregate phase time and sampled RSS; no per-sample timestamps or separate RNG snapshot were produced. The path is deterministic and CPU only.",
+  "whole_fold_executed": false,
+  "whole_fold_authorized": false
+}
