@@ -1,0 +1,129 @@
+{
+  "status": "PASS_FORMAL_CPR_P0B_READONLY_FREEZE",
+  "request_sha256": "a7677866bfa1c5f8507044312bfa0649752208a64d2b3065417e82c1bcd71f19",
+  "auditor": {
+    "bytes": 18200,
+    "sha256": "d422b2c8229f5f8d5200583685cbe52c87652a4dfbf4ded42eb4510cf49645d1"
+  },
+  "files": [
+    {
+      "bytes": 15173544,
+      "sha256": "b811fc96e0205a7e518fc607d85e1e3a8667410aeca71e16537377db942501a1"
+    },
+    {
+      "bytes": 127717,
+      "sha256": "8305d68a53ad2fd190725b4ac21fc613f904616490f08ae13dd0d0832885aeb0"
+    },
+    {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 179,
+      "sha256": "14780190f1568ce4ed7d5ee3baec38735e5fd087b8899a165edeae9779f8524a"
+    },
+    {
+      "bytes": 360,
+      "sha256": "7987b5978da61ecb0f26e67ad2821028f7ced1d797961491023a925402ca2d45"
+    },
+    {
+      "bytes": 14775356,
+      "sha256": "3945bb27f597d8fde4e02b4c7ba830e352f7870565920c442bc10fd9e2f45ac5"
+    },
+    {
+      "bytes": 102681,
+      "sha256": "00e50ff6db92618d802d367166e7e41b96167367d3cca6ae26e8ef89d3ac94dd"
+    },
+    {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "cases": {
+    "C": {
+      "case_id": "train__001__bilateral",
+      "scores": 11,
+      "accepted_swaps": {
+        "O1": 636,
+        "O2": 135,
+        "C1": 0,
+        "O3": 0,
+        "C2": 0
+      },
+      "edges": 2822497,
+      "arrays_bytes": 15173544,
+      "times": {
+        "load": 0.26600000000144064,
+        "historical_score_replay": 0.7649999999994179,
+        "graph_and_risk_audit": 1.0630000000001019,
+        "FPS": 1.0619999999998981,
+        "O1": 3.9539999999997235,
+        "O2": 31.218000000000757,
+        "C1": 1.0469999999986612,
+        "O3": 3.5,
+        "C2": 3.235000000000582,
+        "independent_final_scoring_audit": 4.125
+      },
+      "seconds": 52.25,
+      "sampled_peak_rss": 162754560,
+      "audit_seconds": 5.232497099999819
+    },
+    "D": {
+      "case_id": "train__004__bilateral",
+      "scores": 11,
+      "accepted_swaps": {
+        "O1": 449,
+        "O2": 103,
+        "C1": 0,
+        "O3": 0,
+        "C2": 0
+      },
+      "edges": 3055521,
+      "arrays_bytes": 14775356,
+      "times": {
+        "load": 0.26599999999962165,
+        "historical_score_replay": 0.7340000000003783,
+        "graph_and_risk_audit": 1.0789999999997235,
+        "FPS": 1.0619999999998981,
+        "O1": 4.0,
+        "O2": 26.28100000000086,
+        "C1": 1.109999999998763,
+        "O3": 3.6560000000008586,
+        "C2": 3.42200000000048,
+        "independent_final_scoring_audit": 3.9219999999986612
+      },
+      "seconds": 47.5619999999999,
+      "sampled_peak_rss": 162287616,
+      "audit_seconds": 5.125496500000736
+    }
+  },
+  "scoring_rows": 22,
+  "forecast": {
+    "O1_or_F": {
+      "case_seconds": 13.25,
+      "remaining_work_seconds": 1851.4000000000003,
+      "audit_reserve_seconds": 707.4336079199755,
+      "total_seconds": 2611.0836079199757,
+      "fits_5400": true
+    },
+    "O2_with_C1": {
+      "case_seconds": 45.51499999999942,
+      "remaining_work_seconds": 6213.627999999922,
+      "audit_reserve_seconds": 1553.4069999999806,
+      "total_seconds": 7819.284999999903,
+      "fits_5400": false
+    },
+    "O3_with_C2": {
+      "case_seconds": 52.25,
+      "remaining_work_seconds": 7124.200000000001,
+      "audit_reserve_seconds": 1781.0500000000002,
+      "total_seconds": 8957.5,
+      "fits_5400": false
+    }
+  },
+  "real_model_calls": 0,
+  "original_files_modified": 0,
+  "whole_fold_authorized": false,
+  "scientific_gate_executed": false,
+  "caveat": "Two-case timing extrapolation, full budget path needs fresh resource checks. Accepted swaps checked, not all rejected proposals replayed."
+}
