@@ -1,0 +1,212 @@
+{
+  "status": "PASS_READONLY_FAILURE_AUDIT_CAUSE_IDENTIFIED",
+  "pilot_status": "FAILED_BEFORE_SELECTION_AND_SCORING",
+  "case_id": "train__001__bilateral",
+  "fold": "C",
+  "request": {
+    "path": ".\\outputs\\bcsp_cpr_gr_p0_20261202_v2\\gr_b_c001_pending_v1\\GR_B_C001_dual_arm_execution_request_v1.json",
+    "bytes": 14265,
+    "sha256": "f2a75fa39713ad75dcfae7cec8ac8255448e482f0d9176ec76ceb7251c0e5532"
+  },
+  "authorization": {
+    "path": ".\\outputs\\bcsp_cpr_gr_p0_20261202_v2\\gr_b_c001_pending_v1\\GR_B_C001_user_authorization_v1.json",
+    "bytes": 169,
+    "sha256": "0b7b9437ee5f9e4edaac7b1e2ca457743d372eb610fd336de98924d983322a36"
+  },
+  "failure": {
+    "path": ".\\outputs\\bcsp_cpr_gr_p0_20261202_v2\\gr_b_c001_pending_v1\\once_C001_v1\\failure.json",
+    "bytes": 353,
+    "sha256": "6a94f00ccdc6ef9c2e7aff2c33cd5970db2d6ed976be3ed8593ddae98b634f0e"
+  },
+  "frozen_bindings_verified": 28,
+  "failure_report": {
+    "reason": "frozen parent and native coverage",
+    "request_sha256": "f2a75fa39713ad75dcfae7cec8ac8255448e482f0d9176ec76ceb7251c0e5532",
+    "phases_s": {
+      "asset_hashes_and_identity": 0.14099999999962165,
+      "asset_and_world_load": 0.3280000000013388
+    },
+    "resources": {
+      "rss_peak_bytes": 124579840,
+      "minimum_disk_bytes": 371137011712
+    },
+    "total_s": 0.9840000000003783
+  },
+  "result_files": [
+    "failure.json"
+  ],
+  "parent_ids": 8192,
+  "retained_ids": 7556,
+  "removed_empty_3mm": 636,
+  "faces": 128952,
+  "edges": 2822497,
+  "native_stored_shape": [
+    2,
+    128952
+  ],
+  "native_reconstructed_shape": [
+    4,
+    128952
+  ],
+  "stored_N_true_counts": [
+    103536,
+    121563
+  ],
+  "four_threshold_N_true_counts": [
+    6163,
+    37047,
+    103536,
+    121563
+  ],
+  "by_threshold": {
+    "0.5": {
+      "base_missing_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_extra_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_missing_F": {
+        "E": 0,
+        "J": 0
+      },
+      "native_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "F_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "stored_N_vs_distance": null
+    },
+    "1.0": {
+      "base_missing_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_extra_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_missing_F": {
+        "E": 0,
+        "J": 0
+      },
+      "native_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "F_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "stored_N_vs_distance": null
+    },
+    "2.0": {
+      "base_missing_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_extra_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_missing_F": {
+        "E": 0,
+        "J": 0
+      },
+      "native_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "F_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "stored_N_vs_distance": {
+        "E": 0,
+        "J": 0
+      }
+    },
+    "3.0": {
+      "base_missing_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_extra_FRR": {
+        "E": 0,
+        "J": 0
+      },
+      "base_missing_F": {
+        "E": 0,
+        "J": 0
+      },
+      "native_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "F_CSR_vs_distance": {
+        "E": 0,
+        "J": 0
+      },
+      "stored_N_vs_distance": {
+        "E": 0,
+        "J": 0
+      }
+    }
+  },
+  "assertions": {
+    "retained_coverage_equals_FRR": {
+      "status": "PASS",
+      "thresholds_mm": [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      "differing_faces": 0
+    },
+    "stored_native_equals_four_threshold_native": {
+      "status": "FAIL_SCHEMA_MISMATCH",
+      "stored_thresholds_mm": [
+        2,
+        3
+      ],
+      "gr_thresholds_mm": [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      "shared_threshold_differing_faces": 0
+    },
+    "retained_coverage_contains_F": {
+      "status": "PASS",
+      "thresholds_mm": [
+        0.5,
+        1,
+        2,
+        3
+      ],
+      "missing_faces": 0
+    }
+  },
+  "cause": {
+    "entry": "local_tools/cpr_gr_p0_c001_once_v1.py:117",
+    "mother_thresholds": "local_tools/cpr_p0_core_v1.py:10",
+    "mother_saved_array": "local_tools/cpr_p0_pilot_v2.py:280",
+    "description": "The entry compared the two-row historical N cache to a four-row bitmap derived from frozen distance_N. Both historical rows agree bit-for-bit at 2 and 3 mm. The four-row bitmap also agrees bit-for-bit with rethresholded N CSR coverage. The synthetic production-entry fixture serialized four rows, masking the historical layout mismatch."
+  },
+  "execution": {
+    "new_GR_selections": 0,
+    "new_scores": 0,
+    "new_model_calls": 0,
+    "retries": 0,
+    "original_evidence_writes": 0
+  },
+  "read_only_replay": "The check reused the fixed C001 frozen candidate arrays, candidate-to-A1 CSR and saved N, F and F-RR distances. No new nearest-neighbor searches or candidate exchanges were performed.",
+  "proposed_next_change": "Validate the frozen two-row N cache against thresholds 2 and 3, reconstruct all four working rows from distance_N, split the three assertions, and regression-test the two-row parent format, corrupted shared masks and independent assertion messages before creating a fresh request."
+}

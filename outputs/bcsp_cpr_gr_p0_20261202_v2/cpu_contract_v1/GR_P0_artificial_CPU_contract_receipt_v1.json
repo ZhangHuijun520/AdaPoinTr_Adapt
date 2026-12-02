@@ -1,0 +1,39 @@
+{
+  "phase": "GR-a isolated implementation and artificial CPU contract",
+  "status": "PASS",
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "thread_environment": {"OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}
+  },
+  "bindings": {
+    "formal_plan_v2_sha256": "87c8a55b3589f6f94d93d545b80cc3473086091929a127538464db5d583ca01f",
+    "GR_A_FoldC_asset_manifest_v1_sha256": "ef9aca2f584fd167a7df7309a2a926ddd5a5fadc0dfe863abbc6a565c91ad0ca",
+    "GR_A_formal_readonly_freeze_receipt_v1_sha256": "ace344cce4969897605b593e98a763ee57747079993ac5c088495df628f18498",
+    "local_tools/cpr_gr_p0_core_v1.py": "81fa90e2e45085036f4016e9643c9f2f8405ed2b23360f53694049ec841e92a9",
+    "local_tools/verify_cpr_gr_p0_cpu_v1.py": "9927c46a45e559069858a05b701db8e0b99b681be67fe994efeecfcdfbe351eb"
+  },
+  "verification": {
+    "exit_code": 0,
+    "graphs": 36,
+    "independently_replayed_greedy_steps": 756,
+    "area_bounds": 3024,
+    "subset_bound_checks": 27648,
+    "edge_cases": [
+      "closed 0.5/1/2/3 mm thresholds, adjacent FP64 values and missing rows",
+      "legacy 2 mm flags, duplicate edge and out-of-radius rejection",
+      "8192 unique output IDs, coincident candidate coordinates, k=0 and k<h",
+      "409/410 high-count boundary, exact equality to the risk line, parent F provenance",
+      "exact area conversion including overflow fallback",
+      "risk order ties, independent exhaustive greedy replay and tampered key rejection"
+    ]
+  },
+  "scope": {
+    "real_case_data_used_in_tests": 0,
+    "real_selections": 0,
+    "real_scores": 0,
+    "model_calls": 0,
+    "training_updates": 0,
+    "pending": ["C001 runner", "independent real-coordinate scoring and replay", "file and resource guards", "real pilot request"]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "status": "PASS_FORMAL_READONLY_FREEZE_AUDIT",
+  "stage": "GR-b",
+  "request": {
+    "path": ".\\outputs\\bcsp_cpr_gr_p0_20261202_v2\\gr_b_c001_pending_v2\\GR_B_C001_dual_arm_execution_request_v2.json",
+    "bytes": 14924,
+    "sha256": "3a2a3c34829200c5c226e714a3f1761f708a492747383f438ca0ae10a1aa5a44"
+  },
+  "authorization": {
+    "path": ".\\outputs\\bcsp_cpr_gr_p0_20261202_v2\\gr_b_c001_pending_v2\\GR_B_C001_user_authorization_v2.json",
+    "bytes": 169,
+    "sha256": "47b40784aaf43be2600732b967b43b1be60ef8cb82f844001d76ebeb58f52eff"
+  },
+  "outputs": [
+    {
+      "path": ".\\outputs\\bcsp_cpr_gr_p0_20261202_v2\\gr_b_c001_pending_v2\\once_C001_v2\\arrays.npz",
+      "bytes": 4089181,
+      "sha256": "d85125becc7a7751e28ae5501677d90adbc115b127f8dfa1e2e49ad3a5ef5735"
+    },
+    {
+      "path": ".\\outputs\\bcsp_cpr_gr_p0_20261202_v2\\gr_b_c001_pending_v2\\once_C001_v2\\pilot.json",
+      "bytes": 133312,
+      "sha256": "b07bb16ba4ca72903a09610322aedb775deaa003e6e833b616e3f862029429fb"
+    }
+  ],
+  "frozen_file_bindings": 30,
+  "case_id": "train__001__bilateral",
+  "counts": {
+    "line": 4.099656143564161,
+    "h": 636,
+    "q": 227,
+    "k": 636,
+    "A": 7714,
+    "A_S": 3989
+  },
+  "certificates_verified": 636,
+  "exact_area_bounds_verified": 6,
+  "independent_eligible_edges": 1520748,
+  "resource_limits": {
+    "seconds": 180,
+    "ram_bytes": 8589934592,
+    "disk_bytes": 4294967296,
+    "rss_bytes": 4294967296,
+    "output_bytes": 67108864
+  },
+  "resources": {
+    "rss_peak_bytes": 156499968,
+    "minimum_disk_bytes": 371132854272
+  },
+  "reported_wallclock_seconds": 8.390999999999622,
+  "phases_s": {
+    "asset_hashes_and_identity": 0.125,
+    "asset_and_world_load": 0.3279999999977008,
+    "graph_exchange_and_bounds": 0.9070000000028813,
+    "GR-R_select": 0,
+    "GR-C_select": 0.5619999999980791,
+    "independent_exchange_edges_and_ranking": 3.125,
+    "historical_replay": 1.7030000000013388,
+    "GR-R_primary_score": 0.4529999999977008,
+    "GR-R_independent_score_and_geometry": 0.2820000000028813,
+    "GR-C_primary_score": 0.4679999999971187,
+    "GR-C_independent_score_and_geometry": 0.15700000000288128,
+    "array_pack_and_publish": 0.25
+  },
+  "execution_counts": {
+    "cases": 1,
+    "primary_scores": 2,
+    "independent_scores": 2,
+    "model_calls": 0,
+    "fc_replays": 0,
+    "optimizer_steps": 0
+  },
+  "source_artifact_files": [
+    "arrays.npz",
+    "pilot.json"
+  ],
+  "checks": {
+    "arm_IDs": "Exactly 8192 distinct IDs per arm. Normalized and world coordinates match frozen N/S donor rows byte for byte.",
+    "shared_exchange": "Same verified removal and eligibility contract for both arms. All 636 removed rows have empty 3 mm support.",
+    "coverage": "All eight E/J parent coverage bitmaps are contained. Native loss does not increase at any threshold.",
+    "reverse_risk": "Zero rows above the C001 risk line in both arms. Rank-wise A2 and far20 protection verified.",
+    "certificate": "Independent reverse-incidence replay on reclassified frozen CSR edges checked 636 selected IDs, exact lexicographic keys, and each reported remaining bound against the independently recomputed best competing key.",
+    "score": "For each arm, 15 dense fields were independently recomputed from saved distances and coordinates, and matched both stored scorer outputs within absolute 1e-8. Also checked severe flag, CD directions, E/J transitions, fixed 5% tails and the original coarse score provenance.",
+    "resource": "Verified exact set of 12 logged stages, nonnegative time and quota compliance. Peak RSS is the run's sampled value."
+  },
+  "activity": {
+    "new_nearest_neighbor_queries": 0,
+    "new_materialized_point_sets": 0,
+    "new_scoring_runs": 0,
+    "new_model_calls": 0,
+    "original_evidence_modified": 0
+  },
+  "reuse": "C001 is eligible for hash-verified reuse in a separately prepared fold-wide request. No fold-wide resource or efficacy decision was performed."
+}
