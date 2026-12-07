@@ -1,0 +1,1142 @@
+{
+  "status": "BOUNDED_STATIC_IMPORT_CHAIN_AUDIT",
+  "source_commit": "a094733f127b9be888aa8728d41cca3dd9b36394",
+  "source_archive_sha256": "fe0bbb12116a733c1170a3fbd040264b83ce0707e18a9c3f28a0fa87313aba50",
+  "matched_source_files": 24,
+  "reachable_files": {
+    "optim.py": {
+      "import_sites": [
+        {
+          "site": "optim.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:2",
+          "statement": "import trimesh",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:3",
+          "statement": "import shutil, argparse, time, os, glob",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:5",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:6",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:7",
+          "statement": "from torch.utils.tensorboard import SummaryWriter",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:8",
+          "statement": "from torchvision.utils import save_image",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:9",
+          "statement": "from torchvision.io import write_video",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:11",
+          "statement": "from src.optimization import Trainer",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:12",
+          "statement": "from src.utils import load_config, update_config, initialize_logger, get_learning_rate_schedules, adjust_learning_rate, AverageMeter, update_optimizer, export_pointcloud",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:15",
+          "statement": "from skimage import measure",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:16",
+          "statement": "from plyfile import PlyData",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:17",
+          "statement": "from pytorch3d.ops import sample_points_from_meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:18",
+          "statement": "from pytorch3d.io import load_objs_as_meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:19",
+          "statement": "from pytorch3d.structures import Meshes",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/optimization.py",
+        "src/utils.py"
+      ],
+      "dynamic_calls": []
+    },
+    "src/__init__.py": {
+      "import_sites": [],
+      "local_edges": [],
+      "dynamic_calls": []
+    },
+    "src/optimization.py": {
+      "import_sites": [
+        {
+          "site": "src/optimization.py:1",
+          "statement": "import time, os",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:2",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:3",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:4",
+          "statement": "from torch.nn import functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:5",
+          "statement": "import trimesh",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:7",
+          "statement": "from src.dpsr import DPSR",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:8",
+          "statement": "from src.model import PSR2Mesh",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:9",
+          "statement": "from src.utils import grid_interp, verts_on_largest_mesh, export_pointcloud, mc_from_psr, GaussianSmoothing",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:11",
+          "statement": "from src.visualize import visualize_points_mesh, visualize_psr_grid, visualize_mesh_phong, render_rgb",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:13",
+          "statement": "from torchvision.utils import save_image",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:14",
+          "statement": "from torchvision.io import write_video",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:15",
+          "statement": "from pytorch3d.loss import chamfer_distance",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:16",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/dpsr.py",
+        "src/model.py",
+        "src/utils.py",
+        "src/visualize.py"
+      ],
+      "dynamic_calls": [
+        {
+          "line": 260,
+          "expression": "renderer.eval()"
+        },
+        {
+          "line": 280,
+          "expression": "model.rendering_network.eval()"
+        }
+      ]
+    },
+    "src/utils.py": {
+      "import_sites": [
+        {
+          "site": "src/utils.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:2",
+          "statement": "import io, os, logging, urllib",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:3",
+          "statement": "import yaml",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:4",
+          "statement": "import trimesh",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:5",
+          "statement": "import imageio",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:6",
+          "statement": "import numbers",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:7",
+          "statement": "import math",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:8",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:9",
+          "statement": "from collections import OrderedDict",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:10",
+          "statement": "from plyfile import PlyData",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:11",
+          "statement": "from torch import nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:12",
+          "statement": "from torch.nn import functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:13",
+          "statement": "from torch.utils import model_zoo",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:14",
+          "statement": "from skimage import measure, img_as_float32",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:15",
+          "statement": "from pytorch3d.structures import Meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:16",
+          "statement": "from pytorch3d.renderer import PerspectiveCameras, rasterize_meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:17",
+          "statement": "from igl import adjacency_matrix, connected_components",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:18",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [],
+      "dynamic_calls": []
+    },
+    "src/dpsr.py": {
+      "import_sites": [
+        {
+          "site": "src/dpsr.py:2",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:3",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:4",
+          "statement": "from src.utils import spec_gaussian_filter, fftfreqs, img, grid_interp, point_rasterize",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:5",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:6",
+          "statement": "import torch.fft",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/utils.py"
+      ],
+      "dynamic_calls": []
+    },
+    "src/model.py": {
+      "import_sites": [
+        {
+          "site": "src/model.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:2",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:3",
+          "statement": "import time",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:4",
+          "statement": "from src.utils import point_rasterize, grid_interp, mc_from_psr, calc_inters_points",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:6",
+          "statement": "from src.dpsr import DPSR",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:7",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:8",
+          "statement": "from src.network import encoder_dict, decoder_dict",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:9",
+          "statement": "from src.network.utils import map2local",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/dpsr.py",
+        "src/network/__init__.py",
+        "src/network/utils.py",
+        "src/utils.py"
+      ],
+      "dynamic_calls": []
+    },
+    "src/visualize.py": {
+      "import_sites": [
+        {
+          "site": "src/visualize.py:1",
+          "statement": "import os",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:2",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:3",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:4",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:5",
+          "statement": "import matplotlib.pyplot as plt",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:6",
+          "statement": "from skimage import measure",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:7",
+          "statement": "from src.utils import calc_inters_points, grid_interp",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:8",
+          "statement": "from scipy import ndimage",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:9",
+          "statement": "from tqdm import trange",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:10",
+          "statement": "from torchvision.utils import save_image",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:11",
+          "statement": "from pdb import set_trace as st",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/utils.py"
+      ],
+      "dynamic_calls": []
+    },
+    "src/network/__init__.py": {
+      "import_sites": [
+        {
+          "site": "src/network/__init__.py:1",
+          "statement": "from src.network import encoder, decoder",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/network/__init__.py",
+        "src/network/decoder.py",
+        "src/network/encoder.py"
+      ],
+      "dynamic_calls": []
+    },
+    "src/network/utils.py": {
+      "import_sites": [
+        {
+          "site": "src/network/utils.py:3",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/utils.py:4",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [],
+      "dynamic_calls": []
+    },
+    "src/network/decoder.py": {
+      "import_sites": [
+        {
+          "site": "src/network/decoder.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:2",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:3",
+          "statement": "import torch.nn.functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:4",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:5",
+          "statement": "from ipdb import set_trace as st",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:6",
+          "statement": "from src.network.utils import normalize_3d_coordinate, ResnetBlockFC, normalize_coordinate",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/network/__init__.py",
+        "src/network/utils.py"
+      ],
+      "dynamic_calls": []
+    },
+    "src/network/encoder.py": {
+      "import_sites": [
+        {
+          "site": "src/network/encoder.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:2",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:3",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:4",
+          "statement": "from src.network.unet3d import UNet3D",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:5",
+          "statement": "from src.network.unet import UNet",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:6",
+          "statement": "from ipdb import set_trace as st",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:7",
+          "statement": "from torch_scatter import scatter_mean, scatter_max",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:8",
+          "statement": "from src.network.utils import get_embedder, normalize_3d_coordinate, coordinate2index, ResnetBlockFC, normalize_coordinate",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/network/__init__.py",
+        "src/network/unet.py",
+        "src/network/unet3d.py",
+        "src/network/utils.py"
+      ],
+      "dynamic_calls": []
+    },
+    "src/network/unet.py": {
+      "import_sites": [
+        {
+          "site": "src/network/unet.py:6",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:7",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:8",
+          "statement": "import torch.nn.functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:9",
+          "statement": "from torch.nn import init",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:10",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [],
+      "dynamic_calls": []
+    },
+    "src/network/unet3d.py": {
+      "import_sites": [
+        {
+          "site": "src/network/unet3d.py:5",
+          "statement": "import importlib",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:6",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:7",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:8",
+          "statement": "from torch.nn import functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:9",
+          "statement": "from functools import partial",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:10",
+          "statement": "from src.network.utils import get_embedder",
+          "context": "import_time"
+        }
+      ],
+      "local_edges": [
+        "src/__init__.py",
+        "src/network/__init__.py",
+        "src/network/utils.py"
+      ],
+      "dynamic_calls": [
+        {
+          "line": 527,
+          "expression": "importlib.import_module('pytorch3dunet.unet3d.model')"
+        }
+      ]
+    }
+  },
+  "reachability_count": 13,
+  "deferred_import_sites": [
+    {
+      "site": "optim.py:135",
+      "statement": "from src.dpsr import DPSR",
+      "context": "deferred_function"
+    },
+    {
+      "site": "src/network/unet3d.py:551",
+      "statement": "import numpy as np",
+      "context": "main_guard"
+    },
+    {
+      "site": "src/network/unet3d.py:552",
+      "statement": "import torch",
+      "context": "main_guard"
+    }
+  ],
+  "top_level_third_party_imports": {
+    "igl": {
+      "installed": [
+        "2.5.1",
+        true
+      ],
+      "sites": [
+        {
+          "site": "src/utils.py:17",
+          "statement": "from igl import adjacency_matrix, connected_components",
+          "context": "import_time"
+        }
+      ]
+    },
+    "imageio": {
+      "installed": [
+        "2.34.2",
+        true
+      ],
+      "sites": [
+        {
+          "site": "src/utils.py:5",
+          "statement": "import imageio",
+          "context": "import_time"
+        }
+      ]
+    },
+    "ipdb": {
+      "installed": [
+        null,
+        false
+      ],
+      "sites": [
+        {
+          "site": "src/network/decoder.py:5",
+          "statement": "from ipdb import set_trace as st",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:6",
+          "statement": "from ipdb import set_trace as st",
+          "context": "import_time"
+        }
+      ]
+    },
+    "matplotlib": {
+      "installed": [
+        "3.8.4",
+        true
+      ],
+      "sites": [
+        {
+          "site": "src/visualize.py:5",
+          "statement": "import matplotlib.pyplot as plt",
+          "context": "import_time"
+        }
+      ]
+    },
+    "numpy": {
+      "installed": [
+        "1.26.4",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:5",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:2",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:8",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:5",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:2",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:3",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:4",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:3",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:10",
+          "statement": "import numpy as np",
+          "context": "import_time"
+        }
+      ]
+    },
+    "open3d": {
+      "installed": [
+        "0.19.0",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:6",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:16",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:18",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:4",
+          "statement": "import open3d as o3d",
+          "context": "import_time"
+        }
+      ]
+    },
+    "plyfile": {
+      "installed": [
+        "1.0.3",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:16",
+          "statement": "from plyfile import PlyData",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:10",
+          "statement": "from plyfile import PlyData",
+          "context": "import_time"
+        }
+      ]
+    },
+    "pytorch3d": {
+      "installed": [
+        "0.7.8",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:17",
+          "statement": "from pytorch3d.ops import sample_points_from_meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:18",
+          "statement": "from pytorch3d.io import load_objs_as_meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:19",
+          "statement": "from pytorch3d.structures import Meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:15",
+          "statement": "from pytorch3d.loss import chamfer_distance",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:15",
+          "statement": "from pytorch3d.structures import Meshes",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:16",
+          "statement": "from pytorch3d.renderer import PerspectiveCameras, rasterize_meshes",
+          "context": "import_time"
+        }
+      ]
+    },
+    "scipy": {
+      "installed": [
+        "1.11.4",
+        true
+      ],
+      "sites": [
+        {
+          "site": "src/visualize.py:8",
+          "statement": "from scipy import ndimage",
+          "context": "import_time"
+        }
+      ]
+    },
+    "skimage": {
+      "installed": [
+        "0.22.0",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:15",
+          "statement": "from skimage import measure",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:14",
+          "statement": "from skimage import measure, img_as_float32",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:6",
+          "statement": "from skimage import measure",
+          "context": "import_time"
+        }
+      ]
+    },
+    "torch": {
+      "installed": [
+        "2.4.1+cu118",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:7",
+          "statement": "from torch.utils.tensorboard import SummaryWriter",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:3",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:4",
+          "statement": "from torch.nn import functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:11",
+          "statement": "from torch import nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:12",
+          "statement": "from torch.nn import functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:13",
+          "statement": "from torch.utils import model_zoo",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:2",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:3",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/dpsr.py:6",
+          "statement": "import torch.fft",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/model.py:7",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:2",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/utils.py:3",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/utils.py:4",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:2",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/decoder.py:3",
+          "statement": "import torch.nn.functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:1",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/encoder.py:2",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:6",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:7",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:8",
+          "statement": "import torch.nn.functional as F",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet.py:9",
+          "statement": "from torch.nn import init",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:6",
+          "statement": "import torch",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:7",
+          "statement": "import torch.nn as nn",
+          "context": "import_time"
+        },
+        {
+          "site": "src/network/unet3d.py:8",
+          "statement": "from torch.nn import functional as F",
+          "context": "import_time"
+        }
+      ]
+    },
+    "torch_scatter": {
+      "installed": [
+        "2.1.2+pt24cu118",
+        true
+      ],
+      "sites": [
+        {
+          "site": "src/network/encoder.py:7",
+          "statement": "from torch_scatter import scatter_mean, scatter_max",
+          "context": "import_time"
+        }
+      ]
+    },
+    "torchvision": {
+      "installed": [
+        "0.19.1+cu118",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:8",
+          "statement": "from torchvision.utils import save_image",
+          "context": "import_time"
+        },
+        {
+          "site": "optim.py:9",
+          "statement": "from torchvision.io import write_video",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:13",
+          "statement": "from torchvision.utils import save_image",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:14",
+          "statement": "from torchvision.io import write_video",
+          "context": "import_time"
+        },
+        {
+          "site": "src/visualize.py:10",
+          "statement": "from torchvision.utils import save_image",
+          "context": "import_time"
+        }
+      ]
+    },
+    "tqdm": {
+      "installed": [
+        "4.67.1",
+        true
+      ],
+      "sites": [
+        {
+          "site": "src/visualize.py:9",
+          "statement": "from tqdm import trange",
+          "context": "import_time"
+        }
+      ]
+    },
+    "trimesh": {
+      "installed": [
+        "3.23.5",
+        true
+      ],
+      "sites": [
+        {
+          "site": "optim.py:2",
+          "statement": "import trimesh",
+          "context": "import_time"
+        },
+        {
+          "site": "src/optimization.py:5",
+          "statement": "import trimesh",
+          "context": "import_time"
+        },
+        {
+          "site": "src/utils.py:4",
+          "statement": "import trimesh",
+          "context": "import_time"
+        }
+      ]
+    },
+    "yaml": {
+      "installed": [
+        "6.0.2",
+        true
+      ],
+      "sites": [
+        {
+          "site": "src/utils.py:3",
+          "statement": "import yaml",
+          "context": "import_time"
+        }
+      ]
+    }
+  },
+  "missing_required_top_level": [
+    "ipdb"
+  ],
+  "untraversed_sap_files": [
+    "src/config.py",
+    "src/data/__init__.py",
+    "src/data/core.py",
+    "src/data/fields.py",
+    "src/data/transforms.py",
+    "src/data_loader.py",
+    "src/eval.py",
+    "src/generation.py",
+    "src/model_rgb.py",
+    "src/network/net_rgb.py",
+    "src/training.py"
+  ],
+  "note": "No import of SAP or third-party package was executed. Dynamic or deferred branches require execution evidence.",
+  "remote_writes": 0,
+  "remote_import_calls": 0
+}

@@ -1,0 +1,40 @@
+{
+  "status": "EXECUTION_ROLE_CONFLICT",
+  "S0_batch8_first_bound": [
+    "train__112__random_1",
+    "train__035__bilateral",
+    "train__110__random_2",
+    "train__055__bilateral",
+    "train__006__random_2",
+    "train__085__random_1",
+    "train__081__parietotemporal",
+    "train__009__frontoorbital"
+  ],
+  "S0_first_batch_HO_overlap": [
+    "train__112__random_1"
+  ],
+  "S0_earliest_whole_batch_disjoint_candidate": {
+    "epoch": 0,
+    "step_1based": 3,
+    "ordered_cases": [
+      "train__047__parietotemporal",
+      "train__028__parietotemporal",
+      "train__089__frontoorbital",
+      "train__034__bilateral",
+      "train__099__frontoorbital",
+      "train__006__random_1",
+      "train__026__parietotemporal",
+      "train__102__frontoorbital"
+    ],
+    "approved": false
+  },
+  "full_training_fixed_membership": {
+    "C_HO_cases": 30,
+    "D_HO_cases": 30
+  },
+  "rule": "Keep HO sealed for all new reads pending role clarification. A disjoint S0 batch can be separately frozen for bounded S0. S1 needs explicit role resolution before any 315-case run.",
+  "alternatives": [
+    "Separate training-only role for HO-derived D/F training arrays from held-out GEO bridge scoring/labels with explicit scope and disclosure.",
+    "Preserve strict no-HO-geometry access and revise both folds to a new common non-HO training roster, order and exposure budget before comparisons."
+  ]
+}

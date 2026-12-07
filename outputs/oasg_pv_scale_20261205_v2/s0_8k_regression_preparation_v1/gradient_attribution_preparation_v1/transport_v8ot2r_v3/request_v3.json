@@ -1,0 +1,58 @@
+{
+  "schema": "PV_SCALE_S0_GRAD_ATTR_ONCE_V2",
+  "status": "PENDING_EXPLICIT_AUTHORIZATION",
+  "hostname": "shu-common-25721452-notebook-v8ot2r-0",
+  "gpu_uuid": "GPU-34a1b996-2bd7-88e6-9dca-164b718caea6",
+  "gpu_driver": "570.190",
+  "stage": "/tmp/pv_scale_s0_grad_attr_v8ot2r_v2",
+  "output": "/home/jovyan/pv_scale_s0_grad_attr_v2",
+  "previous_request_sha256": "11e2519da1a8ca353b2694b76b18bc47ddc382879ef35dfa209f69284c66c8ce",
+  "previous_completion_sha256": "e59bc67dc1c7559052db275e264e790381af0e980aba9d0e04e3745db84c73e9",
+  "counts": {
+    "training_forward": 1,
+    "historical_coordinate_terms": 2,
+    "autograd_grad": 6,
+    "parameter_gradient_calls": 0,
+    "optimizer_step": 0
+  },
+  "limits": {
+    "wall_s": 900,
+    "start_gpu_free_mib": 20480,
+    "peak_reserved_mib": 17408,
+    "min_disk_bytes": 8589934592,
+    "max_output_bytes": 33554432,
+    "tile": 256
+  },
+  "automatic_retry": false,
+  "payload": {
+    "run_attribution_once_v3.py": "5747724c0497ab098344473cb74a699c3a16819ffe223994483f498534481fa8",
+    "attribution_math_v1.py": "48cb3fc61b1dc48f7623b660f68597dae9f56d547617f66c594aef70ad87b854",
+    "launch_attribution_v3.sh": "0f225f4874e32eb0a37ded446c2471ad8e94793b6865539aadb7a04a309b122f"
+  },
+  "evidence": {
+    "cpu_contract_receipt_v1.json": "7ef563d6c9937041502de35b1380971f0a7e7d6b9b595c363202d4cbf9e82781",
+    "S0_formal_readonly_audit_receipt_v1.json": "fa7df1bc311e5c11c84a20f26af691be171de443f4eda47cb74f78f8ff570cc3"
+  },
+  "training_case_order": [
+    "train__047__parietotemporal",
+    "train__028__parietotemporal",
+    "train__089__frontoorbital",
+    "train__034__bilateral",
+    "train__099__frontoorbital",
+    "train__006__random_1",
+    "train__026__parietotemporal",
+    "train__102__frontoorbital"
+  ],
+  "comparison": [
+    "old_cdist",
+    "direct_norm_fixed_historical_index",
+    "direct_norm_candidate_index"
+  ],
+  "scientific_status": "AT_RISK_GRADIENT_EQUIVALENCE_NOT_REOPENED",
+  "rebind": {
+    "prior_attribution_request_sha256": "ec979c429d7e9dfb275ca015a35b0c98a4b56f991a280e9904cc353d15b780fd",
+    "home_mount_dev": 149,
+    "tmp_mount_dev": 165,
+    "prior_s0_device_differs": true
+  }
+}

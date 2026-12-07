@@ -1,0 +1,27 @@
+{
+  "status": "FORMAL_READONLY_INSTALL_FAILURE_FROZEN",
+  "remote_status": "FAILED_STOP",
+  "host": "shu-common-25721452-notebook-nv0dr7-0",
+  "request_sha256": "ce554be7d4dcf2d4871c0004b1613213f998ee29dd6019dcdfdf4922f737449f",
+  "wall_seconds": 845.2874542837963,
+  "failed_stage": "09_import_abi",
+  "missing_sonames": [
+    "libX11.so.6",
+    "libGL.so.1"
+  ],
+  "pip_check": "No broken requirements found.",
+  "wheel": {
+    "bytes": 3952966,
+    "sha256": "26985b114d706e4c137a03af4abf25040cb0d9f1b90b0f0f4dc68bc97b6b80c0"
+  },
+  "evidence_sha256": {
+    "completion.json": "f6ac7d83d78118769df2a36f92ca610611174a040f86fc0daedd7b44c1b0d85b",
+    "05_build_pytorch3d.log": "d4c302581850e1101125674613fe95d81c16a290db3faf7433706fe544ed3f5d",
+    "07_pip_check.log": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+    "08_environment_freeze.log": "68f841d50edf725d2c3eb4bfae1c920dbbd7053d72e01a7086b3d43eecaf878e",
+    "09_import_abi.log": "ad95387476a294f81c72b95a99880777d89be6479a9b6175e59241cbb99b3529",
+    "pytorch3d_wheel_identity.json": "0bb30b4006f0af6ac8dace75b87209b97566761ba62eb61a9016f6f9806ca259"
+  },
+  "note": "PyTorch libraries appear unresolved in standalone ldd without torch loader context. Failure log reached Open3D after importing torch and pytorch3d._C.",
+  "remote_writes": 0
+}

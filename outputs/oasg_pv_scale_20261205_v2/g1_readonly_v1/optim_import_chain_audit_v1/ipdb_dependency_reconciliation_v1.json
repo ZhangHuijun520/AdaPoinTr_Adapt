@@ -1,0 +1,43 @@
+{
+  "status": "OFFLINE_SUPPLEMENT_SCOPE_IDENTIFIED_NOT_EXECUTED",
+  "target_python": "3.10.20",
+  "upstream_ipdb_version": "0.13.7",
+  "upstream_source": {
+    "url": "https://files.pythonhosted.org/packages/a9/3d/9a7fa78cf59b95ac46663cfb760e63854dd66a267cda573c1a2f95f87c19/ipdb-0.13.7.tar.gz",
+    "sha256": "178c367a61c1039e44e17c56fcc4a6e7dc11b33561261382d419b6ddb4401810"
+  },
+  "requirements": {
+    "setuptools": {
+      "installed": "75.6.0",
+      "satisfied": true
+    },
+    "ipython": {
+      "minimum": "7.17.0",
+      "installed": "8.39.0",
+      "satisfied": true
+    },
+    "toml": {
+      "minimum": "0.10.2",
+      "installed": null,
+      "satisfied": false
+    }
+  },
+  "static_ipython_symbols": [
+    "BdbQuit_excepthook",
+    "TerminalIPythonApp",
+    "InteractiveShellEmbed"
+  ],
+  "missing": [
+    "ipdb",
+    "toml"
+  ],
+  "excluded_from_import_time_scope": {
+    "cv2": "src/data_loader.py is unreachable from optim.py module imports",
+    "mkl": "src/data/core.py is unreachable and import is deferred",
+    "mnist": "no import-time edge from optim.py",
+    "pytorch3dunet": "get_model() nested dynamic import; no import-time call"
+  },
+  "limitation": "Full reachable SAP import-time source graph and installed module discoverability are static evidence; a separately authorized clean headless import is the executable check.",
+  "remote_writes": 0,
+  "remote_import_attempts": 0
+}

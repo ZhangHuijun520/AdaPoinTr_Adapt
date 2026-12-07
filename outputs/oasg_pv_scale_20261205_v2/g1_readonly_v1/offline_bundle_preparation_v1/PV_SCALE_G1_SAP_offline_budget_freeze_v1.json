@@ -1,0 +1,85 @@
+{
+  "status": "OFFLINE_CLOSURE_VERIFIED_BUDGET_PENDING_AUTHORIZATION",
+  "date_client": "2026-12-06",
+  "authorized_installation": false,
+  "uploaded": false,
+  "prior_plan_sha256": "e5816dc7d039a131fd6deec2ebd159c0e14dcf25ec880cd4fd117a8e5679427a",
+  "target": {
+    "hostname": "shu-common-25721452-notebook-nv0dr7-0",
+    "gpu_uuid": "GPU-8871928d-7504-c5fe-1c06-8c436f9e56d5",
+    "persistent_root": "/home/jovyan/pv_scale_sap",
+    "temporary_root": "/tmp/pv_scale_sap_nv0dr7_v1",
+    "conda_abi": "linux-64 glibc >=2.31 target",
+    "python": "3.10.20",
+    "PyTorch3D_compile_device": "sm_89",
+    "CUDA": "11.8",
+    "max_build_jobs": 2
+  },
+  "artifact_count": 149,
+  "wheel_count": 120,
+  "conda_count": 25,
+  "by_group_bytes": {
+    "wheels": 3591599965,
+    "sources": 62346004,
+    "condapkgs": 40409367,
+    "built_wheels": 31531,
+    "local_tools": 17058840
+  },
+  "manifests": {
+    "offline_verified_manifest_v1.json": {
+      "bytes": 110704,
+      "sha256": "8ad41fff0fd10c34bdf25f2309d62ea476290733fd33ec346ac8d9d023c507dc"
+    },
+    "pip_offline_exact.txt": {
+      "bytes": 11738,
+      "sha256": "82cd640f870724fcf2b4d024db8ea5844f8862cc7265d5285f732eba25461b9d"
+    },
+    "pip_offline_dry_run_v1.json": {
+      "bytes": 1444556,
+      "sha256": "e512f28d2c748774359e68b67f026db74a799324f1a3ae911df16aca283c2c46"
+    },
+    "requirements.lock": {
+      "bytes": 145579,
+      "sha256": "4379c4fa39ee55a524a3fe4c07bd4a3a68227d572664acbdadd01fe008630b96"
+    },
+    "conda_solve.json": {
+      "bytes": 50191,
+      "sha256": "c0b86f31715de3010a294b02966c3353d0bac4cb0b96a08f92376dc729e371e7"
+    },
+    "official_wheel_index_check.json": {
+      "bytes": 625,
+      "sha256": "2ec0396ad330df4c5aac22557e53f85c12706c8ce6e5fd3f353824148d823783"
+    }
+  },
+  "local_bootstrap_environment_logical_bytes": 144262409,
+  "last_persistent_free_bytes": 21019754496,
+  "transport_artifacts_bytes": 3711445707,
+  "wheel_payload_bytes": 7418864797,
+  "sap_source_payload_bytes": 26171470,
+  "pytorch3d_source_payload_bytes": 47954060,
+  "persistent_known_base_bytes": 7589298676,
+  "reserves_not_measured": {
+    "persistent_final_wheel_and_filesystem_slack_bytes": 1073741824,
+    "temporary_conda_cache_pip_and_metadata_bytes": 536870912,
+    "temporary_pytorch3d_build_bytes": 3221225472
+  },
+  "projected_persistent_bytes": 8663040500,
+  "projected_temporary_bytes": 7517496151,
+  "projected_combined_bytes": 16180536651,
+  "proposed_GiB_caps": {
+    "persistent": 9,
+    "temporary": 8,
+    "combined": 17,
+    "persistent_start_min": 18,
+    "temporary_start_min": 12,
+    "persistent_stop_floor": 8,
+    "temporary_stop_floor": 4
+  },
+  "transport_rule": "Use individual verified files or resumable batches of individual files; one copy under temporary root.",
+  "outstanding": [
+    "Recheck target containers and mounts immediately before transport and installation.",
+    "Prepare explicitly authorized install request with budget guards and new temporary and persistent roots.",
+    "Measure actual target PyTorch3D build size, import ABI and system shared-library availability; stop at caps."
+  ],
+  "exclusions": "No remote entries created or files uploaded; no target install, compiled extension, GPU or demo run."
+}

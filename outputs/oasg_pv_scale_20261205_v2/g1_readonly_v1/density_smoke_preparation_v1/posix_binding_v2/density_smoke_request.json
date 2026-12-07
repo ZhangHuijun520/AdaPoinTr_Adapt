@@ -1,0 +1,62 @@
+{
+  "schema": "PV_SCALE_G1_SAP_DENSITY_SMOKE_V1",
+  "hostname": "shu-common-25721452-notebook-nv0dr7-0",
+  "gpu_uuid": "GPU-8871928d-7504-c5fe-1c06-8c436f9e56d5",
+  "stage": "/tmp/pv_scale_sap_nv0dr7_v1/g1_density_smoke_transport_v1",
+  "output": "/home/jovyan/pv_scale_sap/g1_density_smoke_v1",
+  "entry": {
+    "bytes": 9137,
+    "sha256": "b7314812b539a65f4d54802a0235f134add9d31a3b138733e1d2e2edacabd1bc"
+  },
+  "counts": [
+    8192,
+    16384,
+    32768
+  ],
+  "inputs": {
+    "8192": {
+      "bytes": 196780,
+      "sha256": "bd35bcc78a98bc050602c5737f800d58f92416861e281bdaee79704805a533e2"
+    },
+    "16384": {
+      "bytes": 393389,
+      "sha256": "7fbe2f85c6b8b7303de0804fbbff3f3f1b29065e24db4f30553e5c26e2a4eeb8"
+    },
+    "32768": {
+      "bytes": 786605,
+      "sha256": "048b7165b91ddb94b1c0546381ed047e85174f8188567b37d25527ec0bc3e6c4"
+    }
+  },
+  "pins": {
+    "/home/jovyan/pv_scale_sap/g1_official_demo_v1/completion.json": "648743edd1158a362ec56af6a0b3a2d5cf236da8375da67479114b599854bc1b",
+    "/home/jovyan/pv_scale_sap/open3d_import_v2/completion.json": "f7dfb572aafe08bfb7ccb978caf83fbb87d30147805f874a0041d650f259fd0e",
+    "/home/jovyan/pv_scale_sap/open3d_abi_v1/completion.json": "1a033ac268bfb7c4b9c6a3f2105718c6cf7d413cad9f241958206f6692ffab73",
+    "/home/jovyan/pv_scale_sap/ipdb_toml_v1/completion.json": "f6cbba48bfa7044b91b25e282d39cca3459040e387b932460e287c33a34df802",
+    "/home/jovyan/pv_scale_sap/shape_as_points/optim.py": "1fb6c986d555b795e4c35b37072fb30cc70b98ba697aafb4e4ef0107fd5e53b2",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/optimization.py": "19357347979542b4f4718fa71c0fbf6e9e557ede8b4517652a82dbed34afc408",
+    "/home/jovyan/pv_scale_sap/shape_as_points/configs/optim_based/teaser.yaml": "2abceca7eae5fa22d28528a603c8ad54754c66628d7cb9960a017b68aa99c558",
+    "/home/jovyan/pv_scale_sap/shape_as_points/configs/default.yaml": "e74e4e083beefb50bba5e15229e0953b56a6ec84ecf507d530bb9782c2a36603"
+  },
+  "limits": {
+    "per_arm_seconds": 180,
+    "wall_seconds": 600,
+    "disk_floor_bytes": 8589934592,
+    "output_bytes": 134217728,
+    "min_free_gpu_mib": 20480
+  },
+  "automatic_retry": false,
+  "local_contract": {
+    "bytes": 543,
+    "sha256": "4c9993151fb9bef73972a5eca09b061ec989ceb6b8319a32af7c807e4bf42cb3"
+  },
+  "scope": {
+    "optimizer_calls": 3,
+    "updates_per_arm": 1,
+    "grid_res": 32,
+    "source_init_points": 2048,
+    "configured_n_sup_point": 20000,
+    "coordinates": "stock SAP per-input transform; row identity verified after it",
+    "neural_network_training": 0,
+    "real_cases": 0
+  }
+}

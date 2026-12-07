@@ -1,0 +1,107 @@
+{
+  "status": "PASS_INDEPENDENT_PARAMETER_VJP_AUDIT",
+  "hashes": {
+    "hostname": "shu-common-25721452-notebook-v8ot2r-0",
+    "request": "c45d4895676e75f97b81f98788d3218c0e90b18562f3d994d33ec354be1a96ab",
+    "completion": "0ce6d29f768fa30a74d393aff5ea9fdaf55c36b4f407635a39845886e109e2da",
+    "gradients": "3cb8d400df6a8663fd30087fda7167f8b08f2a2194e46ad871458d773ccff89a",
+    "coordinates": "f3fa13b131c33311f77892fd5f9435c94ca73d2ced25e358e9097cd190a106c4"
+  },
+  "calls": {
+    "training_forward": 1,
+    "parameter_vjp": 3,
+    "optimizer_step": 0
+  },
+  "state_sha256": "695ec4163effb3a6569b3c7725a5863bde0881888ad1208ec35084c7d1f2c8e9",
+  "rng_restored_reported": true,
+  "coordinate_replay_bitwise_reported": true,
+  "resources": {
+    "elapsed_s": 12.417986654676497,
+    "reserved_gpu_mib": 3358.0,
+    "output_bytes": 7222855
+  },
+  "groups": {
+    "base_model.grouper.layer1.0.weight": {
+      "historical_l2": 0.11223568411303128,
+      "numeric_relative_l2": 0.00030646067130477754,
+      "matching_relative_l2": 0.001518092434899826,
+      "candidate_relative_l2": 0.0016710118353381821,
+      "candidate_max_abs": 4.577450454235077e-05,
+      "numeric_max_abs": 9.239185601472855e-06,
+      "residual_l2": 0.0,
+      "dot": 2.480053543225076e-09,
+      "shape": [
+        32,
+        16,
+        1,
+        1
+      ],
+      "fixed_index_pass": true,
+      "candidate_pass": false,
+      "prior_relative_l2": 0.001671072850285648,
+      "prior_difference": -6.101494746599267e-08,
+      "matching_over_numeric_l2": 4.953628889594356
+    },
+    "base_model.coarse_pred.4.weight": {
+      "historical_l2": 0.10286380002710613,
+      "numeric_relative_l2": 0.0005011916176244322,
+      "matching_relative_l2": 0.0017118824976798674,
+      "candidate_relative_l2": 0.0017201647907374201,
+      "candidate_max_abs": 2.982746809720993e-05,
+      "numeric_max_abs": 8.156057447195053e-06,
+      "residual_l2": 0.0,
+      "dot": -1.1785488270074971e-09,
+      "shape": [
+        3,
+        384
+      ],
+      "fixed_index_pass": true,
+      "candidate_pass": false,
+      "prior_relative_l2": 0.0017201501699472565,
+      "prior_difference": 1.4620790163635822e-08,
+      "matching_over_numeric_l2": 3.4156247580394816
+    },
+    "base_model.decoder.blocks.0.cond_ssm.in_proj.weight": {
+      "historical_l2": 0.0050468011882731055,
+      "numeric_relative_l2": 0.0010075851069531107,
+      "matching_relative_l2": 0.0020481631803546513,
+      "candidate_relative_l2": 0.002559767676187529,
+      "candidate_max_abs": 1.4691031537950039e-06,
+      "numeric_max_abs": 4.810281097888947e-07,
+      "residual_l2": 0.0,
+      "dot": 1.7093185099823002e-11,
+      "shape": [
+        1536,
+        384
+      ],
+      "fixed_index_pass": false,
+      "candidate_pass": false,
+      "prior_relative_l2": 0.0025597059164273106,
+      "prior_difference": 6.175976021826485e-08,
+      "matching_over_numeric_l2": 2.032744595191764
+    },
+    "decode_head.layer.fc2.weight": {
+      "historical_l2": 0.044395988797033686,
+      "numeric_relative_l2": 0.00146099563387436,
+      "matching_relative_l2": 0.004047854088222375,
+      "candidate_relative_l2": 0.0044204398352910524,
+      "candidate_max_abs": 8.612409146735445e-06,
+      "numeric_max_abs": 1.998821971938014e-06,
+      "residual_l2": 0.0,
+      "dot": 1.0058597938437902e-09,
+      "shape": [
+        96,
+        512
+      ],
+      "fixed_index_pass": false,
+      "candidate_pass": false,
+      "prior_relative_l2": 0.004420439835291054,
+      "prior_difference": -1.734723475976807e-18,
+      "matching_over_numeric_l2": 2.7706134052488722
+    }
+  },
+  "prior_relative_gate": 0.001,
+  "prior_absolute_gate": 0.0001,
+  "candidate_operator_status": "NOT_ADMITTED",
+  "fixed_index_groups_passed": 2
+}

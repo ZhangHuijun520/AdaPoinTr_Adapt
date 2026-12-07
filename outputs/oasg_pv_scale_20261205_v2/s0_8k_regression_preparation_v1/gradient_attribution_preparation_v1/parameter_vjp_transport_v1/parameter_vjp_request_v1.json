@@ -1,0 +1,47 @@
+{
+  "status": "PENDING_EXPLICIT_AUTHORIZATION",
+  "hostname": "shu-common-25721452-notebook-v8ot2r-0",
+  "gpu_uuid": "GPU-34a1b996-2bd7-88e6-9dca-164b718caea6",
+  "stage": "/tmp/pv_scale_s0_grad_attr_v8ot2r_v2",
+  "limits": {
+    "wall_s": 900,
+    "start_gpu_free_mib": 20480,
+    "peak_reserved_mib": 17408,
+    "min_disk_bytes": 8589934592,
+    "max_output_bytes": 33554432,
+    "tile": 256
+  },
+  "previous_request_sha256": "11e2519da1a8ca353b2694b76b18bc47ddc382879ef35dfa209f69284c66c8ce",
+  "previous_completion_sha256": "e59bc67dc1c7559052db275e264e790381af0e980aba9d0e04e3745db84c73e9",
+  "automatic_retry": false,
+  "training_case_order": [
+    "train__047__parietotemporal",
+    "train__028__parietotemporal",
+    "train__089__frontoorbital",
+    "train__034__bilateral",
+    "train__099__frontoorbital",
+    "train__006__random_1",
+    "train__026__parietotemporal",
+    "train__102__frontoorbital"
+  ],
+  "schema": "PV_SCALE_S0_PARAM_VJP_ONCE_V1",
+  "output": "/home/jovyan/pv_scale_s0_param_vjp_v1",
+  "counts": {
+    "training_forward": 1,
+    "parameter_vjp": 3,
+    "optimizer_step": 0
+  },
+  "parameter_names": [
+    "base_model.grouper.layer1.0.weight",
+    "base_model.coarse_pred.4.weight",
+    "base_model.decoder.blocks.0.cond_ssm.in_proj.weight",
+    "decode_head.layer.fc2.weight"
+  ],
+  "coordinate_evidence": "/home/jovyan/pv_scale_s0_grad_attr_v2/coordinate_evidence.npz",
+  "coordinate_evidence_sha256": "f3fa13b131c33311f77892fd5f9435c94ca73d2ced25e358e9097cd190a106c4",
+  "coordinate_audit_sha256": "b655ddc71d75f8fd72c92102cf0954ca771013d32b83f01365f9a1ac01f5cb98",
+  "payload": {
+    "run_parameter_vjp_once_v1.py": "d08ccb28d3f8193d9af716a6fbcf048df0b3c262f9ba5891974ee4ed25431fed",
+    "launch_parameter_vjp_v1.sh": "5b98f8587fc6f9b34455a51650538f6be8518b6834d5fede97a553b9ca4d5495"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "torch": "2.5.1",
+  "execution_device": "cpu",
+  "distance": {
+    "torch.float64": {
+      "max_abs_loss": 0.0,
+      "max_abs_gradient": 6.938893903907228e-18
+    },
+    "torch.float32": {
+      "max_abs_loss": 0.0,
+      "max_abs_gradient": 3.725290298461914e-09
+    },
+    "zero_gradient": "zero_on_both_endpoints",
+    "ties": "first_global_index",
+    "near_tie": "strictly_closer_later_tile",
+    "invalid_input": "rejected"
+  },
+  "historical_loss": {
+    "fp32_cpu_fallback": {
+      "old": 2.17734694480896,
+      "candidate": 2.17734694480896,
+      "absolute": 0.0,
+      "relative": 0.0,
+      "gradients": {
+        "coarse_fixture": {
+          "max_abs": 1.4901161193847656e-08,
+          "relative_l2": 7.261164974292717e-08
+        },
+        "dense_fixture": {
+          "max_abs": 7.450580596923828e-09,
+          "relative_l2": 7.136493261037758e-08
+        }
+      },
+      "pass": true
+    },
+    "old_fallback_coincident_gradients_finite": true
+  },
+  "observer": {
+    "fixture_forwards": 1,
+    "probe_cleanup": true,
+    "captured": [
+      "anchors",
+      "coarse",
+      "cross_knn",
+      "decoder",
+      "delta",
+      "dense",
+      "fc_input",
+      "fps256",
+      "fps256_input_rows",
+      "fps512",
+      "inverse_query_order",
+      "memory",
+      "memory_order",
+      "query_order",
+      "relative",
+      "self_knn"
+    ]
+  }
+}

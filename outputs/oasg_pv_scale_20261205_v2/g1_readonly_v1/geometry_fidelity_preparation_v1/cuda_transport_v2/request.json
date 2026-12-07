@@ -1,0 +1,200 @@
+{
+  "schema": "PV_SCALE_G1Q_CUDA_ONCE_V1",
+  "hostname": "shu-common-25721452-notebook-nv0dr7-0",
+  "gpu": "GPU-8871928d-7504-c5fe-1c06-8c436f9e56d5",
+  "gpu_driver": "570.190",
+  "stage": "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1",
+  "output": "/home/jovyan/pv_scale_sap/g1_geometry_q_v1",
+  "jobs": [
+    [
+      "old_shell",
+      8192
+    ],
+    [
+      "old_shell",
+      16384
+    ],
+    [
+      "old_shell",
+      32768
+    ],
+    [
+      "old_plate",
+      8192
+    ],
+    [
+      "old_plate",
+      16384
+    ],
+    [
+      "old_plate",
+      32768
+    ],
+    [
+      "old_boxes",
+      8192
+    ],
+    [
+      "old_boxes",
+      16384
+    ],
+    [
+      "old_boxes",
+      32768
+    ],
+    [
+      "closed_shell",
+      8192
+    ],
+    [
+      "closed_shell",
+      16384
+    ],
+    [
+      "closed_shell",
+      32768
+    ],
+    [
+      "curved_plate",
+      8192
+    ],
+    [
+      "curved_plate",
+      16384
+    ],
+    [
+      "curved_plate",
+      32768
+    ],
+    [
+      "thickness_transition",
+      8192
+    ],
+    [
+      "thickness_transition",
+      16384
+    ],
+    [
+      "thickness_transition",
+      32768
+    ],
+    [
+      "separated_boxes",
+      8192
+    ],
+    [
+      "separated_boxes",
+      16384
+    ],
+    [
+      "separated_boxes",
+      32768
+    ],
+    [
+      "adjacent_layers",
+      8192
+    ],
+    [
+      "adjacent_layers",
+      16384
+    ],
+    [
+      "adjacent_layers",
+      32768
+    ],
+    [
+      "old_shell",
+      8192
+    ]
+  ],
+  "levels": [
+    32,
+    64,
+    128
+  ],
+  "fixed_profile": {
+    "seed": 1457,
+    "epochs_inclusive": [
+      0,
+      1000
+    ],
+    "initial_source_rows": 20000,
+    "resample_after_epochs": [
+      200,
+      400,
+      600,
+      800
+    ],
+    "level_lr": [
+      0.002,
+      0.0014,
+      0.00098
+    ],
+    "psr_sigma": 2,
+    "zero_level": 0,
+    "do_not_train_network_weights": true,
+    "final_mesh_coordinates": "world_mm"
+  },
+  "limits": {
+    "wall_seconds": 14000,
+    "per_level_seconds": 420,
+    "per_score_seconds": 240,
+    "disk_floor_bytes": 8589934592,
+    "output_bytes": 2147483648,
+    "gpu_free_start_mib": 20480,
+    "gpu_used_ceiling_mib": 22528,
+    "host_mem_available_start_kib": 12582912,
+    "host_mem_floor_kib": 6291456
+  },
+  "pins": {
+    "/home/jovyan/pv_scale_sap/shape_as_points/optim.py": "1fb6c986d555b795e4c35b37072fb30cc70b98ba697aafb4e4ef0107fd5e53b2",
+    "/home/jovyan/pv_scale_sap/shape_as_points/configs/default.yaml": "e74e4e083beefb50bba5e15229e0953b56a6ec84ecf507d530bb9782c2a36603",
+    "/home/jovyan/pv_scale_sap/shape_as_points/configs/optim_based/teaser.yaml": "2abceca7eae5fa22d28528a603c8ad54754c66628d7cb9960a017b68aa99c558",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/config.py": "730faf60123df45059dd9bf9e14650de2be53573ca59c472d777b9e952cc59d1",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/data/core.py": "d9a30e7d12772bbf4b3cd76ec42d277f590e05c3c5635e2081a6f5ff9ba04c16",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/data/fields.py": "ed495eae9d5f6438cc8466071d0f12213b821ec11dc936d2f833ab995935a4af",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/data/__init__.py": "f949c13b05e42beacb51f2ab4d97626a4fb0b192f6f0a4443d34a0d214b63e20",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/data_loader.py": "0c9469d63835dc6fc20d051b3bfc548b7cb1353ed229a3e80f70ff1d4cb34f7b",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/data/transforms.py": "d7bb765619988cab82c762d153f3c85ad814a7e793fcc85962e650cf07227a08",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/dpsr.py": "9cbb4323566295dee3cd745ca7b391ae2e372a29e3971521718e5ae368e8111c",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/eval.py": "af0b060fd6feac00ac7f06332f23e02e92ade2251a04ffcb0a853c00c63fea09",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/generation.py": "c60014d87b4525fa4f3f29ae55236f04ee85693f05b9e506236b28af50fc390f",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/model.py": "6da11541dbb81aac7fb907109aa7de84c53e13847bd7a7873b50ddec09f1afa2",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/model_rgb.py": "a2d795d037b85a69c8c260a6c2e058bfbe7304f1effb46b4df2326202263427b",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/network/decoder.py": "886faba52ae94eecaa345011bfdb1ec54e12dfa751b69c6ac2c9928f8a4433de",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/network/encoder.py": "21792e1b6f0c8d81eb973fa7c1a1622f6e5e52776d8de2556fe69db6a2305204",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/network/__init__.py": "81de7fa28695687a6a0aac61ac5b30492031ad2e075f76e6fac3fbb4ceffc42e",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/network/net_rgb.py": "d539b5cdaa12ddcfdc53a7075cab3084a916c625bf09fabd550f8a8aa96fe525",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/network/unet3d.py": "c239249b445d556b16f1a75080438b9949835a6a97e9cbb370d89be652605354",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/network/unet.py": "6ebe84f9722474b5f2db1a2856e35e058904aa3d06bd56f5266ea4947e44712d",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/network/utils.py": "39c25c1c80fdc962527f67cf584beb9b53f05bddc4e73bf7737dad6a7c1d6551",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/optimization.py": "19357347979542b4f4718fa71c0fbf6e9e557ede8b4517652a82dbed34afc408",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/training.py": "8f6d9dce963137128a771cb6ec0f1fb0b0bf1ed0db8f08a50dc1216c2c8c54a9",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/utils.py": "58cda5e3f310adf0bd1cb23b501042bc2c2752c2593a87803a69de3c8b05255f",
+    "/home/jovyan/pv_scale_sap/shape_as_points/src/visualize.py": "9ae438f852e8363298460cedb426fcc6f15c97d0f4a66e77468832458ebd3746",
+    "/home/jovyan/pv_scale_sap/env/lib/python3.10/site-packages/open3d/cpu/pybind.cpython-310-x86_64-linux-gnu.so": "fb877e4f8dc9bd36e06d4a0059af78773e3648911315d958cce956c47d4b2a68",
+    "/home/jovyan/pv_scale_sap/env/lib/python3.10/site-packages/torch/version.py": "b10649fd636e7404398d608b84a2cacc6645e3952f043b439d4c50c95a26a1b5",
+    "/home/jovyan/pv_scale_sap/env/lib/python3.10/site-packages/pytorch3d/_C.cpython-310-x86_64-linux-gnu.so": "a5163cf0d27c1182b8cebc7e8338e85c4a2ed0f81e9a02b8552c33162dec4e69",
+    "/home/jovyan/pv_scale_sap/env/lib/python3.10/site-packages/scipy/version.py": "42556729762b60d516af6e3fc454cb55aa06b53933269ed14590602ee89f036b",
+    "/home/jovyan/pv_scale_sap/env/lib/python3.10/site-packages/numpy/version.py": "3932e74a1d0d19f5b22fc56b9c88f435db7f29939397567e903f427fe8d13266",
+    "/home/jovyan/pv_scale_sap/env/bin/python3.10": "2f6e47a9f3f6ee78db35f2a9da8d020f2f5ed3eb256f82931dfdf33879005235",
+    "/home/jovyan/pv_scale_sap/open3d_abi_v1/completion.json": "1a033ac268bfb7c4b9c6a3f2105718c6cf7d413cad9f241958206f6692ffab73",
+    "/home/jovyan/pv_scale_sap/open3d_import_v2/completion.json": "f7dfb572aafe08bfb7ccb978caf83fbb87d30147805f874a0041d650f259fd0e",
+    "/home/jovyan/pv_scale_sap/g1_official_demo_v1/completion.json": "648743edd1158a362ec56af6a0b3a2d5cf236da8375da67479114b599854bc1b",
+    "/home/jovyan/pv_scale_sap/g1_density_smoke_v2/completion.json": "3aae2aa245834ffbf07b40ad425b6d6a4d993ff7dcd16ea4d2026da312199a8a",
+    "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1/g1q_cuda_once_v1.py": "0a03914c08c818954152eae19dbe66768192fa1ff3a587eb1bce9ee6811f373e",
+    "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1/g1q_sap_worker_v1.py": "aad7fb54d313b1fcbd3fbb724dc6b55969146ff1cf8415f680990905f8f48c3b",
+    "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1/g1q_mesh_v1.py": "6e0a80e0bfc2cb519b935dd918f36622f309ec63089b09f8848619dc384b0280",
+    "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1/g1q_transform_v1.py": "2c2bc37d345ac14db84d88f4b3ed01caeee8b183680477e9193b380c7a71619d",
+    "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1/g1q_geometry_v1.py": "d2c0bc9c15ae4625aef05218cb6a06169ca620f4d9e51f7175d0957d309a63b3",
+    "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1/transform_receipt.json": "c2fa1ad6f7d292621b2976351f30f08cb926c05440e061a44035d13ede7af819",
+    "/tmp/pv_scale_sap_nv0dr7_v1/g1_geometry_q_transport_v1/manifest.json": "8b15c77cdd53023809af36998c995e58286d76282b4ec1e9a632b85fd5c42998"
+  },
+  "automatic_retry": false,
+  "local_evidence": {
+    "mesh_cpu_contract_sha256": "f648aeb30a1842a1936048c93b1cca76911e55d087ae82c0f7b3b2ebc59caf68",
+    "transform_cpu_contract_sha256": "c2fa1ad6f7d292621b2976351f30f08cb926c05440e061a44035d13ede7af819",
+    "fixture_contract_sha256": "20d65ffdd958f429a062ebb33c8b1d62e51b6482788efdcfb2e132ce941b7a3c"
+  }
+}

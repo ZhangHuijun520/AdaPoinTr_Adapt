@@ -1,0 +1,1500 @@
+{
+  "schema": "PV_SCALE_G0_SENS12_v1",
+  "environment": {
+    "python": "3.10.11",
+    "exe": "C:\\Program Files\\Python310\\python.exe",
+    "numpy": "1.26.3",
+    "scipy": "1.11.4",
+    "pynrrd": "1.1.3",
+    "psutil": "6.1.0"
+  },
+  "output": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens12_request_v1\\G0_SENS12_once_v1",
+  "limits": {
+    "case_wall_seconds": 150,
+    "stage_wall_seconds": 1800,
+    "case_rss_bytes": 8589934592,
+    "min_available_ram_bytes": 4294967296,
+    "min_disk_bytes": 10737418240,
+    "output_bytes": 16777216
+  },
+  "counts": {
+    "cases": 12,
+    "sources": 6,
+    "views": 36,
+    "forward_combinations": 108,
+    "reverse_unique_rows_per_reference": 393216,
+    "HO_reads": 0,
+    "SAP_calls": 0,
+    "model_calls": 0,
+    "generated_point_clouds": 0
+  },
+  "automatic_retry": false,
+  "assets": {
+    "entry": {
+      "bytes": 14828,
+      "sha256": "c448ac2520070ce8c605f7e3fed117c3994d9175b4d3ff00cbb79597c8d2f28e"
+    },
+    "pilot_core": {
+      "bytes": 10240,
+      "sha256": "b0eb2350427ad675debce63cbb7040e72986e0b9a89093f8e2da5aff8b63f869"
+    },
+    "sampler": {
+      "bytes": 3867,
+      "sha256": "b3d8f2fd4cba81fed490877eb24d639b65c464c50eec6fd2d6a18a42e2a48b12"
+    },
+    "geometry": {
+      "bytes": 14409,
+      "sha256": "0fe04e693c63ab84d0a8319af8310822c5fa12b6e7f71beef959254e20e7b872"
+    },
+    "roster": {
+      "bytes": 6952,
+      "sha256": "a5bc8abc23ca5d0577c5490f9e384aa92a8e605680001c554d2e2eefb051398c"
+    },
+    "pilot_request": {
+      "bytes": 17672,
+      "sha256": "d3772909c78718dee912dae8b055a74566fc69ed98d636ff80c91f07b198040f"
+    },
+    "sens30_request": {
+      "bytes": 75251,
+      "sha256": "6fe38117c676aeb4ad5de743c9f7d1b5e883194903bb2551572be1a11a3c0ef6"
+    },
+    "freeze": {
+      "bytes": 205320,
+      "sha256": "11098ad749ce93cadaffb0843203d606c3ea2ad1070a28495060b56613d2145b"
+    },
+    "test": {
+      "bytes": 7651,
+      "sha256": "04a837df8be9e2b7e5c3091553682a8d84f92396788146ace0d198762912d0a0"
+    },
+    "evidence": {
+      "bytes": 587,
+      "sha256": "8d15fd8ad39f093c19914193cc280c8528cc283b0b9c9f284e3caaa87bd23c0a"
+    }
+  },
+  "rows": [
+    {
+      "case_id": "train__023__bilateral",
+      "source_id": "train:023",
+      "face_rows": 205382,
+      "prefixes": {
+        "8192": "e20257076ec42fca56dc0b6f2d1d653a6ccfc86337d6ae18a1c43afbb77ccf02",
+        "16384": "b04ff4c5b1f5a885d661b0c64840ce56fe79066013cc0d00d5387f26473a3b66",
+        "32768": "fbd9e7681cf46c7c8348bdc21d6a1f93280caa764919e724af912ae4a48c029f"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\bilateral\\023.nrrd",
+        "sha256": "ae3dc8e59d369eac270b7689a989f6ffc03b02977769151c395177841a6b436e"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\bilateral\\023.nrrd",
+        "sha256": "fbb083335edc131979806a7a64e0910eb01a2add306ef9eeb2efc06c019e4e98"
+      },
+      "expected_grid": {
+        "complete": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 550491,
+          "sha256": "ae3dc8e59d369eac270b7689a989f6ffc03b02977769151c395177841a6b436e"
+        },
+        "G": {
+          "bytes": 195441,
+          "sha256": "fbb083335edc131979806a7a64e0910eb01a2add306ef9eeb2efc06c019e4e98"
+        },
+        "old_point_bank": {
+          "bytes": 158379,
+          "sha256": "9ff79fdc1b33537229f46a70426e37f21a92f3875b64cd58fead4fc6c82713a5"
+        }
+      },
+      "normalization": {
+        "center": [
+          99.4,
+          101.4,
+          59.6
+        ],
+        "scale": 136.97503422156902
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_pilot5_request_v1\\G0_pilot5_once_v1\\train__023__bilateral\\R32_master.npz",
+        "bytes": 1660648,
+        "sha256": "88dcabc8655505cae521f1f0cf6dd611f19c05f96c3d0d05c00af9aa0a804803"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_pilot5_request_v1\\G0_pilot5_once_v1\\train__023__bilateral\\result.json",
+        "bytes": 4696,
+        "sha256": "106c470463cc7957dfb428e9ef4a6833a64440efeed8d55ea826f962be107c67"
+      }
+    },
+    {
+      "case_id": "train__023__parietotemporal",
+      "source_id": "train:023",
+      "face_rows": 96642,
+      "prefixes": {
+        "8192": "2a75b4b601a53e1c30f5c1ee22de026fa055010487ac681d88ad4edd37bd84f7",
+        "16384": "4ca1320cf31310658a4b70b45c7f68282aa23240c629b913c8227629518e54a2",
+        "32768": "08424fe8a00a2ee2874f23894fc27c6df939eedc8b6d7b463d9d520ea182f5d4"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\parietotemporal\\023.nrrd",
+        "sha256": "7473698ddaa14bc885da2067e6f25a8144ede3ac6b9dc9803bba997c2908f2fb"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\parietotemporal\\023.nrrd",
+        "sha256": "dba8a07e49fa8ebc282fdb96629cb3b50f1891d7da3b22e73da90395a80def21"
+      },
+      "expected_grid": {
+        "complete": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 564957,
+          "sha256": "7473698ddaa14bc885da2067e6f25a8144ede3ac6b9dc9803bba997c2908f2fb"
+        },
+        "G": {
+          "bytes": 165934,
+          "sha256": "dba8a07e49fa8ebc282fdb96629cb3b50f1891d7da3b22e73da90395a80def21"
+        },
+        "old_point_bank": {
+          "bytes": 156391,
+          "sha256": "8ab138fe4114a0458d0be3ba0fb0cd9d51dea18b82b66b0ec27b5df8195abb0f"
+        }
+      },
+      "normalization": {
+        "center": [
+          99.4,
+          101.4,
+          59.6
+        ],
+        "scale": 136.97503422156902
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_pilot5_request_v1\\G0_pilot5_once_v1\\train__023__parietotemporal\\R32_master.npz",
+        "bytes": 1634024,
+        "sha256": "2eb32231af67d19a75255c0a346c8ccd17a919b3163b906d0a21316cae589c64"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_pilot5_request_v1\\G0_pilot5_once_v1\\train__023__parietotemporal\\result.json",
+        "bytes": 4655,
+        "sha256": "d72ec191371f34e035a18bac4bd152db4b46e69e2063ad12afddc5d9ce586294"
+      }
+    },
+    {
+      "case_id": "train__049__frontoorbital",
+      "source_id": "train:049",
+      "face_rows": 103324,
+      "prefixes": {
+        "8192": "b5f4e7e57da4b7faccf7e8c8cdb6994acab73441619871534fcf25ca4f068ff7",
+        "16384": "501fb7f8091a1a151ba2c6ab87ff4dfe3f579cfd096d1274509dbd976d9db39e",
+        "32768": "7869562d82dec09121d62a81657e8937be08915667f27881d592d7176feb9cb1"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\frontoorbital\\049.nrrd",
+        "sha256": "63084833c6548f7e4b6e60f3e13265a6740988d59c1f4ba735f662ea3ad879d3"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\frontoorbital\\049.nrrd",
+        "sha256": "6bf6fae5a8f235bd26f2313367ee5025fda9a01b3d75e6661e93aa11d25958c9"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 562474,
+          "sha256": "63084833c6548f7e4b6e60f3e13265a6740988d59c1f4ba735f662ea3ad879d3"
+        },
+        "G": {
+          "bytes": 178250,
+          "sha256": "6bf6fae5a8f235bd26f2313367ee5025fda9a01b3d75e6661e93aa11d25958c9"
+        },
+        "old_point_bank": {
+          "bytes": 157182,
+          "sha256": "cb8d4790f7634c2bdcfa524314392a787238b765f8915dc4efcfe60bf67ec074"
+        }
+      },
+      "normalization": {
+        "center": [
+          101.20000000000002,
+          99.4,
+          61.400000000000006
+        ],
+        "scale": 137.2381871054846
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__049__frontoorbital\\R32_master.npz",
+        "bytes": 1635905,
+        "sha256": "d4dd43d3ed326c333c9e94c1c70cb1b0365d5ec9c1479cccd59337816be5cffe"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__049__frontoorbital\\result.json",
+        "bytes": 4682,
+        "sha256": "8cb4861deda799976f1c80bbbc49e351eac24db4b93bc30ed4e9596234230e26"
+      }
+    },
+    {
+      "case_id": "train__049__random_1",
+      "source_id": "train:049",
+      "face_rows": 257346,
+      "prefixes": {
+        "8192": "2760d493c14462a23754f2218ea79303fdf9b2a442829e7f071c4732e8d6d078",
+        "16384": "3be75fb33d46b78f933d97d419d55ae5f639161cce3caaf92e4d736e076120ca",
+        "32768": "450663ce42f087ddba87ffd41bba77cf34516f9f5ffb8533c76d8690d7573607"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\random_1\\049.nrrd",
+        "sha256": "80cf89633279f3fdb7893963dc073306b3a0fbf9340bbe8499410170bd5439b9"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\random_1\\049.nrrd",
+        "sha256": "87e4fbabe3d7ad1fb9058fb8c0a794d7543bc3e5ad72062340389b0084a2905d"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 532373,
+          "sha256": "80cf89633279f3fdb7893963dc073306b3a0fbf9340bbe8499410170bd5439b9"
+        },
+        "G": {
+          "bytes": 229500,
+          "sha256": "87e4fbabe3d7ad1fb9058fb8c0a794d7543bc3e5ad72062340389b0084a2905d"
+        },
+        "old_point_bank": {
+          "bytes": 158740,
+          "sha256": "69754715149dd880d8d81fa4d60a71f69d84624499628f8731ec4f59966efb43"
+        }
+      },
+      "normalization": {
+        "center": [
+          101.20000000000002,
+          99.4,
+          61.2
+        ],
+        "scale": 137.14882427494592
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__049__random_1\\R32_master.npz",
+        "bytes": 1661208,
+        "sha256": "d4dd6d5e0c9d4baa56d4d21f3b727cf4b9733fea479fa79d1ae807bafe633cba"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__049__random_1\\result.json",
+        "bytes": 4778,
+        "sha256": "7891af79399a7b4aced2a55ef3b7ea87dd02b1737f7068959d55742dabad2053"
+      }
+    },
+    {
+      "case_id": "train__000__parietotemporal",
+      "source_id": "train:000",
+      "face_rows": 66026,
+      "prefixes": {
+        "8192": "e1e024857aa62766cb7ab437ba1bd2bf7d549d8f1238277d05c2770813fca45e",
+        "16384": "a0ff8e420712588426417a0b5fa739673562021f959acb67e688667bab9a5a94",
+        "32768": "d66d1d229c3913697fe80e485c5c42edb44d5de087102d27d8448f2934807acb"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\parietotemporal\\000.nrrd",
+        "sha256": "df145fbe0a610dce296b10cfc647c73012faf01134a7cf6608220d8885df19f8"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\parietotemporal\\000.nrrd",
+        "sha256": "205c92cec975375f7d6a4b92fe73ff5d8f16c7503aef289dc81c290b49ddc732"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 493609,
+          "sha256": "df145fbe0a610dce296b10cfc647c73012faf01134a7cf6608220d8885df19f8"
+        },
+        "G": {
+          "bytes": 154764,
+          "sha256": "205c92cec975375f7d6a4b92fe73ff5d8f16c7503aef289dc81c290b49ddc732"
+        },
+        "old_point_bank": {
+          "bytes": 156250,
+          "sha256": "af84304a41c25f2f9e0a1f46b0295425172c9a0575cf9b5234197d1d831b6672"
+        }
+      },
+      "normalization": {
+        "center": [
+          102.20000000000002,
+          98.4,
+          55.2
+        ],
+        "scale": 121.89520088994482
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__000__parietotemporal\\R32_master.npz",
+        "bytes": 1618679,
+        "sha256": "aed6b12643e990e68097b4b0d4fe4251529822fa30d3d3bf2ff95fe1e13eced1"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__000__parietotemporal\\result.json",
+        "bytes": 4606,
+        "sha256": "69ee9dcaab598d1f7821b433022e5f69ba053c4665851ddd6deecc92d1800385"
+      }
+    },
+    {
+      "case_id": "train__000__random_2",
+      "source_id": "train:000",
+      "face_rows": 328240,
+      "prefixes": {
+        "8192": "de4eccc9b71879081ef53e5068f3f1815e46981afbfce4f365637a9d682d20bf",
+        "16384": "1149f630bc19dd2fd139e844895b3c826b682cdd07d46777a5d5aff0cafc5455",
+        "32768": "85e9a9bea3aa105c695032ca333a5e10c17ae8a002c3925353493152bc74feac"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\random_2\\000.nrrd",
+        "sha256": "491c382a66576f243fe126072e07513c5057020c251ecabc77e901164d293dc5"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\random_2\\000.nrrd",
+        "sha256": "c30100fc719ae30b87c2603cef956e2bc7249256d35ef1ccf65b0c000f4e4687"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 437660,
+          "sha256": "491c382a66576f243fe126072e07513c5057020c251ecabc77e901164d293dc5"
+        },
+        "G": {
+          "bytes": 234988,
+          "sha256": "c30100fc719ae30b87c2603cef956e2bc7249256d35ef1ccf65b0c000f4e4687"
+        },
+        "old_point_bank": {
+          "bytes": 157840,
+          "sha256": "92d07651e22cd19c481f29723e1c3b50d369b0262dcfbdba4d931e450775ad53"
+        }
+      },
+      "normalization": {
+        "center": [
+          100.80000000000001,
+          98.4,
+          52.6
+        ],
+        "scale": 119.98749934889051
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__000__random_2\\R32_master.npz",
+        "bytes": 1659669,
+        "sha256": "02cd6c65be7398f4666bd067408517e1d48f1944fdf5f9c287066b42d45bf44e"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__000__random_2\\result.json",
+        "bytes": 4788,
+        "sha256": "ccb778142a0efbc3d36ab3b0635c06b7f9d7c6f8117175593db398d0f531011f"
+      }
+    },
+    {
+      "case_id": "train__034__random_1",
+      "source_id": "train:034",
+      "face_rows": 240816,
+      "prefixes": {
+        "8192": "7eca811a6644d61c8a6ff50ff1d86e6cbe6ea385e3adca0e9f2c670e9548eb6b",
+        "16384": "63d7e8c440ee8566347fd6191bce7200b725bcd7b192e8f3646b7cbdd5dacf3d",
+        "32768": "ae4425e4f80f41f7075964a03c6e182ae46ad68f274a951ab6940bdfc45743f4"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\random_1\\034.nrrd",
+        "sha256": "45b5e2d2273e3cf4656989090ecaaa05c81cf89be1842a169765d790ac33475a"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\random_1\\034.nrrd",
+        "sha256": "280f6e83eebd505cdbc948ee5276c21e6f03752b2d55db6bb0dc339945c93850"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 475247,
+          "sha256": "45b5e2d2273e3cf4656989090ecaaa05c81cf89be1842a169765d790ac33475a"
+        },
+        "G": {
+          "bytes": 202470,
+          "sha256": "280f6e83eebd505cdbc948ee5276c21e6f03752b2d55db6bb0dc339945c93850"
+        },
+        "old_point_bank": {
+          "bytes": 157614,
+          "sha256": "730731b1f4ec86e297c6208859ba23d9434bf7dc56e74c433f507c8b5bee71f7"
+        }
+      },
+      "normalization": {
+        "center": [
+          99.20000000000002,
+          100.60000000000001,
+          56.800000000000004
+        ],
+        "scale": 126.5804092267046
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__034__random_1\\R32_master.npz",
+        "bytes": 1657117,
+        "sha256": "8deea30c12139aec999cb0a3845002a58f1eefe6dc750597e39a9b294e816467"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__034__random_1\\result.json",
+        "bytes": 4738,
+        "sha256": "9eb79f36bbef2d97e64e50fc7ea61f5d94650b0be667b945e3f19b39ead7fe75"
+      }
+    },
+    {
+      "case_id": "train__034__bilateral",
+      "source_id": "train:034",
+      "face_rows": 184398,
+      "prefixes": {
+        "8192": "737c39755b49c537a21a4ff2702716cda8a158e78307bf907b59fc1ee22eaae5",
+        "16384": "06392141d060b25d4003a19428f590fa249f528677ccba8e03595982b9a35c68",
+        "32768": "ac928434af1e86890aeda419f5ee19918108b538795225d85a39d6709f795cb2"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\bilateral\\034.nrrd",
+        "sha256": "07fd559404959b10afe0fc169cf5a5956584438374ac03d694ddebc20fcd85fd"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\bilateral\\034.nrrd",
+        "sha256": "7d0cc912ba316c15ce207af86fdae9a28c98426c742b9bf10a6ed859ed033031"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 483281,
+          "sha256": "07fd559404959b10afe0fc169cf5a5956584438374ac03d694ddebc20fcd85fd"
+        },
+        "G": {
+          "bytes": 188719,
+          "sha256": "7d0cc912ba316c15ce207af86fdae9a28c98426c742b9bf10a6ed859ed033031"
+        },
+        "old_point_bank": {
+          "bytes": 158061,
+          "sha256": "2f87f672875d3978b1bb67ea0c021f4f550d11e358f6b9ca739dd0cb12b0cb02"
+        }
+      },
+      "normalization": {
+        "center": [
+          99.20000000000002,
+          100.60000000000001,
+          56.800000000000004
+        ],
+        "scale": 126.5804092267046
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__034__bilateral\\R32_master.npz",
+        "bytes": 1649826,
+        "sha256": "fdd1274d2311a24010660bcfd5ed8dc149d823daca470d4a487d7e8f3e1338cb"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__034__bilateral\\result.json",
+        "bytes": 4717,
+        "sha256": "b8b2f443a9d17fb8148c7718b8942ad4288e5825f4f699ff81714c9bc9bdf1bf"
+      }
+    },
+    {
+      "case_id": "train__074__random_2",
+      "source_id": "train:074",
+      "face_rows": 133166,
+      "prefixes": {
+        "8192": "669a2781cba4bed8ea02e0a92dacb6d2105e1c1eb0515329e8a44fb35aba61f7",
+        "16384": "467f9a0795a4eb6fb170a3e161eaad262c3d7dadf9fe8428ead673981bcf23d3",
+        "32768": "449c5aecf852b5ec806d880a8df87b41de6e178b01095885cf8374033f4e7194"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\random_2\\074.nrrd",
+        "sha256": "c422e1876e94eab38e2d834011cab6e75106aaa2d218764a87445345489c5c93"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\random_2\\074.nrrd",
+        "sha256": "81855af0fe66f2155ee7719b809db0e921d1e6b5651f0b3c0a756435751ea17e"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 537822,
+          "sha256": "c422e1876e94eab38e2d834011cab6e75106aaa2d218764a87445345489c5c93"
+        },
+        "G": {
+          "bytes": 190831,
+          "sha256": "81855af0fe66f2155ee7719b809db0e921d1e6b5651f0b3c0a756435751ea17e"
+        },
+        "old_point_bank": {
+          "bytes": 156721,
+          "sha256": "38d158514025445c9f45409a2bf20f1d97be70dcc6ce7194ec0e148ee25d03e7"
+        }
+      },
+      "normalization": {
+        "center": [
+          101.60000000000001,
+          97.2,
+          61.2
+        ],
+        "scale": 132.48758432396602
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__074__random_2\\R32_master.npz",
+        "bytes": 1648100,
+        "sha256": "bd50886404ec8998e6ebab8557746c35c198bb63ed13f73b5e6f09c1234eaf7f"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__074__random_2\\result.json",
+        "bytes": 4681,
+        "sha256": "9901c0f7da3c42c2b99a940c9fe3fe865cb22286b6dae67b8a78ef8296247df9"
+      }
+    },
+    {
+      "case_id": "train__074__frontoorbital",
+      "source_id": "train:074",
+      "face_rows": 71624,
+      "prefixes": {
+        "8192": "139988a7e008849c43da19618390d80afcdbd788e44b9ca7c5a7e1b951f64a1c",
+        "16384": "98eec03e32c2815d68b4d29204e98a3608910bbdd4c14c4e2ddf984353291d3e",
+        "32768": "278fd95cc3acc703adccf0f4b0d8be0ab829aafc98ab5ce274c003195a37f7e5"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\frontoorbital\\074.nrrd",
+        "sha256": "66bd9ddba4ae3eee9812b943ea8c89da81bd3e71cc54a653915396c19de0d91e"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\frontoorbital\\074.nrrd",
+        "sha256": "5c5ba7eee089b38ca1590657ed67b1530a345d0600818e319667ad2c4dd54c62"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 554782,
+          "sha256": "66bd9ddba4ae3eee9812b943ea8c89da81bd3e71cc54a653915396c19de0d91e"
+        },
+        "G": {
+          "bytes": 159167,
+          "sha256": "5c5ba7eee089b38ca1590657ed67b1530a345d0600818e319667ad2c4dd54c62"
+        },
+        "old_point_bank": {
+          "bytes": 153299,
+          "sha256": "8b536003d53632acae09a5b27ea86d4ea1b8d97dd820f708d7bde87e2d4ff727"
+        }
+      },
+      "normalization": {
+        "center": [
+          101.60000000000001,
+          97.2,
+          61.2
+        ],
+        "scale": 132.48758432396602
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__074__frontoorbital\\R32_master.npz",
+        "bytes": 1609595,
+        "sha256": "3935860e2accdf97432be67ae5ac9fb8e7df58b31c07b48614b915df56ef9f9f"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__074__frontoorbital\\result.json",
+        "bytes": 4606,
+        "sha256": "fd824b6aafaefe9cd3377f0654e17ad1186c292c44adb2337bc82b5bb9d52b26"
+      }
+    },
+    {
+      "case_id": "train__039__bilateral",
+      "source_id": "train:039",
+      "face_rows": 86606,
+      "prefixes": {
+        "8192": "a782accb9c2f93c653fce034e90a086b9f7d1c734bf0eabbda6b1267470bd753",
+        "16384": "cc04ad22d3c4c5ee282c62115cb24c5c8c7fe5711584d7969dc68e99207ec7a3",
+        "32768": "a9c6b35bcca6b2141fee22227818c58996793ea0ccc1950ac52f7f67b66117a5"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\bilateral\\039.nrrd",
+        "sha256": "36eda87c0c417f976e413d3d36ad967f6e6278aa3521e6820707a7479d0ddc2d"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\bilateral\\039.nrrd",
+        "sha256": "1b80f603d31b4a1fce84128c1ea24bf6a00b1ffd32da702f90d2423117570668"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 549407,
+          "sha256": "36eda87c0c417f976e413d3d36ad967f6e6278aa3521e6820707a7479d0ddc2d"
+        },
+        "G": {
+          "bytes": 161469,
+          "sha256": "1b80f603d31b4a1fce84128c1ea24bf6a00b1ffd32da702f90d2423117570668"
+        },
+        "old_point_bank": {
+          "bytes": 156335,
+          "sha256": "9e88cea3401d512663b198935d5fa42b7a03b8ab9bd646345d165e251edd9eee"
+        }
+      },
+      "normalization": {
+        "center": [
+          103.20000000000002,
+          102.80000000000001,
+          57.6
+        ],
+        "scale": 128.78322872175553
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__039__bilateral\\R32_master.npz",
+        "bytes": 1636482,
+        "sha256": "ff4422b8063d65509cb69299fea66ec0421ded31dda8d93eb8b8a33f6eab6016"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__039__bilateral\\result.json",
+        "bytes": 4645,
+        "sha256": "72451a3064eae079e9079a74d5bb330cdad1753e09096507703925065a198103"
+      }
+    },
+    {
+      "case_id": "train__039__parietotemporal",
+      "source_id": "train:039",
+      "face_rows": 125994,
+      "prefixes": {
+        "8192": "c95a33311a7a8ac7a1ac5f5cb065a4d34769bd60dd084290eb94894695083cf5",
+        "16384": "e02af9af24065904861067dc6558f21df57423bcb7c228fcf8982e7b5cb32fd3",
+        "32768": "ab7bec6fc16e8f197a541d433676622cf0dc21ce15d8df467ffbc007925c6541"
+      },
+      "D": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\defective_skull\\parietotemporal\\039.nrrd",
+        "sha256": "1c77237cd3ff5843cfbdea4b305b161817773871c0976802bce108f5e3ed1eb4"
+      },
+      "G": {
+        "path": "E:\\dataset\\SkullBreak\\raw\\train\\implant\\parietotemporal\\039.nrrd",
+        "sha256": "c91c04e04a0f512cae97ee7657718ef7fe82e29c353ff6e85f7e90b5519d02ac"
+      },
+      "expected_grid": {
+        "defective": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        },
+        "implant": {
+          "shape": [
+            512,
+            512,
+            512
+          ],
+          "axes": [
+            [
+              0.4,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.4,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.4
+            ]
+          ],
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "units": null
+        }
+      },
+      "file_identities": {
+        "D": {
+          "bytes": 528943,
+          "sha256": "1c77237cd3ff5843cfbdea4b305b161817773871c0976802bce108f5e3ed1eb4"
+        },
+        "G": {
+          "bytes": 180840,
+          "sha256": "c91c04e04a0f512cae97ee7657718ef7fe82e29c353ff6e85f7e90b5519d02ac"
+        },
+        "old_point_bank": {
+          "bytes": 157523,
+          "sha256": "c3ca06d187078c848ab7d8fa30c8392a26a5ba58eb8ecd314c54ba5d86742783"
+        }
+      },
+      "normalization": {
+        "center": [
+          103.20000000000002,
+          102.2,
+          57.6
+        ],
+        "scale": 129.22368204009666
+      },
+      "master": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__039__parietotemporal\\R32_master.npz",
+        "bytes": 1646147,
+        "sha256": "f44e462734e12e0f4701be08a8621986be5ebebb07ca071ad32b712bf4422820"
+      },
+      "base_result": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_scale_20261205_v2\\g0_s0_preparation_v1\\g0_sens30_request_v1\\G0_SENS30_remaining25_once_v1\\train__039__parietotemporal\\result.json",
+        "bytes": 4698,
+        "sha256": "3a9fef2273e7b433bb6eea3a5dcd040116d908b2ad43ca65bcc1f1965b2b1f6b"
+      }
+    }
+  ],
+  "budget": {
+    "preflight": {
+      "available_ram_bytes": 6376288256,
+      "free_disk_bytes": 359907164160
+    },
+    "max_frozen_face_rows": 328240,
+    "max_volume_and_baseline_worker_seconds": 38.46800000000076,
+    "synthetic_full_case_seconds": 29.110000000000582,
+    "projection_with_20pct_seconds": 973.1232000000192
+  },
+  "reference": {
+    "A1": 1,
+    "A4": 4,
+    "A16": 16,
+    "forward": "area-weighted face cells and Lipschitz enclosures",
+    "reverse": "exact point-to-union of exposed voxel faces; discrete fill-radius enclosure",
+    "historical_A2_alias": "A4",
+    "source_macro": "six equally weighted sources",
+    "saved_distance_vectors": "float64 SHA256 and row counts, scores and bounds inline"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_STOP",
+  "request": {
+    "bytes": 10894,
+    "sha256": "ee5cb841f766fd340ce0dad0c2fd9293d5d6578ab209ba6b4e53c4d3de727b00"
+  },
+  "staged_files_verified": [],
+  "error": "TimeoutExpired: Command '['wsl.exe', '-e', '/home/zhj/.local/bin/hpc5000', 'exec', '--timeout', '45', '--', 'set -eu; test \"$(hostname)\" = shu-common-25721452-notebook-nv0dr7-0; test \"$(id -u)\" = 1000; test \"$(nvidia-smi --query-gpu=uuid --format=csv,noheader)\" = GPU-8871928d-7504-c5fe-1c06-8c436f9e56d5; test \"$(stat -c %d /home/jovyan)\" = 197; test \"$(stat -c %d /tmp)\" = 210; test ! -e /home/jovyan/pv_scale_sap; test ! -L /home/jovyan/pv_scale_sap; test \"$(df -B1 --output=avail /home/jovyan | tail -1)\" -ge 19327352832; test \"$(df -B1 --output=avail /tmp | tail -1)\" -ge 12884901888; test -f /tmp/pv_scale_sap_nv0dr7_v1/wheels/torch-2.4.1+cu118-cp310-cp310-linux_x86_64.whl; test ! -L /tmp/pv_scale_sap_nv0dr7_v1/wheels/torch-2.4.1+cu118-cp310-cp310-linux_x86_64.whl; test \"$(stat -c %s -- /tmp/pv_scale_sap_nv0dr7_v1/wheels/torch-2.4.1+cu118-cp310-cp310-linux_x86_64.whl)\" = 381626139; test \"$(sha256sum -- /tmp/pv_scale_sap_nv0dr7_v1/wheels/torch-2.4.1+cu118-cp310-cp310-linux_x86_64.whl | cut -d \" \" -f 1)\" = 6df81c1c2f89930b0548bd80b812aab80d7fecde0e5a6ae941aa5fe93cca7356; test -f /tmp/pv_scale_sap_nv0dr7_v1/control/install_sap_offline_once_v1.py; test ! -L /tmp/pv_scale_sap_nv0dr7_v1/control/install_sap_offline_once_v1.py; test \"$(stat -c %s -- /tmp/pv_scale_sap_nv0dr7_v1/control/install_sap_offline_once_v1.py)\" = 10550; test \"$(sha256sum -- /tmp/pv_scale_sap_nv0dr7_v1/control/install_sap_offline_once_v1.py | cut -d \" \" -f 1)\" = ab698447ce196d2b752b15ed23cc38eba59c83b5a673f6ed06f168d0ab2f7fea; test -f /tmp/pv_scale_sap_nv0dr7_v1/control/pip_offline_exact.txt; test ! -L /tmp/pv_scale_sap_nv0dr7_v1/control/pip_offline_exact.txt; test \"$(stat -c %s -- /tmp/pv_scale_sap_nv0dr7_v1/control/pip_offline_exact.txt)\" = 11738; test \"$(sha256sum -- /tmp/pv_scale_sap_nv0dr7_v1/control/pip_offline_exact.txt | cut -d \" \" -f 1)\" = 82cd640f870724fcf2b4d024db8ea5844f8862cc7265d5285f732eba25461b9d; test -f /tmp/pv_scale_sap_nv0dr7_v1/control/conda_order.json; test ! -L /tmp/pv_scale_sap_nv0dr7_v1/control/conda_order.json; test \"$(stat -c %s -- /tmp/pv_scale_sap_nv0dr7_v1/control/conda_order.json)\" = 958; test \"$(sha256sum -- /tmp/pv_scale_sap_nv0dr7_v1/control/conda_order.json | cut -d \" \" -f 1)\" = 0d1cd3c72994fa54b4422de8e5cd3fada705a9b23558abe3e4c9daae22c23317; test ! -e /tmp/pv_scale_sap_nv0dr7_v1/recovery_torch_v2; test ! -L /tmp/pv_scale_sap_nv0dr7_v1/recovery_torch_v2; umask 077; mkdir -- /tmp/pv_scale_sap_nv0dr7_v1/recovery_torch_v2; echo TORCH_RESUME_READY']' timed out after 60 seconds",
+  "complete": null,
+  "prefix_preserved": null,
+  "remaining_transport_files": null,
+  "elapsed_seconds": 60.01599999999962,
+  "installation_calls": 0
+}

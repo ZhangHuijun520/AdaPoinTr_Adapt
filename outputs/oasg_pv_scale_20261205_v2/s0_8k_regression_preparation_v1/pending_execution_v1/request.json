@@ -1,0 +1,136 @@
+{
+  "schema": "PV_SCALE_S0_8K_CUDA_ONCE_V1",
+  "launch_status": "PENDING_EXPLICIT_AUTHORIZATION",
+  "hostname": "shu-common-25721452-notebook-nv0dr7-0",
+  "gpu_uuid": "GPU-8871928d-7504-c5fe-1c06-8c436f9e56d5",
+  "stage": "/tmp/pv_scale_s0_8k_nv0dr7_v1",
+  "output": "/home/jovyan/pv_scale_s0_8k_v1",
+  "automatic_retry": false,
+  "limits": {
+    "wall_s": 1200,
+    "start_gpu_free_mib": 20480,
+    "disk_free_bytes": 8589934592,
+    "peak_torch_reserved_mib": 17408,
+    "start_host_free_kib": 12582912,
+    "record_limit_bytes": 134217728,
+    "tile": 256
+  },
+  "call_budget": {
+    "inference_forward": 5,
+    "training_forward": 1,
+    "get_loss": 1,
+    "candidate_loss": 1,
+    "autograd_grad": 2,
+    "backward": 0,
+    "optimizer_step": 0
+  },
+  "gradient_parameters": [
+    "base_model.grouper.layer1.0.weight",
+    "base_model.coarse_pred.4.weight",
+    "base_model.decoder.blocks.0.cond_ssm.in_proj.weight",
+    "decode_head.layer.fc2.weight"
+  ],
+  "historical_gpu_uuid": "GPU-3fea2502-c54e-30e1-ae67-8696c29238d2",
+  "cross_device_history_replay": true,
+  "python_sha256": "01b4275dc374dcae51d245bda004daad6d7882d3f5de7f9852567bb7ab83180d",
+  "old_worker_sha256": "fd18f3636f2a68657705a994c1bbaf35a3357cf92aebd4981989e7f8619adb91",
+  "original_chamfer_source_sha256": "6456934164750c2d326236effe4827dc37c77a7d6d915d3c28fa65a90a9b1c50",
+  "replay": {
+    "train__004__bilateral": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__004__bilateral_8192.npz",
+      "sha256": "6f3cf42d880e10cd43d53a56fe409090d0104926c78948fcb7e3b0346a9c9b73",
+      "partial_sha256": "79ab89928af2684a85f747b9c48db220b79bc9647d799487e810bc2f9c811605"
+    },
+    "train__000__bilateral": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__000__bilateral_8192.npz",
+      "sha256": "90f41c3044029658eccde2d7e3f3182b6aac9f2af5fa3977c7d723af95acec98",
+      "partial_sha256": "1f98b4473120c1aef6af254e1a727915190dae8f3482f0628dcdab52779fae15"
+    },
+    "train__001__bilateral": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__bilateral_8192.npz",
+      "sha256": "a8afe1793a9338478662b1d9b18df2bedb337dd60c3bf133c1c4284b7a22654e",
+      "partial_sha256": "25bc9831751d053d65baff74d89f9236582673c1b32f4c559e3c5dcffd39acc2"
+    }
+  },
+  "training": {
+    "train__047__parietotemporal": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__047__parietotemporal_8192.npz",
+      "sha256": "89bd6ede1f1acec0fae180ff4a6e85709902e86d72bf912722e235d2aee9f97f",
+      "partial_sha256": "ac344add507bcd434ce7e141f3afd4ace81c4f9b3bd65ab0d46ccfa742cbfc90",
+      "target_sha256": "3cf755f03528cdbbc295de8a347661f101131e704ab2ed9bfd08a2d5fd5ef6f5"
+    },
+    "train__028__parietotemporal": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__028__parietotemporal_8192.npz",
+      "sha256": "7e32a3d2e4298e480969b4d41189fbd9b3a999ba07931208cc06dc910e915eb3",
+      "partial_sha256": "61e14efa2c3a49be961afa18363fa5e1b7339978b6fec84c2c5268a4b17134d2",
+      "target_sha256": "25327ebe8f8931ab93cd032eaafee140fd9d6bd80301e303a834ef5f18122784"
+    },
+    "train__089__frontoorbital": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__089__frontoorbital_8192.npz",
+      "sha256": "fa291a1bce06beae5529b43a574be780ca76546589072e562053707a096f19c9",
+      "partial_sha256": "7e0c824b4047ffad70f529f98bca446c458414951c4a3004fba5bd2be27695c9",
+      "target_sha256": "9599f87fc8641cbb2d99c4d7b45399c16b132a0cb9049fe09635f89210de9406"
+    },
+    "train__034__bilateral": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__034__bilateral_8192.npz",
+      "sha256": "2f87f672875d3978b1bb67ea0c021f4f550d11e358f6b9ca739dd0cb12b0cb02",
+      "partial_sha256": "ee6d1ac00109dd1c9f5f4ea8438ce192b9661ce020be1c0befa3e0669e17ec6b",
+      "target_sha256": "a924fddaaca3467338b5d49b7454813b8daa0e5eb6ca863dfa38298908098c8b"
+    },
+    "train__099__frontoorbital": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__099__frontoorbital_8192.npz",
+      "sha256": "5a3f7bf51e70a61738cc1f846a9c40548dbb85da76196f6c66ad55cfdac91e5c",
+      "partial_sha256": "22842b56976cb07554f80086dd2f9df3be417f230fe0ea621d9b55094b5f24c7",
+      "target_sha256": "72d0317cd6a6d5bdd019a42a1d8ef41b46ba8e9316da89143730eb9c9ef324e2"
+    },
+    "train__006__random_1": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__006__random_1_8192.npz",
+      "sha256": "cfef8e6e3e093599e62fcfd2ea328db67414836918c579cbcbe4c25e0a9c6bbe",
+      "partial_sha256": "b49f0b7e5802bc5c43fc487a8a3313e22b96da0ddb184a8463058582dcd48dc0",
+      "target_sha256": "e471cd98cc5bb17320c049ba2c5a40fac4c7d710685887d048d9917579cf14c9"
+    },
+    "train__026__parietotemporal": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__026__parietotemporal_8192.npz",
+      "sha256": "a4015bd697144f206c741517237f81b25aabc4d7c864a2c28ac6689bab898d5f",
+      "partial_sha256": "417fb5613466bad241d6c721fa3d0af3e26755787c7d25b5997bd4af06216c5e",
+      "target_sha256": "56e15caa404eef4e5e65d984ea9c5cf3509f10c75449b682fae85720600febab"
+    },
+    "train__102__frontoorbital": {
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldc_8192_seed0_v1/points/train__102__frontoorbital_8192.npz",
+      "sha256": "6dc99504e85e579c118d3b7701c5632bdb25019c9477c6940d9515b92830ddbc",
+      "partial_sha256": "0d9b03bff8653aa51b3132f213910305bad8718c019b30956cfa82a744cbe94b",
+      "target_sha256": "2a74a893e4a3bc358eccb07f77df32bd96f43e6f0c15d14f7e1d92a03f0a81a4"
+    }
+  },
+  "payload": {
+    "s0_regression_once_v1.py": "02da9fe38a901b184020bb646dd066c65e7430a7d3374b808cd3b8dce34a6a0c",
+    "s0_native_observer_v1.py": "3790515d888527b1ccc3edf4b625b1e7b53d7690b81713c3a11cc178fe9cd025",
+    "s0_loss_probe_v1.py": "9af7aa594eb904dd2578d5c1e343c976f83c076c3e6030de3aa6dd06c113569c",
+    "s0_chamfer_v1.py": "3e65dccec3a16862503f73862f2f177f4b371fe59d238f737e8721778bfe6df1",
+    "s0_004_native_A.npz": "bb9fc11c084a0dca546a99e93b1732e1769ea34a46ac176716b991186cd927a0",
+    "launch_s0_once_v1.sh": "86e2f0fa475287e0950e4b967a6024bf7aed941fa23fb7765dd13f10d7788b9c"
+  },
+  "local_evidence": {
+    "asset_receipt_v1.json": "6c474572cc7176420e04cabdeeb80f331ebc8a7512b68def05375d9a49e487c5",
+    "artificial_cpu_receipt_v2.json": "e89b3ff348eda614ed45d45a062b33037db8255d00d26fab0275b09590ed30cd",
+    "remote_readonly_receipt_v1.json": "b48b2189befe45134342087c9a447bf782dfe625a13c4a92dec78992271a88a6"
+  },
+  "contract": {
+    "historical_case": "train__004__bilateral",
+    "history_source": "frozen D2 A Native",
+    "same_device_pair_cases": [
+      "train__000__bilateral",
+      "train__001__bilateral"
+    ],
+    "num_points": 8192,
+    "batch": 8,
+    "amp": false,
+    "tf32": false,
+    "no_weight_or_batchnorm_buffer_updates": true,
+    "historical_backend": "torch.cdist on CUDA",
+    "candidate": "blocked bidirectional Euclidean CD",
+    "historical_millimetre_metrics_if_nonidentical": "offline audit required",
+    "training_order_role": "S0 measurement only, historical training schedule unchanged",
+    "protected_holdout_payload_reads": 0
+  }
+}
