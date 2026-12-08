@@ -1,0 +1,101 @@
+{
+  "both_m8_match_historical": 16,
+  "call_order": [
+    "historical_M8_004",
+    "current_M8_004",
+    "current_T8_training_case"
+  ],
+  "completion": {
+    "bytes": 9345,
+    "independent_remote_sha256": "d15a24c244389b72d4d07eaf937e2f2403e1e88dc180c4b2f83551a6934728f1",
+    "local_sha256": "d15a24c244389b72d4d07eaf937e2f2403e1e88dc180c4b2f83551a6934728f1"
+  },
+  "counts": {
+    "backward": 0,
+    "inference_forward": 3,
+    "loss": 0,
+    "optimizer_step": 0
+  },
+  "evidence_limits": [
+    "T8 has separate case and weights; digest schema and recorded internal checks are auditable but its raw tensors were not retained",
+    "RNG restoration uses recorded checks; raw RNG states were not retained",
+    "Single profiled inference per phase does not establish head-to-head resource value or AdamW requirements"
+  ],
+  "historical_trace_sha256": "43a90094cfd460f960b719b959203802756dab78bcfd947dbb5309dba914c231",
+  "launch_receipt_sha256": "7a8b71f187ce006e7c955dd7e604c641e6837596eecf057e920ae516de625ca5",
+  "new_forward_calls": 0,
+  "outer_rng_restored": true,
+  "output_inventory": {
+    "files": [
+      "completion.json"
+    ],
+    "scratch_directories": [
+      "cache",
+      "hf",
+      "mpl",
+      "tmp",
+      "triton"
+    ]
+  },
+  "phase_results": {
+    "current_M8_004": {
+      "dispatch": [
+        "MambaInnerFn"
+      ],
+      "gradients_absent": true,
+      "host_rss_gib": 2.4007339477539062,
+      "persistent_state_sha256": "695ec4163effb3a6569b3c7725a5863bde0881888ad1208ec35084c7d1f2c8e9",
+      "reserved_mib": 268.0,
+      "rng_restored": true,
+      "trace_fields": 16
+    },
+    "current_T8_training_case": {
+      "dispatch": [
+        "aten::_efficient_attention_forward",
+        "aten::_scaled_dot_product_efficient_attention",
+        "aten::scaled_dot_product_attention"
+      ],
+      "gradients_absent": true,
+      "host_rss_gib": 2.4019927978515625,
+      "persistent_state_sha256": "a0a784fbb3733824074c29d4025ced20d739286c40b7a28325b023ef8ddbe238",
+      "reserved_mib": 234.0,
+      "rng_restored": true,
+      "trace_fields": 16
+    },
+    "historical_M8_004": {
+      "dispatch": [
+        "MambaInnerFn"
+      ],
+      "gradients_absent": true,
+      "host_rss_gib": 1.5123672485351562,
+      "persistent_state_sha256": "695ec4163effb3a6569b3c7725a5863bde0881888ad1208ec35084c7d1f2c8e9",
+      "reserved_mib": 268.0,
+      "rng_restored": true,
+      "trace_fields": 16
+    }
+  },
+  "post_install_audit_sha256": "702efd6d132acd2498ec98f04769f219331b338652411bb63d1151a82ad2384f",
+  "recomputed_trace_hashes": {
+    "anchors": "11f8f6e49bcd7d6a24c9db004cab135d8f2a08e8e93971eade4d2ff39b492fd7",
+    "coarse": "bb302cf2e183cf524eee0b5637adafc273f18d224e53f2b702efb40295c32273",
+    "cross_knn": "6897811002affc5eeb326d4db8bdd074db675d6a836b054f88f0d74bb2d0e26b",
+    "decoder": "9769c334528196b21221909db12484ffafb395a6f7f583830b66df5d2937be0c",
+    "delta": "83d4fbf600dfb7dad7bd4007608ab8e1f406e6d1625abba8b5ef14d87c6e4c17",
+    "dense": "a141f6b812157fbe59a3453297102e951e9098bbb3bbe2f6d678a9ae5d04e259",
+    "fc_input": "7f0ad59cc2aca5d0ba02c0ece9133a502448dd62d036c140ad756c0cdc6f8133",
+    "fps256": "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+    "fps256_input_rows": "a338b569367818232c114fde57293e88012adda131481727c112e2ae0fdb31c2",
+    "fps512": "2879ff17ca634d51b795d8944793c3907be6f613c46f16a7bd1b95156f52acd0",
+    "inverse_query_order": "5a4b61218cdb38b6afc2b42b9c6811360cd49fc36188777f416c2aa21b9f3000",
+    "memory": "14520eb6139a3de2aa806ace3b13ba50b47ee6c39da32765595c6f4af4990c10",
+    "memory_order": "75649b72fedcaebb436db1016087d6dc84c3d7666d8cfb0ef0318e873cc21a2d",
+    "query_order": "aceec98e37ced70d8c5397c701286e065f0a8f3c3ecb9c1eb4bd1bd2852e6b10",
+    "relative": "615b95b55e278f36f7b711b91ff9b5d324ba33314993baf76b9f90a79f54f5dd",
+    "self_knn": "bf6bd4f6203abeb38ac6eab2873f21fa6054851131c9b8907daa549e3a349ff1"
+  },
+  "request_sha256": "9c3d7fe8e6600db348bc1d8f7bbacade092a9df2f8acae7d1cab9749a2b43ccc",
+  "same_card_max_abs": 0.0,
+  "server_writes": 0,
+  "status": "P0_INFERENCE_READONLY_FREEZE_AUDIT_PASS",
+  "wall_seconds": 16.83773520961404
+}

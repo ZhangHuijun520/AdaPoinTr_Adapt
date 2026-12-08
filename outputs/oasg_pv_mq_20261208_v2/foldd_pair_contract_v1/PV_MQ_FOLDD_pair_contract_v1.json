@@ -1,0 +1,96 @@
+{
+  "arm_order": [
+    "M8",
+    "T8"
+  ],
+  "batch_size": 8,
+  "checks_remaining": [
+    "remote 315 input paths/row identity and output space",
+    "production entry and common initial materialization",
+    "paired starting RNG evidence and GPU slot availability"
+  ],
+  "formal_training_authorized": false,
+  "frozen_order_torch": "2.4.1+cpu",
+  "historical_sampler_replayed_epochs": 100,
+  "initial_state": {
+    "actual_shared_initial_artifact": "pending production materialization and strict cross-arm verification",
+    "checkpoint_warmstart": false,
+    "common_ledger_sha256": "fd895f013e2049e7a39d5895e50cf0a2fa1c00a3dad07794511d6b28fe8f97b3",
+    "construction": {
+      "artificial_fixture": false,
+      "historical_B_initial_state_SHA256": "48d7bf2f71ec7f2b163216183e58d300cc9aebc85a54228a8a2fd1919f4fd03b",
+      "initializer_sha256": "a445481a3400d4c8ef6d07af164d64430d9fc2c9ec30a80f0d339bb5a636966b",
+      "run_identity": {
+        "fold": "D",
+        "seed": 2026120801,
+        "variant": "A"
+      },
+      "shared_initial_state_SHA256": "983be5443eb7f4a89ac930b085a7790ad7a5c4361a30d6ac77fd70935944f853",
+      "shared_tensors": 410,
+      "total_parameters": 39907012
+    },
+    "expected_per_arm_sha256": {
+      "M8": "42971c521138087deb159677e3136207351182b2435f61a4af038bd45a12768e",
+      "T8": "a0a784fbb3733824074c29d4025ced20d739286c40b7a28325b023ef8ddbe238"
+    }
+  },
+  "inputs": {
+    "exposure_sha256": "de27ad7c1ccef2596d408cd2934b8591210e30ea688888c183ca8be941cb9660",
+    "order_sha256": "16fdeae7d6fd984b2ad368aaf268157400f1bdfafea26e7d9a5df95e6e99f445",
+    "role_sha256": "5abff4479460bad89d571024374f56db7eb13d26b418e5dc16cf77e9807b05b1",
+    "rows_sha256": "233191adf3dc0106e80acdf6f1658dca0273f4fe24d4ab0569bb473053907c77"
+  },
+  "resources": {
+    "fold_D_prediction_resource_cap_seconds": 3600,
+    "fold_D_training_cap_seconds": 14400,
+    "gpu_free_mib_observed": 24090,
+    "gpu_reserved_time": "not yet confirmed",
+    "gpu_uuid": "GPU-e763d389-b4c2-4dc8-9571-d7343ec328b1",
+    "headroom_by_arm": {
+      "M8": 0.393500634318581,
+      "T8": 0.41408939611314477
+    },
+    "loading_and_checkpoint_io": "pending full-fold asset/output readiness and cost accounting",
+    "p0_budget_hours": 2,
+    "persistent_disk_bytes_observed": 13451132928,
+    "prediction_count": 210,
+    "project_core_cap_hours": 7,
+    "project_max_cap_hours": 18,
+    "source_adamw_audit_sha256": "15061592020e1d00951fcc58794a13e0f2466be339885d8235e41f06c7c124eb",
+    "train_compute_only_seconds": 2634.2228676751256,
+    "training_cap_unallocated_seconds": 11765.777132324874
+  },
+  "rng": {
+    "augmentation": {
+      "enabled": false,
+      "reason": "frozen load_case and training runtime consume the normalized arrays directly"
+    },
+    "batch_order_seed_rule": "2026120801 + zero-based epoch",
+    "cpu_reference": {
+      "numpy_mt19937_key_sha256": "c6c9dd02df6b8c290e72823536a38e5ae178f2649edf18c06aa737a0fe71bdeb",
+      "python_state_sha256": "e877657e7e2319e413aa6743cac7b49c7dee0a4c82aaf19cc05e2b13b0273727",
+      "torch_cpu_state_sha256": "0d5523968487ad25493ee8d21053472ad0dacbebb6d59adc0190885ce7da419c"
+    },
+    "loader": {
+      "batch_sampler": "frozen lists",
+      "generator_seed_rule": "zero-based epoch per historical runtime",
+      "num_workers": 0
+    },
+    "m8_encoder_mixer_seed": 20261104,
+    "model_construction_seed": 2026120801,
+    "oasg_head_seed": 2026112402,
+    "paired_step_start": {
+      "numpy_legacy": 2026120801,
+      "python": 2026120801,
+      "torch_cpu": 2026120801,
+      "torch_cuda": 2026120801
+    },
+    "remote_production_start_state_fingerprints": "pending production launcher; verify before first forward",
+    "seed": 2026120801,
+    "t8_projection_seed": 2026120502,
+    "timing": "reset after construction and immediately before starting lifecycle, with separate loader generator"
+  },
+  "status": "FOLDD_PAIR_CONTRACT_FROZEN_PRODUCTION_GATE_PENDING",
+  "training_manifest_sha256": "f94dbe21cb9e406db49a51f6578496db3228d783f15c07b28e3d8ae234a33758",
+  "training_requests_created": 0
+}

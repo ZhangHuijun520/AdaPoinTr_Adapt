@@ -1,0 +1,100 @@
+{
+  "arms": {
+    "M8": {
+      "active_parameters": 39839171,
+      "baseline_allocated_gib": 0.15548992156982422,
+      "capture": {
+        "baseline_allocated_bytes": 166956032,
+        "peak_allocated_bytes": 13544472576,
+        "peak_host_rss_bytes": 2149609472,
+        "peak_reserved_bytes": 14791213056
+      },
+      "checked_key_gradients": 25,
+      "loss": 0.6532225608825684,
+      "max_key_l2": 0.14232328534126282,
+      "min_key_l2": 0.008545758202672005,
+      "non_none": 405,
+      "observed_dispatch": "MambaInnerFn",
+      "peak_allocated_gib": 12.614273071289062,
+      "peak_host_rss_gib": 2.0019798278808594,
+      "peak_reserved_gib": 13.775390625,
+      "persistent_state_sha256": "42971c521138087deb159677e3136207351182b2435f61a4af038bd45a12768e"
+    },
+    "T8": {
+      "active_parameters": 31644611,
+      "baseline_allocated_gib": 0.18398380279541016,
+      "capture": {
+        "baseline_allocated_bytes": 197551104,
+        "peak_allocated_bytes": 12980180992,
+        "peak_host_rss_bytes": 2292355072,
+        "peak_reserved_bytes": 14245953536
+      },
+      "checked_key_gradients": 25,
+      "loss": 0.649945855140686,
+      "max_key_l2": 0.32447391748428345,
+      "min_key_l2": 0.02377423457801342,
+      "non_none": 295,
+      "observed_dispatch": "aten::_scaled_dot_product_efficient_attention",
+      "peak_allocated_gib": 12.088735580444336,
+      "peak_host_rss_gib": 2.1349220275878906,
+      "peak_reserved_gib": 13.267578125,
+      "persistent_state_sha256": "a0a784fbb3733824074c29d4025ced20d739286c40b7a28325b023ef8ddbe238"
+    }
+  },
+  "common_keys": 218,
+  "common_ledger_sha256": "fd895f013e2049e7a39d5895e50cf0a2fa1c00a3dad07794511d6b28fe8f97b3",
+  "completion": {
+    "bytes": 59621,
+    "independent_remote_sha256": "6d4a482935e76aad98802c0fbf469c5505d64fca6c9ba6325806384b5c60804f",
+    "local_sha256": "6d4a482935e76aad98802c0fbf469c5505d64fca6c9ba6325806384b5c60804f",
+    "observed_launch_pid_absent": true,
+    "remote_inventory_files": [
+      "completion.json"
+    ],
+    "remote_path": "/home/jovyan/pv_mq_p0_cuda_way2lg_v1/completion.json"
+  },
+  "counts": {
+    "backward": 2,
+    "forward": 2,
+    "loss": 2,
+    "optimizer_step": 0
+  },
+  "evidence_limits": [
+    "L2 summaries and finite-check outcome are recorded; raw gradient vectors are absent",
+    "Per-arm state identities are recorded digests; no raw trained state was written",
+    "Dispatch was collected in training mode; fresh inference dispatch and new/old M8 weight replay were not covered by this request",
+    "AdamW step and state allocation require a separately authorized run"
+  ],
+  "historical_8k_audit_sha256": "fa7df1bc311e5c11c84a20f26af691be171de443f4eda47cb74f78f8ff570cc3",
+  "independently_recomputed_oasg_init_tensors": 6,
+  "install_audit_sha256": "65c19666c840ad32c2baa8dc23d19ebd19908d5831555f280476ff9840975c6f",
+  "launch_sha256": "f2892926fa246865ef8c4d42224a6c4b811ae78f3245b84b3dffaf95a75c1bb6",
+  "new_backward": 0,
+  "new_forwards": 0,
+  "new_optimizer_steps": 0,
+  "ordered_cases": [
+    "train__047__parietotemporal",
+    "train__028__parietotemporal",
+    "train__089__frontoorbital",
+    "train__034__bilateral",
+    "train__099__frontoorbital",
+    "train__006__random_1",
+    "train__026__parietotemporal",
+    "train__102__frontoorbital"
+  ],
+  "request_sha256": "1699c454a3d1dc33128a1cc1f5ff496933365bc9ef249c37ce2dcd1096180562",
+  "server_writes": 0,
+  "startup_preflight": {
+    "asset_count": 63,
+    "gpu": {
+      "driver": "570.190",
+      "free_mib": 24090,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "total_mib": 24564,
+      "uuid": "GPU-e763d389-b4c2-4dc8-9571-d7343ec328b1"
+    },
+    "host_available_bytes": 41542402048
+  },
+  "status": "P0_CUDA_ZERO_UPDATE_EXECUTED_SCOPE_AUDIT_PASS",
+  "wall_seconds": 21.31417979579419
+}

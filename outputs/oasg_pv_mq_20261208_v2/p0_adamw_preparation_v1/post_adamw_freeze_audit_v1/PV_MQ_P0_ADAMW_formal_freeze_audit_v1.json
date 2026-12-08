@@ -1,0 +1,103 @@
+{
+  "arms": {
+    "M8": {
+      "call_counts": {
+        "backward": 5,
+        "clip": 5,
+        "forward": 5,
+        "loss": 5,
+        "optimizer_step": 5
+      },
+      "committed_steps": 5,
+      "compute_only_seconds": 1429.3168772757053,
+      "cuda_capacity_headroom_fraction": 0.393500634318581,
+      "estimated_device_headroom_fraction": 0.4051839073440808,
+      "estimated_device_peak_bytes": 15320809472,
+      "first_state": {
+        "parameter_states": 405,
+        "scalar_tensors": 405,
+        "tensor_bytes_by_device": {
+          "cpu": 1620,
+          "cuda": 318713368
+        }
+      },
+      "first_step_seconds": 1.5199696579948068,
+      "peak_reserved_bytes": 14810087424,
+      "slowest_later_step_seconds": 0.281916543841362
+    },
+    "T8": {
+      "call_counts": {
+        "backward": 5,
+        "clip": 5,
+        "forward": 5,
+        "loss": 5,
+        "optimizer_step": 5
+      },
+      "committed_steps": 5,
+      "compute_only_seconds": 1204.9059903994203,
+      "cuda_capacity_headroom_fraction": 0.41408939611314477,
+      "estimated_device_headroom_fraction": 0.4253760584595343,
+      "estimated_device_peak_bytes": 14800715776,
+      "first_state": {
+        "parameter_states": 295,
+        "scalar_tensors": 295,
+        "tensor_bytes_by_device": {
+          "cpu": 1180,
+          "cuda": 253156888
+        }
+      },
+      "first_step_seconds": 0.24479652103036642,
+      "peak_reserved_bytes": 14289993728,
+      "slowest_later_step_seconds": 0.23765404149889946
+    }
+  },
+  "budget_scope": "Repeated fixed-batch compute with input transfer, excluding full-fold loading, checkpoint I/O, prediction and slot availability",
+  "completion": {
+    "bytes": 17336,
+    "local_sha256": "cb9226157a497f4d135881600b6adac46fdd7188611bea36f1c359c4b2ab882c",
+    "path": "/home/jovyan/pv_mq_p0_adamw_way2lg_v1/completion.json",
+    "remote_independent_sha256": "cb9226157a497f4d135881600b6adac46fdd7188611bea36f1c359c4b2ab882c"
+  },
+  "conservative_cuda_capacity_headroom_gate_pass": true,
+  "count_scope": "Ordered completed-step records and aggregate attempted counters, not a separate function-call trace",
+  "cuda_mem_get_info_capacity_bytes": 25261047808,
+  "estimated_peak_limit_bytes": 23180869632,
+  "fold_D_training_budget_seconds": 14400,
+  "formal_training_authorized": false,
+  "gpu_uuid": "GPU-e763d389-b4c2-4dc8-9571-d7343ec328b1",
+  "headroom_scope": "Allocator reserved peak plus step-start non-allocator usage, not a directly sampled device-wide peak",
+  "install_audit_sha256": "6708b27161d26b78f2e41e8a4882c717697f7e93236d3a0f54c0760b90f53d33",
+  "launch_sha256": "08748239c30d414a1af2a14f5175abc736c2468cc8631f2b93986c10dc2b484f",
+  "new_cuda_calls": 0,
+  "nvidia_smi_capacity_bytes": 25757220864,
+  "ordered_cases": [
+    "train__047__parietotemporal",
+    "train__028__parietotemporal",
+    "train__089__frontoorbital",
+    "train__034__bilateral",
+    "train__099__frontoorbital",
+    "train__006__random_1",
+    "train__026__parietotemporal",
+    "train__102__frontoorbital"
+  ],
+  "pair_compute_only_minutes": 43.90371446125209,
+  "pair_compute_only_seconds": 2634.2228676751256,
+  "physical_headroom_gate_pass": true,
+  "remaining_inside_training_budget_before_overheads_seconds": 11765.777132324874,
+  "remote_writes": 0,
+  "request_sha256": "904d758d2124028a5a17a37956ad6ca103c5ba9efc28feff7de31e6a69c49406",
+  "server_inventory": {
+    "directories": [
+      "cache",
+      "hf",
+      "mpl",
+      "tmp",
+      "triton"
+    ],
+    "files": [
+      "completion.json"
+    ]
+  },
+  "status": "P0_ADAMW_READONLY_FREEZE_AUDIT_PASS",
+  "wall_seconds": 17.812358741648495
+}

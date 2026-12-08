@@ -1,0 +1,244 @@
+{
+  "backend": {
+    "chamfer": "original directional Chamfer on CUDA via torch.cdist",
+    "cuda_initialized": false,
+    "mamba_version": "2.3.1",
+    "native_paths": [
+      "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/selective_scan_cuda.cpython-310-x86_64-linux-gnu.so",
+      "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d_cuda.cpython-310-x86_64-linux-gnu.so",
+      "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/_ext.cpython-310-x86_64-linux-gnu.so"
+    ],
+    "versions": [
+      "2.4.1+cu118",
+      "2.2.6",
+      "1.0.27",
+      "11.8"
+    ]
+  },
+  "calls": [
+    "historical_M8_004",
+    "current_M8_004",
+    "current_T8_training_case"
+  ],
+  "counts": {
+    "backward": 0,
+    "inference_forward": 3,
+    "loss": 0,
+    "optimizer_step": 0
+  },
+  "frozen_position_trace_match": {
+    "anchors": true,
+    "coarse": true,
+    "cross_knn": true,
+    "decoder": true,
+    "delta": true,
+    "dense": true,
+    "fc_input": true,
+    "fps256": true,
+    "fps256_input_rows": true,
+    "fps512": true,
+    "inverse_query_order": true,
+    "memory": true,
+    "memory_order": true,
+    "query_order": true,
+    "relative": true,
+    "self_knn": true
+  },
+  "output_bytes_before_completion": 0,
+  "phases": {
+    "current_M8_004": {
+      "dispatch": [
+        "MambaInnerFn"
+      ],
+      "gradients_absent": true,
+      "peak_host_rss_bytes": 2577768448,
+      "persistent_state_after": "695ec4163effb3a6569b3c7725a5863bde0881888ad1208ec35084c7d1f2c8e9",
+      "persistent_state_before": "695ec4163effb3a6569b3c7725a5863bde0881888ad1208ec35084c7d1f2c8e9",
+      "reserved_bytes": 281018368,
+      "rng": {
+        "rng_restored": true
+      },
+      "trace_sha256": {
+        "anchors": "11f8f6e49bcd7d6a24c9db004cab135d8f2a08e8e93971eade4d2ff39b492fd7",
+        "coarse": "bb302cf2e183cf524eee0b5637adafc273f18d224e53f2b702efb40295c32273",
+        "cross_knn": "6897811002affc5eeb326d4db8bdd074db675d6a836b054f88f0d74bb2d0e26b",
+        "decoder": "9769c334528196b21221909db12484ffafb395a6f7f583830b66df5d2937be0c",
+        "delta": "83d4fbf600dfb7dad7bd4007608ab8e1f406e6d1625abba8b5ef14d87c6e4c17",
+        "dense": "a141f6b812157fbe59a3453297102e951e9098bbb3bbe2f6d678a9ae5d04e259",
+        "fc_input": "7f0ad59cc2aca5d0ba02c0ece9133a502448dd62d036c140ad756c0cdc6f8133",
+        "fps256": "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+        "fps256_input_rows": "a338b569367818232c114fde57293e88012adda131481727c112e2ae0fdb31c2",
+        "fps512": "2879ff17ca634d51b795d8944793c3907be6f613c46f16a7bd1b95156f52acd0",
+        "inverse_query_order": "5a4b61218cdb38b6afc2b42b9c6811360cd49fc36188777f416c2aa21b9f3000",
+        "memory": "14520eb6139a3de2aa806ace3b13ba50b47ee6c39da32765595c6f4af4990c10",
+        "memory_order": "75649b72fedcaebb436db1016087d6dc84c3d7666d8cfb0ef0318e873cc21a2d",
+        "query_order": "aceec98e37ced70d8c5397c701286e065f0a8f3c3ecb9c1eb4bd1bd2852e6b10",
+        "relative": "615b95b55e278f36f7b711b91ff9b5d324ba33314993baf76b9f90a79f54f5dd",
+        "self_knn": "bf6bd4f6203abeb38ac6eab2873f21fa6054851131c9b8907daa549e3a349ff1"
+      }
+    },
+    "current_T8_training_case": {
+      "dispatch": [
+        "aten::_efficient_attention_forward",
+        "aten::_scaled_dot_product_efficient_attention",
+        "aten::scaled_dot_product_attention"
+      ],
+      "gradients_absent": true,
+      "peak_host_rss_bytes": 2579120128,
+      "persistent_state_after": "a0a784fbb3733824074c29d4025ced20d739286c40b7a28325b023ef8ddbe238",
+      "persistent_state_before": "a0a784fbb3733824074c29d4025ced20d739286c40b7a28325b023ef8ddbe238",
+      "reserved_bytes": 245366784,
+      "rng": {
+        "rng_restored": true
+      },
+      "trace_sha256": {
+        "anchors": "2200ddd16778e5392273d5da6a88f5c0841fb32dfa6c4ae7bdea0d65a1dda6e7",
+        "coarse": "bbb040d7f7e371ef53be25a7a3d80f53258d3cc24251df65c6af5c7033fac36a",
+        "cross_knn": "624c407a40594c0542473987e969f133bd2adb84b653d6795796f94c5b0a6388",
+        "decoder": "bd0f8488670673b893ed8ac39570b82f0fe391da8ef6b211849fc05df19d2a39",
+        "delta": "e49ffe141e3680f8b7d5ec36e5410fc701de9f2f9abda257881484bde7be750e",
+        "dense": "ecfd69c4da6d9ddd0fbdfd1b9ff604a0bd5def3e6ca9e2be913bfcd3f4af0e86",
+        "fc_input": "74c47d399d14ab5df9356231cc8879a64dc1b72fc440412544cf6ad88a415751",
+        "fps256": "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+        "fps256_input_rows": "a702f2b65b68dc5b43391ab9a9a2777b4d686d53ac9c9db029b165d42d51e7a0",
+        "fps512": "bbecd29acc6409b41c5201ae7744758231036e95fb4047898eccb2541e5c75c0",
+        "inverse_query_order": "ce34994e57ce1568712438126ec68b3bfa92c5e53b6fc68055832d9f6a131bb9",
+        "memory": "8f697609c409f9301f19ffd80b4b502ae0e62fea9ee474e6bd364077d8cae419",
+        "memory_order": "5fe9632c95eb376c4b81d6daa4c7d7959d13518a61480e659929671794cfad91",
+        "query_order": "1069a02154ce2fa909ecbdae60788d1b2da4014270cc67c075fbffb39a30766b",
+        "relative": "cfeca4129a8af5a3ba313004caaf4c37fbab1f349f495c16afc98cea7ec1c64e",
+        "self_knn": "f0c21c39c9a4f96464ac42635f6147008b3f28fa4e77898955e16c690e40b880"
+      }
+    },
+    "historical_M8_004": {
+      "dispatch": [
+        "MambaInnerFn"
+      ],
+      "gradients_absent": true,
+      "peak_host_rss_bytes": 1623891968,
+      "persistent_state_after": "695ec4163effb3a6569b3c7725a5863bde0881888ad1208ec35084c7d1f2c8e9",
+      "persistent_state_before": "695ec4163effb3a6569b3c7725a5863bde0881888ad1208ec35084c7d1f2c8e9",
+      "reserved_bytes": 281018368,
+      "rng": {
+        "rng_restored": true
+      },
+      "trace_sha256": {
+        "anchors": "11f8f6e49bcd7d6a24c9db004cab135d8f2a08e8e93971eade4d2ff39b492fd7",
+        "coarse": "bb302cf2e183cf524eee0b5637adafc273f18d224e53f2b702efb40295c32273",
+        "cross_knn": "6897811002affc5eeb326d4db8bdd074db675d6a836b054f88f0d74bb2d0e26b",
+        "decoder": "9769c334528196b21221909db12484ffafb395a6f7f583830b66df5d2937be0c",
+        "delta": "83d4fbf600dfb7dad7bd4007608ab8e1f406e6d1625abba8b5ef14d87c6e4c17",
+        "dense": "a141f6b812157fbe59a3453297102e951e9098bbb3bbe2f6d678a9ae5d04e259",
+        "fc_input": "7f0ad59cc2aca5d0ba02c0ece9133a502448dd62d036c140ad756c0cdc6f8133",
+        "fps256": "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+        "fps256_input_rows": "a338b569367818232c114fde57293e88012adda131481727c112e2ae0fdb31c2",
+        "fps512": "2879ff17ca634d51b795d8944793c3907be6f613c46f16a7bd1b95156f52acd0",
+        "inverse_query_order": "5a4b61218cdb38b6afc2b42b9c6811360cd49fc36188777f416c2aa21b9f3000",
+        "memory": "14520eb6139a3de2aa806ace3b13ba50b47ee6c39da32765595c6f4af4990c10",
+        "memory_order": "75649b72fedcaebb436db1016087d6dc84c3d7666d8cfb0ef0318e873cc21a2d",
+        "query_order": "aceec98e37ced70d8c5397c701286e065f0a8f3c3ecb9c1eb4bd1bd2852e6b10",
+        "relative": "615b95b55e278f36f7b711b91ff9b5d324ba33314993baf76b9f90a79f54f5dd",
+        "self_knn": "bf6bd4f6203abeb38ac6eab2873f21fa6054851131c9b8907daa549e3a349ff1"
+      }
+    }
+  },
+  "readiness": {
+    "gpu": {
+      "driver": "570.190",
+      "free_mib": 24090,
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "total_mib": 24564,
+      "uuid": "GPU-e763d389-b4c2-4dc8-9571-d7343ec328b1"
+    },
+    "host_available_bytes": 40863834112,
+    "verified_asset_rows": 55
+  },
+  "request_sha256": "9c3d7fe8e6600db348bc1d8f7bbacade092a9df2f8acae7d1cab9749a2b43ccc",
+  "rng": {
+    "rng_restored": true
+  },
+  "same_card_comparison": {
+    "anchors": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "coarse": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "cross_knn": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    },
+    "decoder": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "delta": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "dense": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "fc_input": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "fps256": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    },
+    "fps256_input_rows": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    },
+    "fps512": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    },
+    "inverse_query_order": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    },
+    "memory": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "memory_order": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    },
+    "query_order": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    },
+    "relative": {
+      "bitwise": true,
+      "max_abs_normalized": 0.0,
+      "passed": true
+    },
+    "self_knn": {
+      "bitwise": true,
+      "max_abs_normalized": null,
+      "passed": true
+    }
+  },
+  "status": "COMPLETE_PENDING_READONLY_AUDIT",
+  "wall_seconds": 16.83773520961404
+}
