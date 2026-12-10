@@ -1,0 +1,470 @@
+{
+  "host": "shu-common-25721452-notebook-mrb8dn-0",
+  "attempt": true,
+  "complete": true,
+  "attempt_data": {
+    "request_sha256": "35a88138ca1c0a88fc6671510b08332a22cf77ca55c2f44da3cbfcce489fc61c",
+    "automatic_retry": false
+  },
+  "attempt_sha256": "12973654699b457473e44f15bc50bc2c227d52718006d7a1250ca378844e4403",
+  "terminal": {
+    "status": "COMPLETE_PENDING_READONLY_AUDIT",
+    "error": null,
+    "request_sha256": "35a88138ca1c0a88fc6671510b08332a22cf77ca55c2f44da3cbfcce489fc61c",
+    "counts": {
+      "forward_train": 24,
+      "forward_eval": 4,
+      "backward": 24,
+      "step": 20
+    },
+    "arms": [
+      {
+        "fold": "C",
+        "arm": "PCN8",
+        "eval_shape": [
+          [
+            1,
+            512,
+            3
+          ],
+          [
+            1,
+            8192,
+            3
+          ]
+        ],
+        "steps": [
+          {
+            "loss": 0.3465226888656616,
+            "parts": {
+              "coarse": 0.3415027856826782,
+              "dense": 0.501990556716919,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 1.2172017097473145,
+            "elapsed_s": 0.14700528234243393,
+            "memory": {
+              "allocated": 12191243264,
+              "reserved": 13507756032,
+              "free": 11422007296
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.2981214225292206,
+            "parts": {
+              "coarse": 0.29364073276519775,
+              "dense": 0.44806963205337524,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.9161075353622437,
+            "elapsed_s": 0.11937684379518032,
+            "memory": {
+              "allocated": 12233564160,
+              "reserved": 13509853184,
+              "free": 11419910144
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.2686590552330017,
+            "parts": {
+              "coarse": 0.2658563256263733,
+              "dense": 0.28027424216270447,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.7458049654960632,
+            "elapsed_s": 0.11766715999692678,
+            "memory": {
+              "allocated": 12233564160,
+              "reserved": 13509853184,
+              "free": 11419910144
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.24905957281589508,
+            "parts": {
+              "coarse": 0.24702796339988708,
+              "dense": 0.20316025614738464,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.5832056403160095,
+            "elapsed_s": 0.11740528466179967,
+            "memory": {
+              "allocated": 12233564160,
+              "reserved": 13509853184,
+              "free": 11419910144
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.24061574041843414,
+            "parts": {
+              "coarse": 0.23909105360507965,
+              "dense": 0.15246926248073578,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.5829840898513794,
+            "elapsed_s": 0.11712262965738773,
+            "memory": {
+              "allocated": 12233564160,
+              "reserved": 13509853184,
+              "free": 11419910144
+            },
+            "optimizer_slots": 28
+          }
+        ],
+        "zero_update": {
+          "loss": 0.3465226888656616,
+          "parts": {
+            "coarse": 0.3415027856826782,
+            "dense": 0.501990556716919,
+            "alpha": 0.01
+          },
+          "preclip_grad_norm": 1.2172017097473145,
+          "elapsed_s": 0.48075301200151443,
+          "memory": {
+            "allocated": 12182723584,
+            "reserved": 13459521536,
+            "free": 11470241792
+          },
+          "optimizer_slots": 0
+        }
+      },
+      {
+        "fold": "C",
+        "arm": "Ada8-DN",
+        "eval_shape": [
+          [
+            1,
+            256,
+            3
+          ],
+          [
+            1,
+            8192,
+            3
+          ]
+        ],
+        "steps": [
+          {
+            "loss": 0.8572200536727905,
+            "parts": {
+              "auxiliary": 0.14800778031349182,
+              "reconstruction": 0.7092123031616211
+            },
+            "preclip_grad_norm": 5.029051303863525,
+            "elapsed_s": 2.09883289039135,
+            "memory": {
+              "allocated": 13267932160,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.7952688336372375,
+            "parts": {
+              "auxiliary": 0.1514086127281189,
+              "reconstruction": 0.6438602209091187
+            },
+            "preclip_grad_norm": 1.594854712486267,
+            "elapsed_s": 2.202639487106353,
+            "memory": {
+              "allocated": 13528831488,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.7575458288192749,
+            "parts": {
+              "auxiliary": 0.14162221550941467,
+              "reconstruction": 0.6159236431121826
+            },
+            "preclip_grad_norm": 1.12126886844635,
+            "elapsed_s": 1.774519762955606,
+            "memory": {
+              "allocated": 13528831488,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.7296233177185059,
+            "parts": {
+              "auxiliary": 0.13966813683509827,
+              "reconstruction": 0.5899551510810852
+            },
+            "preclip_grad_norm": 1.0668768882751465,
+            "elapsed_s": 1.9225554470904171,
+            "memory": {
+              "allocated": 13528831488,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.7064439058303833,
+            "parts": {
+              "auxiliary": 0.13829971849918365,
+              "reconstruction": 0.5681442022323608
+            },
+            "preclip_grad_norm": 0.8296744227409363,
+            "elapsed_s": 2.22069995990023,
+            "memory": {
+              "allocated": 13528831488,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          }
+        ],
+        "zero_update": {
+          "loss": 0.8572200536727905,
+          "parts": {
+            "auxiliary": 0.14800778031349182,
+            "reconstruction": 0.7092123031616211
+          },
+          "preclip_grad_norm": 5.029051303863525,
+          "elapsed_s": 1.3128634486347437,
+          "memory": {
+            "allocated": 13311414272,
+            "reserved": 15279849472,
+            "free": 9649913856
+          },
+          "optimizer_slots": 0
+        }
+      },
+      {
+        "fold": "D",
+        "arm": "PCN8",
+        "eval_shape": [
+          [
+            1,
+            512,
+            3
+          ],
+          [
+            1,
+            8192,
+            3
+          ]
+        ],
+        "steps": [
+          {
+            "loss": 0.35497015714645386,
+            "parts": {
+              "coarse": 0.3505565822124481,
+              "dense": 0.4413590133190155,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 1.1054415702819824,
+            "elapsed_s": 0.12518008705228567,
+            "memory": {
+              "allocated": 12191631872,
+              "reserved": 14195621888,
+              "free": 10734141440
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.2875674068927765,
+            "parts": {
+              "coarse": 0.2828465700149536,
+              "dense": 0.4720841944217682,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.9045716524124146,
+            "elapsed_s": 0.1199681768193841,
+            "memory": {
+              "allocated": 12233952768,
+              "reserved": 14195621888,
+              "free": 10734141440
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.2528516352176666,
+            "parts": {
+              "coarse": 0.25067800283432007,
+              "dense": 0.21736203134059906,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.5530176162719727,
+            "elapsed_s": 0.11817089701071382,
+            "memory": {
+              "allocated": 12233952768,
+              "reserved": 14195621888,
+              "free": 10734141440
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.24075591564178467,
+            "parts": {
+              "coarse": 0.23864568769931793,
+              "dense": 0.21102342009544373,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.6663826107978821,
+            "elapsed_s": 0.11784130102023482,
+            "memory": {
+              "allocated": 12233952768,
+              "reserved": 14195621888,
+              "free": 10734141440
+            },
+            "optimizer_slots": 28
+          },
+          {
+            "loss": 0.22389209270477295,
+            "parts": {
+              "coarse": 0.2222421020269394,
+              "dense": 0.16499917209148407,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 0.6033689379692078,
+            "elapsed_s": 0.11832459922879934,
+            "memory": {
+              "allocated": 12233952768,
+              "reserved": 14195621888,
+              "free": 10734141440
+            },
+            "optimizer_slots": 28
+          }
+        ],
+        "zero_update": {
+          "loss": 0.35497015714645386,
+          "parts": {
+            "coarse": 0.3505565822124481,
+            "dense": 0.4413590133190155,
+            "alpha": 0.01
+          },
+          "preclip_grad_norm": 1.1054415702819824,
+          "elapsed_s": 0.12238513212651014,
+          "memory": {
+            "allocated": 12455531520,
+            "reserved": 15275655168,
+            "free": 9654108160
+          },
+          "optimizer_slots": 0
+        }
+      },
+      {
+        "fold": "D",
+        "arm": "Ada8-DN",
+        "eval_shape": [
+          [
+            1,
+            256,
+            3
+          ],
+          [
+            1,
+            8192,
+            3
+          ]
+        ],
+        "steps": [
+          {
+            "loss": 0.827878475189209,
+            "parts": {
+              "auxiliary": 0.13238534331321716,
+              "reconstruction": 0.6954931020736694
+            },
+            "preclip_grad_norm": 4.932416915893555,
+            "elapsed_s": 1.776485860813409,
+            "memory": {
+              "allocated": 13270295552,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.7669253349304199,
+            "parts": {
+              "auxiliary": 0.1380094289779663,
+              "reconstruction": 0.6289159059524536
+            },
+            "preclip_grad_norm": 1.9071991443634033,
+            "elapsed_s": 1.7895881598815322,
+            "memory": {
+              "allocated": 13530085888,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.7243993878364563,
+            "parts": {
+              "auxiliary": 0.13585682213306427,
+              "reconstruction": 0.5885425806045532
+            },
+            "preclip_grad_norm": 1.3441052436828613,
+            "elapsed_s": 1.902464433107525,
+            "memory": {
+              "allocated": 13530085888,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.6859018802642822,
+            "parts": {
+              "auxiliary": 0.12679852545261383,
+              "reconstruction": 0.5591033697128296
+            },
+            "preclip_grad_norm": 0.9536800980567932,
+            "elapsed_s": 1.8159955209121108,
+            "memory": {
+              "allocated": 13530085888,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          },
+          {
+            "loss": 0.6599927544593811,
+            "parts": {
+              "auxiliary": 0.12292687594890594,
+              "reconstruction": 0.537065863609314
+            },
+            "preclip_grad_norm": 0.783983588218689,
+            "elapsed_s": 1.6792786200530827,
+            "memory": {
+              "allocated": 13530085888,
+              "reserved": 15367929856,
+              "free": 9561833472
+            },
+            "optimizer_slots": 324
+          }
+        ],
+        "zero_update": {
+          "loss": 0.827878475189209,
+          "parts": {
+            "auxiliary": 0.13238534331321716,
+            "reconstruction": 0.6954931020736694
+          },
+          "preclip_grad_norm": 4.932416915893555,
+          "elapsed_s": 1.6616857219487429,
+          "memory": {
+            "allocated": 13312417280,
+            "reserved": 15277752320,
+            "free": 9652011008
+          },
+          "optimizer_slots": 0
+        }
+      }
+    ],
+    "wall_s": 541.1849712678231
+  },
+  "sha256": "5fe0c0f370159c56a6d64d04993a2ba23fadbdca4719167d9d57c9a79d3e92a1",
+  "bytes": 12276
+}

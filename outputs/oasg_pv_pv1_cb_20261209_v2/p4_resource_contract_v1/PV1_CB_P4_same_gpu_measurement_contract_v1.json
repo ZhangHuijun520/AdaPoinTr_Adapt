@@ -1,0 +1,431 @@
+{
+  "status": "P4_RESOURCE_CONTRACT_FROZEN_RESTORE_AND_ENTRY_PENDING",
+  "utc": "2026-12-10T06:40:11.094829+00:00",
+  "plan": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\OASG-PV_PV1-CB_\u7ecf\u5178\u57fa\u7ebf\u4e0e\u76f4\u63a5\u6280\u672f\u6bcd\u7248\u540c\u534f\u8bae\u9a8c\u8bc1_\u6b63\u5f0f\u5b9e\u9a8c\u8ba1\u5212\u4e66_2026-12-09_v2.md",
+    "bytes": 30393,
+    "sha256": "b5cf20037096f53b3dbce0471b916c9d1b154b20febf88c847a303ef5afca674"
+  },
+  "local_input_bindings": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_resource_contract_v1\\PV1_CB_P4_local_input_bindings_v1.json",
+    "bytes": 35073,
+    "sha256": "130f85f0c021c73c803804ac3ab73a10807e66a6386570e88d50074e038b1c9e"
+  },
+  "remote_readonly_inventory": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_resource_contract_v1\\PV1_CB_P4_remote_readonly_inventory_v1.json",
+    "bytes": 2833,
+    "sha256": "8b1d3a61713c48077c573f035e030112664763b764754b28a4b97cbcf83dcca4"
+  },
+  "historical_restore": {
+    "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_resource_contract_v1\\PV1_CB_P4_historical_weight_restore_readiness_v1.json",
+    "bytes": 2044,
+    "sha256": "83b4b4a17eb882446af58a2f6fbb0cb7ffcb4a64f7dfc1fa32243a6578ff6a2f"
+  },
+  "proposed_device": {
+    "host": "shu-common-25721452-notebook-mrb8dn-0",
+    "uuid": "GPU-8d14c403-a24c-d914-a68d-9eb0f8544fff",
+    "driver": "550.107.02",
+    "historical_PV_MQ_device_must_not_be_substituted": true,
+    "platform_window_verified": false
+  },
+  "execution_authorized": false,
+  "fold_order": [
+    "D",
+    "C"
+  ],
+  "precision": {
+    "dtype": "FP32",
+    "amp": false,
+    "tf32": false
+  },
+  "scope": {
+    "arms": [
+      "M8",
+      "T8",
+      "PCN8",
+      "Ada8-DN"
+    ],
+    "folds": [
+      "D",
+      "C"
+    ],
+    "native_dense_points": 8192,
+    "coarse_points": {
+      "M8": 256,
+      "T8": 256,
+      "PCN8": 512,
+      "Ada8-DN": 256
+    },
+    "timing_only": true,
+    "quality_predictions_published": 0,
+    "optional_GDN": false
+  },
+  "timing_modes": {
+    "NET-HOT": {
+      "warm": 120,
+      "timed": 600,
+      "per_case_session": {
+        "warm": 20,
+        "timed": 100
+      },
+      "timer": "GPU-resident D8 and Q/P; synchronized CUDA events plus synchronized host wall; H2D/D2H and setup outside window"
+    },
+    "E2E-WARM": {
+      "warm": 60,
+      "timed": 180,
+      "per_case_session": {
+        "warm": 10,
+        "timed": 30
+      },
+      "timer": "CPU-resident world D8, FP64 D-only normalization to contiguous FP32, H2D, Native forward, normalized Q/P D2H, final synchronization; disk I/O and output inverse map outside window"
+    },
+    "COLD": {
+      "warm": 0,
+      "timed": 3,
+      "timer": "one fresh process and first forward per fixed case; record boot/import, construction, terminal load, GPU placement and synchronized first forward separately, plus total",
+      "cache": "OS page cache prewarmed by checkpoint verification; no eviction; explicitly record cache policy"
+    },
+    "F+B": {
+      "warm": 5,
+      "timed": 20,
+      "timer": "resident batch8, train forward, prescribed arm loss and backward; no clip or optimizer step; gradient clear outside timing",
+      "state": "disposable terminal copy, restore train-mode mutable buffers before checking the end state"
+    },
+    "TRAIN-STEP": {
+      "warm": 5,
+      "timed": 20,
+      "timer": "resident batch8, zero gradients, train forward, prescribed arm loss, backward, global clip 10 and AdamW step",
+      "state": "separate disposable terminal copy, restore terminal AdamW slots before timing; hold terminal LR and BN momentum fixed; never publish continued weights"
+    },
+    "ADAMW-FIRST": {
+      "warm": 0,
+      "timed": 1,
+      "timer": "same full-step boundary, independent temporary terminal-weight copy with fresh AdamW slots; report first slot allocation separately from steady-state",
+      "state": "discard after one step; log optimizer slots before and after"
+    }
+  },
+  "call_budget_total": {
+    "NET-HOT": {
+      "warm": 960,
+      "timed": 4800
+    },
+    "E2E-WARM": {
+      "warm": 480,
+      "timed": 1440
+    },
+    "COLD": {
+      "warm": 0,
+      "timed": 24
+    },
+    "F+B": {
+      "warm": 40,
+      "timed": 160
+    },
+    "TRAIN-STEP": {
+      "warm": 40,
+      "timed": 160
+    },
+    "ADAMW-FIRST": {
+      "warm": 0,
+      "timed": 8
+    }
+  },
+  "isolated_optimizer_updates": 208,
+  "production_optimizer_updates": 0,
+  "schedule": {
+    "D": {
+      "net_e2e": [
+        {
+          "case": "train__000__bilateral",
+          "session": 1,
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__000__bilateral",
+          "session": 2,
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        },
+        {
+          "case": "train__006__bilateral",
+          "session": 1,
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__006__bilateral",
+          "session": 2,
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        },
+        {
+          "case": "train__018__bilateral",
+          "session": 1,
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__018__bilateral",
+          "session": 2,
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        }
+      ],
+      "cold": [
+        {
+          "case": "train__000__bilateral",
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__006__bilateral",
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        },
+        {
+          "case": "train__018__bilateral",
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        }
+      ],
+      "train": {
+        "F+B": [
+          "M8",
+          "T8",
+          "PCN8",
+          "Ada8-DN"
+        ],
+        "TRAIN-STEP": [
+          "Ada8-DN",
+          "PCN8",
+          "T8",
+          "M8"
+        ],
+        "ADAMW-FIRST": [
+          "M8",
+          "T8",
+          "PCN8",
+          "Ada8-DN"
+        ]
+      },
+      "batch": [
+        "train__047__parietotemporal",
+        "train__028__parietotemporal",
+        "train__089__frontoorbital",
+        "train__034__bilateral",
+        "train__099__frontoorbital",
+        "train__006__random_1",
+        "train__026__parietotemporal",
+        "train__102__frontoorbital"
+      ],
+      "batch_stack": {
+        "d8_stack_sha256": "dac2652270efd4723b0b88ba673eaed1d6582609e1f5ab746f10998fc93f6b09",
+        "g8_stack_sha256": "3f24a873f462faf2d74da00f3186f9b9014499c5298a5ce5e8059ffafe259cc4"
+      }
+    },
+    "C": {
+      "net_e2e": [
+        {
+          "case": "train__000__bilateral",
+          "session": 1,
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__000__bilateral",
+          "session": 2,
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        },
+        {
+          "case": "train__006__bilateral",
+          "session": 1,
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__006__bilateral",
+          "session": 2,
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        },
+        {
+          "case": "train__018__bilateral",
+          "session": 1,
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__018__bilateral",
+          "session": 2,
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        }
+      ],
+      "cold": [
+        {
+          "case": "train__000__bilateral",
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        },
+        {
+          "case": "train__006__bilateral",
+          "models": [
+            "Ada8-DN",
+            "PCN8",
+            "T8",
+            "M8"
+          ]
+        },
+        {
+          "case": "train__018__bilateral",
+          "models": [
+            "M8",
+            "T8",
+            "PCN8",
+            "Ada8-DN"
+          ]
+        }
+      ],
+      "train": {
+        "F+B": [
+          "M8",
+          "T8",
+          "PCN8",
+          "Ada8-DN"
+        ],
+        "TRAIN-STEP": [
+          "Ada8-DN",
+          "PCN8",
+          "T8",
+          "M8"
+        ],
+        "ADAMW-FIRST": [
+          "M8",
+          "T8",
+          "PCN8",
+          "Ada8-DN"
+        ]
+      },
+      "batch": [
+        "train__049__parietotemporal",
+        "train__029__parietotemporal",
+        "train__089__frontoorbital",
+        "train__033__bilateral",
+        "train__095__frontoorbital",
+        "train__006__random_1",
+        "train__028__parietotemporal",
+        "train__099__frontoorbital"
+      ],
+      "batch_stack": {
+        "d8_stack_sha256": "f9237160498263a1a536e550931c1aa33d2af3c117a6f09c3b90190aa40b7e9d",
+        "g8_stack_sha256": "6056fd9e2646ea744136ca5eddbe1a6ce0c3f727832d9ad87a15d71db7ffe088"
+      }
+    }
+  },
+  "training_controls": {
+    "seed": 2026120801,
+    "fixed_terminal_loss": true,
+    "PCN8_alpha": 1.0,
+    "keep_Ada_native_DN": true,
+    "terminal_slot_check_required_for_all": true,
+    "optimizer_missing_policy": "mark restored variant unavailable and stop; no mixed fresh/restored comparison"
+  },
+  "telemetry": {
+    "primary_NET_HOT": "CUDA events",
+    "primary_E2E": "synchronized host wall",
+    "quantile": "linear P50/P95 on official rows only",
+    "session_drift": "abs(P50_session1-P50_session2)/mean(P50_session1,P50_session2)",
+    "drift_flag_if_gt": 0.1,
+    "log": [
+      "PyTorch allocated/reserved baseline, peak and increments",
+      "NVML device memory/load before and after phase",
+      "temperature, SM/memory clocks and P-state outside timed intervals",
+      "total, requires_grad and active gradient parameters",
+      "first AdamW allocation, restored slots, and no persistent state changes"
+    ]
+  },
+  "budget": {
+    "original_prediction_and_resource_seconds": 7200,
+    "new_prediction_worker_seconds": 243.78849616227672,
+    "planned_per_fold_hard_timeout_seconds": 3300,
+    "termination_grace_per_fold_seconds": 60,
+    "unallocated_before_other_overhead_seconds": 236.21150383772328,
+    "historical_two_arm_wall_seconds": {
+      "D": 221.51224734261632,
+      "C": 219.7037792513147
+    },
+    "epoch_wall_reporting": "use frozen training audits; separate from new same-card runtime"
+  },
+  "remaining_before_execution": [
+    "prepare exact historical checkpoint restoration and identity rebind",
+    "verify M8/T8 frozen construction and dependencies on this GPU",
+    "CPU regression and bounded resource-entry readiness",
+    "separately authorize installation and measurement"
+  ]
+}

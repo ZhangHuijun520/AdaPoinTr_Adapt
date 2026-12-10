@@ -1,0 +1,52 @@
+{
+  "status": "P4_FAILED_EXECUTION_READONLY_OBSERVATION",
+  "utc": "2026-12-10T10:23:55.162252+00:00",
+  "request_sha256": "df1788960c0f710950d7751fa682846d96aef8cbb7a108719516afaf31424a2e",
+  "launch_sha256": "5f56f59a2296da04811b11f220a31c0f7be2c421ef933e43a7dd91723639fbae",
+  "evidence": {
+    "host": "shu-common-25721452-notebook-mrb8dn-0",
+    "files": {
+      "launch_v1.log": {
+        "bytes": 720,
+        "sha256": "58c5aca3d6fae0f58bc860305b3f92f5d1d031c833fbec119f570a06d8cb0466",
+        "tail": "Traceback (most recent call last):\n  File \"/home/jovyan/pv1_cb_p4_resource_mrb8dn_v1/p4_launch_once.py\", line 284, in <module>\n    run(config,sys.argv[1])\n  File \"/home/jovyan/pv1_cb_p4_resource_mrb8dn_v1/p4_launch_once.py\", line 251, in run\n    launched = execute_unit(q,expected,job,path,log,remaining,budget[\"termination_grace_per_fold_seconds\"])\n  File \"/home/jovyan/pv1_cb_p4_resource_mrb8dn_v1/p4_launch_once.py\", line 227, in execute_unit\n    require(exit_code == 0,f\"unit failed: {job}, exit {exit_code}\")\n  File \"/home/jovyan/pv1_cb_p4_resource_mrb8dn_v1/p4_launch_once.py\", line 24, in require\n    raise ValueError(detail)\nValueError: unit failed: ('D', 'M8', ('COLD',), 'train__000__bilateral', None), exit 1\n"
+      },
+      "run/attempt.json": {
+        "bytes": 514,
+        "sha256": "09988e69b6bd3622ca4506369f6430af5034d5b0f9161ed59286674c90fa8967",
+        "tail": "{\n  \"request_sha256\": \"df1788960c0f710950d7751fa682846d96aef8cbb7a108719516afaf31424a2e\",\n  \"preflight\": {\n    \"gpu\": {\n      \"uuid\": \"GPU-8d14c403-a24c-d914-a68d-9eb0f8544fff\",\n      \"driver\": \"550.107.02\",\n      \"total_mib\": \"24564\",\n      \"free_mib\": \"24210\",\n      \"used_mib\": \"2\",\n      \"gpu_load_pct\": \"0\",\n      \"temp_c\": \"32\",\n      \"sm_mhz\": \"210\",\n      \"mem_mhz\": \"405\",\n      \"pstate\": \"P8\"\n    },\n    \"free_bytes\": 6968836096,\n    \"host_available_bytes\": 35252887552\n  },\n  \"automatic_retry\": false\n}\n"
+      },
+      "run/completion.json": {
+        "bytes": 284,
+        "sha256": "4b2fe7e611ea1c6678ad70a0de6831ba647c3017b9be79723cf73ecbafc2a4a5",
+        "tail": "{\n  \"status\": \"FAILED\",\n  \"request_sha256\": \"df1788960c0f710950d7751fa682846d96aef8cbb7a108719516afaf31424a2e\",\n  \"units\": [],\n  \"production_optimizer_updates\": 0,\n  \"error_type\": \"ValueError\",\n  \"error\": \"unit failed: ('D', 'M8', ('COLD',), 'train__000__bilateral', None), exit 1\"\n}\n"
+      },
+      "run/units.jsonl": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tail": ""
+      },
+      "run/unit_000.log": {
+        "bytes": 1747,
+        "sha256": "38ecfb4697d6963781f269c0f878f82270a8353389488ef30a5fcf130017cfdb",
+        "tail": "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n2026-12-10 10:23:19,800 - MODEL - INFO - Transformer with config {'NAME': 'AdaPoinTr', 'num_query': 256, 'num_points': 8192, 'center_num': [512, 256], 'global_feature_dim': 1024, 'encoder_type': 'graph', 'decoder_type': 'fc', 'query_selection': 'learned_only', 'denoise_weight': 0, 'fine_coverage_weight': 1, 'fine_local_weight': 0, 'encoder_config': {'embed_dim': 384, 'depth': 6, 'num_heads': 6, 'k': 8, 'n_group': 2, 'mlp_ratio': 2, 'block_style_list': ['attn-graph', 'attn', 'attn', 'attn', 'attn', 'attn'], 'combine_style': 'concat'}, 'decoder_config': {'embed_dim': 384, 'depth': 8, 'num_heads': 6, 'k': 8, 'n_group': 2, 'mlp_ratio': 2, 'self_attn_block_style_list': ['attn-graph', 'attn', 'attn', 'attn', 'attn', 'attn', 'attn', 'attn'], 'self_attn_combine_style': 'concat', 'cross_attn_block_style_list': ['attn-graph', 'attn', 'attn', 'attn', 'attn', 'attn', 'attn', 'attn'], 'cross_attn_combine_style': 'concat'}}\nusing group version 2\nTraceback (most recent call last):\n  File \"/home/jovyan/pv1_cb_p4_resource_mrb8dn_v1/p4_measure_once.py\", line 351, in <module>\n    unit(q,json.loads(sys.argv[2]),stream)\n  File \"/home/jovyan/pv1_cb_p4_resource_mrb8dn_v1/p4_measure_once.py\", line 216, in unit\n    model = build()\n  File \"/home/jovyan/pv1_cb_p4_resource_mrb8dn_v1/p4_measure_once.py\", line 96, in build\n    require(shared == q[\"measurement\"][\"folds\"][fold][\"checkpoints\"][arm][\"preload_sha256\"], \"shared state\")\nKeyError: 'preload_sha256'\n"
+      },
+      "run/unit_000.jsonl": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tail": ""
+      }
+    },
+    "listing": [
+      "attempt.json",
+      "completion.json",
+      "unit_000.jsonl",
+      "unit_000.log",
+      "units.jsonl"
+    ],
+    "process_exists": false,
+    "compute_apps": ""
+  },
+  "server_writes": 0,
+  "automatic_retry": false
+}

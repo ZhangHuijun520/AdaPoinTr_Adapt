@@ -1,0 +1,48 @@
+{
+  "attempt": true,
+  "complete": true,
+  "status": "DIAGNOSTIC_COMPLETE_PENDING_READONLY_AUDIT",
+  "error": null,
+  "request_sha256": "2443bd390a9dd56abf5461bf9bc9bc1ed912c6a23cc1afa7b5c038eaca09f081",
+  "counts": {
+    "forward_train": 1,
+    "forward_eval": 0,
+    "backward": 1,
+    "step": 0
+  },
+  "wall_s": 104.409698872827,
+  "sha256": "2332c9a634665ecedabcf074c2d18542774a99d3097f6116b19b6348c488dbec",
+  "bytes": 137518,
+  "parameter_states": {
+    "finite": 324,
+    "missing": 8
+  },
+  "gate": {
+    "original_guard_passed": false,
+    "failing_names_first10": [
+      "base_model.encoder.norm.weight",
+      "base_model.encoder.norm.bias"
+    ],
+    "failing_name_count": 2
+  },
+  "expected_missing": [
+    "base_model.query_ranking.0.weight",
+    "base_model.query_ranking.0.bias",
+    "base_model.query_ranking.2.weight",
+    "base_model.query_ranking.2.bias",
+    "base_model.query_ranking.4.weight",
+    "base_model.query_ranking.4.bias"
+  ],
+  "other_missing": [
+    "base_model.encoder.norm.weight",
+    "base_model.encoder.norm.bias"
+  ],
+  "nonfinite_count": 0,
+  "parameters_unmodified": true,
+  "outputs": {
+    "Q": "finite",
+    "aux_Q": "missing",
+    "aux_P": "finite",
+    "P": "finite"
+  }
+}

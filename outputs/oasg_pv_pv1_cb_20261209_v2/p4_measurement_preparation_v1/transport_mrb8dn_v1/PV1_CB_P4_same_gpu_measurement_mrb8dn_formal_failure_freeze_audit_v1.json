@@ -1,0 +1,488 @@
+{
+  "status": "P4_FORMAL_FAILURE_FREEZE_AUDIT_COMPLETE",
+  "utc": "2026-12-10T10:39:15.698260+00:00",
+  "request_sha256": "df1788960c0f710950d7751fa682846d96aef8cbb7a108719516afaf31424a2e",
+  "evidence_sha256": {
+    "PV1_CB_P4_same_gpu_measurement_mrb8dn_failed_execution_remote_rehash_v1.json": "97292715d396ddccb9903cce21c90095bf1d8da5212cfd10125bfc328764df83",
+    "PV1_CB_P4_same_gpu_measurement_mrb8dn_failed_checkpoint_metadata_readonly_v1.json": "d0cb442da38d89b831e7e6993bea69ccfdbdee63068383d14b66c119c850b308",
+    "PV1_CB_P4_same_gpu_measurement_mrb8dn_failed_execution_observation_v1.json": "c5928ed62d24126090b056f19aee2ba725ccfbcffe1c6c9b4f8912a6d38ce1ec",
+    "PV1_CB_P4_same_gpu_measurement_mrb8dn_single_execution_started_v1.json": "5f56f59a2296da04811b11f220a31c0f7be2c421ef933e43a7dd91723639fbae",
+    "PV1_CB_P4_same_gpu_measurement_mrb8dn_install_readonly_audit_v1.json": "22fdf4aa29cbdc3e7b505e7f30783805484556f75dc024570e7d974a374efaff",
+    "p4_measure_once.py": "bad9a6566c0af19da14e403d83a969efc76bdf84fc30217ff89c210dcb5cd6b0",
+    "PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_readonly_audit_v1.json": "e00e65e1400c87e57386ebbffb285b8588c34abc6faeea8496c753756cfcbaa5"
+  },
+  "failure": {
+    "fold": "D",
+    "arm": "M8",
+    "phase": "COLD",
+    "case": "train__000__bilateral",
+    "exception": "KeyError: 'preload_sha256'",
+    "worker_line": 96,
+    "checkpoint_load_line": 218,
+    "gpu_placement_line": 221,
+    "completed_cpu_model_constructions": 1,
+    "checkpoint_loads_in_measurement": 0,
+    "measured_forwards": 0,
+    "backward": 0,
+    "optimizer_steps": 0,
+    "committed_samples": 0,
+    "automatic_retry": false
+  },
+  "source_key_inventory": {
+    "runtime": [
+      "environment",
+      "model_root",
+      "native_entry",
+      "provider_root",
+      "site_packages",
+      "training_entry"
+    ],
+    "load_terminal": [
+      "arm",
+      "base_model",
+      "epoch",
+      "fold",
+      "optimizer",
+      "request_sha256",
+      "scq_prime_run_identity",
+      "stage",
+      "updates"
+    ],
+    "unit": [
+      "checkpoints",
+      "inference"
+    ],
+    "arrays": [
+      "case_id",
+      "remote_path"
+    ],
+    "batch_arrays": [
+      "batch_stack",
+      "training_batch"
+    ]
+  },
+  "checkpoint_contract": {
+    "M8_D": {
+      "required": [
+        "bytes",
+        "optimizer_slots",
+        "path",
+        "preload_sha256",
+        "sha256",
+        "state_sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates"
+      ],
+      "missing": [
+        "preload_sha256"
+      ],
+      "expected_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": {
+          "variant": "M8",
+          "fold": "D",
+          "seed": 2026120801
+        },
+        "stage": "BCSP_INPUT_DENSITY_V1",
+        "state_sha256": "ef33fab6f73d9bac7d29b4f87af888b95b0bec58dfe4baddd8ab448a69b1fbc0",
+        "slots": 405,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          243,
+          170
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_constructor_recheck_v1\\transport_mrb8dn_v1\\PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_readonly_audit_v1.json",
+        "bytes": 14162,
+        "sha256": "e00e65e1400c87e57386ebbffb285b8588c34abc6faeea8496c753756cfcbaa5"
+      }
+    },
+    "T8_D": {
+      "required": [
+        "bytes",
+        "optimizer_slots",
+        "path",
+        "preload_sha256",
+        "sha256",
+        "state_sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates"
+      ],
+      "missing": [
+        "preload_sha256"
+      ],
+      "expected_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": {
+          "variant": "T8",
+          "fold": "D",
+          "seed": 2026120801
+        },
+        "stage": "BCSP_INPUT_DENSITY_V1",
+        "state_sha256": "8d8d0100dad4f169cdf71e4b0eee6691a4dd993e804c728ad4a61ce8d8170d39",
+        "slots": 295,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          199,
+          104
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_constructor_recheck_v1\\transport_mrb8dn_v1\\PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_readonly_audit_v1.json",
+        "bytes": 14162,
+        "sha256": "e00e65e1400c87e57386ebbffb285b8588c34abc6faeea8496c753756cfcbaa5"
+      }
+    },
+    "PCN8_D": {
+      "required": [
+        "bytes",
+        "model_state_sha256",
+        "optimizer_slots",
+        "path",
+        "sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates",
+        "training_request_sha256"
+      ],
+      "missing": [],
+      "expected_preload_sha256": null,
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": [
+          "PCN8",
+          "D",
+          "7c38fef3ab27341040b7535dd6fdc50a4bb62bda7f0bd2a0c71dab929b4bb2a4"
+        ],
+        "stage": null,
+        "state_sha256": "59a802d3c774803a3ca7f6ae3a91a3f2f3a1ddcb4389e2199295692124471b19",
+        "slots": 28,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          18,
+          10
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\pcn8_d_training_preparation_v2\\transport_mrb8dn_v2\\PV1_CB_PCN8_D_mrb8dn_training_readonly_audit_v2.json",
+        "bytes": 30448,
+        "sha256": "9b5467513a81a32b4daa853f605db623a671ce7e11efc4bf25d5191328082f2a"
+      }
+    },
+    "Ada8-DN_D": {
+      "required": [
+        "bytes",
+        "model_state_sha256",
+        "optimizer_slots",
+        "path",
+        "sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates",
+        "training_request_sha256"
+      ],
+      "missing": [],
+      "expected_preload_sha256": null,
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": [
+          "Ada8-DN",
+          "D",
+          "4cdbc983a2386627881f3e41d008d702538c335f2c22d718f5cd1d1064b22dbd"
+        ],
+        "stage": null,
+        "state_sha256": "54a3e08bf7455cc72ee9cd3a985d701f069da8b70fddc4c54403990d200e1c5f",
+        "slots": 324,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          214,
+          118
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\ada8_dn_d_training_preparation_v1\\transport_mrb8dn_v1\\PV1_CB_ADA8_DN_D_mrb8dn_training_readonly_audit_v1.json",
+        "bytes": 51572,
+        "sha256": "b82e04a23499ef8db678c53a1b9429f1085956a241138582741cb13465d5b8d9"
+      }
+    },
+    "M8_C": {
+      "required": [
+        "bytes",
+        "optimizer_slots",
+        "path",
+        "preload_sha256",
+        "sha256",
+        "state_sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates"
+      ],
+      "missing": [
+        "preload_sha256"
+      ],
+      "expected_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": {
+          "variant": "M8",
+          "fold": "C",
+          "seed": 2026120801
+        },
+        "stage": "BCSP_INPUT_DENSITY_V1",
+        "state_sha256": "0fa8d8d71c8745ec639a7b7adb9394f37b7cd31c2c9244d55076b075417a9ffb",
+        "slots": 405,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          243,
+          170
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_constructor_recheck_v1\\transport_mrb8dn_v1\\PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_readonly_audit_v1.json",
+        "bytes": 14162,
+        "sha256": "e00e65e1400c87e57386ebbffb285b8588c34abc6faeea8496c753756cfcbaa5"
+      }
+    },
+    "T8_C": {
+      "required": [
+        "bytes",
+        "optimizer_slots",
+        "path",
+        "preload_sha256",
+        "sha256",
+        "state_sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates"
+      ],
+      "missing": [
+        "preload_sha256"
+      ],
+      "expected_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": {
+          "variant": "T8",
+          "fold": "C",
+          "seed": 2026120801
+        },
+        "stage": "BCSP_INPUT_DENSITY_V1",
+        "state_sha256": "e9591e952a527aeedcc9d87b26c184996e7c9a84f676d2eedf716a5158a08d3d",
+        "slots": 295,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          199,
+          104
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_constructor_recheck_v1\\transport_mrb8dn_v1\\PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_readonly_audit_v1.json",
+        "bytes": 14162,
+        "sha256": "e00e65e1400c87e57386ebbffb285b8588c34abc6faeea8496c753756cfcbaa5"
+      }
+    },
+    "PCN8_C": {
+      "required": [
+        "bytes",
+        "model_state_sha256",
+        "optimizer_slots",
+        "path",
+        "sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates",
+        "training_request_sha256"
+      ],
+      "missing": [],
+      "expected_preload_sha256": null,
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": [
+          "PCN8",
+          "C",
+          "761c9053e16c1611e2a672c047f9148a9096ba707a77674f71407d290dfa6b3d"
+        ],
+        "stage": null,
+        "state_sha256": "a392a3e0e259bbb7615bcd6d0c658c7f0c98781ad0ac1a39896abd7cc7e35e67",
+        "slots": 28,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          18,
+          10
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\pcn8_c_training_preparation_v1\\transport_mrb8dn_v1\\PV1_CB_PCN8_C_mrb8dn_training_readonly_audit_v1.json",
+        "bytes": 30556,
+        "sha256": "0d17b7e2e7c79f8b743433db1f2a86e292aade67a01b28928efb956312538b07"
+      }
+    },
+    "Ada8-DN_C": {
+      "required": [
+        "bytes",
+        "model_state_sha256",
+        "optimizer_slots",
+        "path",
+        "sha256",
+        "terminal_epoch_zero_based",
+        "terminal_updates",
+        "training_request_sha256"
+      ],
+      "missing": [],
+      "expected_preload_sha256": null,
+      "terminal_metadata": {
+        "epoch": 99,
+        "updates": 3900,
+        "identity": [
+          "Ada8-DN",
+          "C",
+          "4fe8562226e7122ef2ed92470eeab3b692bbea43001c652ceb7f525500019eb0"
+        ],
+        "stage": null,
+        "state_sha256": "b9b9f6b700bac91e6bed6ad17d1b6af040d08dda50d3a65bd1ff72766bdd7ee1",
+        "slots": 324,
+        "steps": [
+          3900
+        ],
+        "group_sizes": [
+          214,
+          118
+        ],
+        "lr": [
+          6.054902967956827e-05,
+          6.054902967956827e-05
+        ],
+        "weight_decay": [
+          0.0,
+          0.0005
+        ],
+        "cpu_slots": true
+      },
+      "history_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\ada8_dn_c_training_preparation_v1\\transport_mrb8dn_v1\\PV1_CB_ADA8_DN_C_mrb8dn_training_readonly_audit_v1.json",
+        "bytes": 51713,
+        "sha256": "ffde16daf984f5ff515bedb698c330ab865b6a94e61a91b05782a49014312d93"
+      }
+    }
+  },
+  "original_measurement_budget": {
+    "NET-HOT": {
+      "warm": 960,
+      "timed": 4800
+    },
+    "E2E-WARM": {
+      "warm": 480,
+      "timed": 1440
+    },
+    "COLD": {
+      "warm": 0,
+      "timed": 24
+    },
+    "F+B": {
+      "warm": 40,
+      "timed": 160
+    },
+    "TRAIN-STEP": {
+      "warm": 40,
+      "timed": 160
+    },
+    "ADAMW-FIRST": {
+      "warm": 0,
+      "timed": 8
+    }
+  },
+  "repair_scope": [
+    "Bind preload_sha256 for the four M8/T8 fold-arm records directly to the installed constructor audit's non_mixer_preload_sha256. Leave PCN8/Ada8-DN field roles unchanged.",
+    "Add explicit four-arm schema and terminal identity checks in the request builder and launcher before any run directory or worker launch. Exercise the same generated request and production worker consumption, including missing/mismatched preload digests.",
+    "In the CPU regression, use actual frozen checkpoint field structures and terminal role/epoch/step checks. Verify both restored and fresh optimizer branches, including correct ordered model-parameter mapping and slot shape correspondence; retain the intentional unused-parameter distinction.",
+    "Keep numerical protocol, models, losses, checkpoint assets, inputs, schedule, timers and call budgets. Use fresh request/install/control/output paths for a separately authorized attempt."
+  ],
+  "boundaries": {
+    "server_writes": 0,
+    "model_executions_in_audit": 0,
+    "code_or_request_changes": 0,
+    "rerun_authorized": false
+  }
+}

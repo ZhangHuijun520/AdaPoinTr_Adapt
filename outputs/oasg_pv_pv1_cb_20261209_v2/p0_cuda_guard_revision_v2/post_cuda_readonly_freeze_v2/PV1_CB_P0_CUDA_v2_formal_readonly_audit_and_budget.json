@@ -1,0 +1,142 @@
+{
+  "status": "FORMAL_READONLY_AUDIT_PASS_CUDA_P0_V2",
+  "terminal_sha256": "5fe0c0f370159c56a6d64d04993a2ba23fadbdca4719167d9d57c9a79d3e92a1",
+  "attempt_sha256": "12973654699b457473e44f15bc50bc2c227d52718006d7a1250ca378844e4403",
+  "request_sha256": "35a88138ca1c0a88fc6671510b08332a22cf77ca55c2f44da3cbfcce489fc61c",
+  "verified_installed": {
+    "PV1_CB_P0_CUDA_mrb8dn_request_v2.json": [
+      19332,
+      "35a88138ca1c0a88fc6671510b08332a22cf77ca55c2f44da3cbfcce489fc61c"
+    ],
+    "run_p0_cuda_v2.py": [
+      10136,
+      "22db433e740f9390e34af35dd49ff432c193ce50c8b66c2085111cc053edcc04"
+    ],
+    "gradient_guard.py": [
+      1193,
+      "ae47256e919ef3b1df0528399cecfb5eba4e8cfd690f5e51a7a3fe5888f13437"
+    ]
+  },
+  "counts": {
+    "forward_train": 24,
+    "forward_eval": 4,
+    "backward": 24,
+    "step": 20
+  },
+  "pcn_ada_numeric_scope": "Recomputed finite scalar and slot checks. Per-parameter gradients were not persisted in this run. Whole-graph guard and clip passed as evidenced by frozen executable and completed step rows.",
+  "floor_bytes_from_gpu_mib": 2575722086,
+  "resource_and_budget": {
+    "steps_per_arm": 3900,
+    "arms": {
+      "PCN8_C": {
+        "step_seconds": [
+          0.14700528234243393,
+          0.11937684379518032,
+          0.11766715999692678,
+          0.11740528466179967,
+          0.11712262965738773
+        ],
+        "first": 0.14700528234243393,
+        "median_steady": 0.11753622232936323,
+        "max_steady": 0.11937684379518032,
+        "allocated": 12233564160,
+        "reserved": 13509853184,
+        "free_min": 11419910144,
+        "optimizer_slots": 28,
+        "preclip_grad_range": [
+          0.5829840898513794,
+          1.2172017097473145
+        ],
+        "all_passed_finite_gradient_guard_and_clip": true,
+        "projected_train_step_seconds": 458.42073614452966,
+        "stress_step_seconds": 465.5973192397505
+      },
+      "Ada8-DN_C": {
+        "step_seconds": [
+          2.09883289039135,
+          2.202639487106353,
+          1.774519762955606,
+          1.9225554470904171,
+          2.22069995990023
+        ],
+        "first": 2.09883289039135,
+        "median_steady": 2.062597467098385,
+        "max_steady": 2.22069995990023,
+        "allocated": 13528831488,
+        "reserved": 15367929856,
+        "free_min": 9561833472,
+        "optimizer_slots": 324,
+        "preclip_grad_range": [
+          0.8296744227409363,
+          5.029051303863525
+        ],
+        "all_passed_finite_gradient_guard_and_clip": true,
+        "projected_train_step_seconds": 8044.166357106995,
+        "stress_step_seconds": 8660.607976541389
+      },
+      "PCN8_D": {
+        "step_seconds": [
+          0.12518008705228567,
+          0.1199681768193841,
+          0.11817089701071382,
+          0.11784130102023482,
+          0.11832459922879934
+        ],
+        "first": 0.12518008705228567,
+        "median_steady": 0.11824774811975658,
+        "max_steady": 0.1199681768193841,
+        "allocated": 12455531520,
+        "reserved": 15275655168,
+        "free_min": 9654108160,
+        "optimizer_slots": 28,
+        "preclip_grad_range": [
+          0.5530176162719727,
+          1.1054415702819824
+        ],
+        "all_passed_finite_gradient_guard_and_clip": true,
+        "projected_train_step_seconds": 461.1731500059832,
+        "stress_step_seconds": 467.8811015058309
+      },
+      "Ada8-DN_D": {
+        "step_seconds": [
+          1.776485860813409,
+          1.7895881598815322,
+          1.902464433107525,
+          1.8159955209121108,
+          1.6792786200530827
+        ],
+        "first": 1.776485860813409,
+        "median_steady": 1.8027918403968215,
+        "max_steady": 1.902464433107525,
+        "allocated": 13530085888,
+        "reserved": 15367929856,
+        "free_min": 9561833472,
+        "optimizer_slots": 324,
+        "preclip_grad_range": [
+          0.783983588218689,
+          4.932416915893555
+        ],
+        "all_passed_finite_gradient_guard_and_clip": true,
+        "projected_train_step_seconds": 7030.86187156802,
+        "stress_step_seconds": 7419.485310547054
+      }
+    },
+    "fold_step_seconds": {
+      "C": 8502.587093251524,
+      "D": 7492.035021574004
+    },
+    "step_seconds": 15994.622114825528,
+    "stress_step_seconds": 17013.571707834024,
+    "overhead_proxy_s": 517.2061615493149,
+    "recorded_p0_step_and_zero_s": 23.978809718508273,
+    "margin": 0.3,
+    "projected_with_margin_s": 21465.376759287297,
+    "stress_with_margin_s": 22790.011230198343,
+    "original_training_cap_s": 18000,
+    "recommended_training_reservation_s": 23400.0,
+    "actual_available_gpu_window_verified": false,
+    "formal_training_authorized": false,
+    "other_arms_or_prediction_included": false,
+    "method": "First optimizer step plus 3899 times median (stress: max) of saved steps 2-5. Add P0 wall residual once as whole-matrix proxy, then 30% margin. Residual is unsegmented boot/eval/setup and other time, not a measured formal-run I/O guarantee."
+  }
+}

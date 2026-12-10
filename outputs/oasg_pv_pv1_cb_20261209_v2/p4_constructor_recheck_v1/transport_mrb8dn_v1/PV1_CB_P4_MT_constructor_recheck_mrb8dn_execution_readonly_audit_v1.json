@@ -1,0 +1,356 @@
+{
+  "status": "P4_CONSTRUCTOR_INDEPENDENT_EXECUTION_AUDIT_PASS",
+  "utc": "2026-12-10T08:03:00.224449+00:00",
+  "request_sha256": "be4ad129c3a384ac29239f69e9831043e596335d600e525de9f3de8939e0b012",
+  "evidence_sha256": {
+    "PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_status_v1.json": "4bce7cf1f957af7bc4ba764982e6833d1381c4aac7d0c60ea347b4a0127f2ba0",
+    "PV1_CB_P4_MT_constructor_recheck_mrb8dn_single_execution_started_v1.json": "63b0e6cdeb41ea58423a921426110bc6497df0a48734d5c0b1fe1d5b37398391",
+    "PV1_CB_P4_MT_constructor_recheck_mrb8dn_install_readonly_audit_v1.json": "ccf12d839ec7d66892016b9cc5ec738b7dbb2260242605b0a760afae10a7d7b0",
+    "PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_stdout_v1.log": "8ab2900ac0b366ccc1d3cf2591da01485b7b04c621a9ad0a1f9f1168c70c62a0",
+    "PV1_CB_P4_MT_constructor_recheck_mrb8dn_execution_stderr_v1.log": "b280c454d6f559e56eb3f5ed39f3ba084b8d1744a3ff7fe016b21ff86dea1aca",
+    "p4_mt_constructor_recheck_once.py": "12d5b420bf5eac634b550b4d668b505edfaa99faa819b2c58b8b3fe68a0778d6",
+    "attention_8k.py": "e0cf2225942af93f49305650c982bd22afb3c7496d38404641a33f8efaff298f",
+    "PV1_CB_P4_local_input_bindings_v1.json": "130f85f0c021c73c803804ac3ab73a10807e66a6386570e88d50074e038b1c9e",
+    "PV1_CB_P4_historical_weight_restore_readiness_v1.json": "83b4b4a17eb882446af58a2f6fbb0cb7ffcb4a64f7dfc1fa32243a6578ff6a2f"
+  },
+  "launch_host": "shu-common-25721452-notebook-mrb8dn-0",
+  "launch_gpu": [
+    "GPU-8d14c403-a24c-d914-a68d-9eb0f8544fff",
+    "550.107.02"
+  ],
+  "elapsed_s": 27.140999999988708,
+  "counts": {
+    "construct": 4,
+    "checkpoint_load": 4,
+    "forward": 0,
+    "backward": 0,
+    "optimizer_step": 0,
+    "cuda_contexts": 0
+  },
+  "historical_requests": {
+    "D": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_mq_20261208_v2\\resource_fd_preparation_v1\\PV_MQ_MT_D_resource_request_v1.json",
+      "bytes": 10851,
+      "sha256": "4c52fbdf73e21f1f537cf9a160e57e6ed3f63a45e4ac18eb5c112e13e18ec045"
+    },
+    "C": {
+      "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_mq_20261208_v2\\resource_fc_preparation_v1\\PV_MQ_MT_C_resource_request_v1.json",
+      "bytes": 13670,
+      "sha256": "85644166887f5b80125600a7bfff4f19d0f2af29efc67bcd124bd47f5dded38d"
+    }
+  },
+  "models": {
+    "M8_D": {
+      "record": {
+        "fold": "D",
+        "arm": "M8",
+        "checkpoint_sha256": "debb640b8e04b611f9813184158bbe7d38bedaed95968701fabbdaa52b0368d8",
+        "state_sha256": "ef33fab6f73d9bac7d29b4f87af888b95b0bec58dfe4baddd8ab448a69b1fbc0",
+        "optimizer_slots": 405,
+        "optimizer_step": 3900,
+        "construction": {
+          "run_identity": {
+            "variant": "A",
+            "fold": "D",
+            "seed": 2026120801
+          },
+          "historical_B_initial_state_SHA256": "48d7bf2f71ec7f2b163216183e58d300cc9aebc85a54228a8a2fd1919f4fd03b",
+          "shared_initial_state_SHA256": "983be5443eb7f4a89ac930b085a7790ad7a5c4361a30d6ac77fd70935944f853",
+          "shared_tensors": 410,
+          "initializer_sha256": "a445481a3400d4c8ef6d07af164d64430d9fc2c9ec30a80f0d339bb5a636966b",
+          "total_parameters": 39907012,
+          "artificial_fixture": false
+        },
+        "mixer_sites": 22,
+        "attention_replacements": 0,
+        "causal_sites": 0,
+        "non_mixer_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+        "strict_load": true,
+        "counts": {
+          "construct": 1,
+          "checkpoint_load": 1,
+          "forward": 0,
+          "backward": 0,
+          "optimizer_step": 0,
+          "cuda_contexts": 0
+        }
+      },
+      "local_backup_rehashed": {
+        "path": "E:\\ResearchBackups\\AdaPoinTr\\OASG_PV_MQ\\2026-12-09_archive_v1\\checkpoints\\M8_D_epoch99_step3900.pth",
+        "bytes": 478872425,
+        "sha256": "debb640b8e04b611f9813184158bbe7d38bedaed95968701fabbdaa52b0368d8"
+      },
+      "restore_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_resource_contract_v1\\helper_transport_mrb8dn_v1\\PV1_CB_P4_M8_D_restore_readonly_audit_v1.json",
+        "bytes": 1144,
+        "sha256": "9c351b7f3f1e1139ebdccb7a76259c04347387d80e6f5b3ba00bfaba157f7d2f"
+      }
+    },
+    "T8_D": {
+      "record": {
+        "fold": "D",
+        "arm": "T8",
+        "checkpoint_sha256": "b995bb7f96d4b4e040a2e70d5b7229bed280cfde0a4a2326c94b3f44641f0c18",
+        "state_sha256": "8d8d0100dad4f169cdf71e4b0eee6691a4dd993e804c728ad4a61ce8d8170d39",
+        "optimizer_slots": 295,
+        "optimizer_step": 3900,
+        "construction": {
+          "run_identity": {
+            "variant": "A",
+            "fold": "D",
+            "seed": 2026120801
+          },
+          "historical_B_initial_state_SHA256": "48d7bf2f71ec7f2b163216183e58d300cc9aebc85a54228a8a2fd1919f4fd03b",
+          "shared_initial_state_SHA256": "983be5443eb7f4a89ac930b085a7790ad7a5c4361a30d6ac77fd70935944f853",
+          "shared_tensors": 410,
+          "initializer_sha256": "a445481a3400d4c8ef6d07af164d64430d9fc2c9ec30a80f0d339bb5a636966b",
+          "total_parameters": 39907012,
+          "artificial_fixture": false
+        },
+        "mixer_sites": 22,
+        "attention_replacements": 22,
+        "causal_sites": 8,
+        "non_mixer_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+        "strict_load": true,
+        "counts": {
+          "construct": 1,
+          "checkpoint_load": 1,
+          "forward": 0,
+          "backward": 0,
+          "optimizer_step": 0,
+          "cuda_contexts": 0
+        }
+      },
+      "local_backup_rehashed": {
+        "path": "E:\\ResearchBackups\\AdaPoinTr\\OASG_PV_MQ\\2026-12-09_archive_v1\\checkpoints\\T8_D_epoch99_step3900.pth",
+        "bytes": 380400033,
+        "sha256": "b995bb7f96d4b4e040a2e70d5b7229bed280cfde0a4a2326c94b3f44641f0c18"
+      },
+      "restore_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_resource_contract_v1\\helper_transport_mrb8dn_v1\\PV1_CB_P4_T8_D_restore_readonly_audit_v1.json",
+        "bytes": 1246,
+        "sha256": "60170afbd87563ccd755ee9fb05569fdbf5fffa4aef82ac61510018ace4936de"
+      }
+    },
+    "M8_C": {
+      "record": {
+        "fold": "C",
+        "arm": "M8",
+        "checkpoint_sha256": "2406c84b071e9d6345458a5f75ab0ea4d5a9fa230287f4c01b49569cde0f4d10",
+        "state_sha256": "0fa8d8d71c8745ec639a7b7adb9394f37b7cd31c2c9244d55076b075417a9ffb",
+        "optimizer_slots": 405,
+        "optimizer_step": 3900,
+        "construction": {
+          "run_identity": {
+            "variant": "A",
+            "fold": "C",
+            "seed": 2026120801
+          },
+          "historical_B_initial_state_SHA256": "48d7bf2f71ec7f2b163216183e58d300cc9aebc85a54228a8a2fd1919f4fd03b",
+          "shared_initial_state_SHA256": "983be5443eb7f4a89ac930b085a7790ad7a5c4361a30d6ac77fd70935944f853",
+          "shared_tensors": 410,
+          "initializer_sha256": "a445481a3400d4c8ef6d07af164d64430d9fc2c9ec30a80f0d339bb5a636966b",
+          "total_parameters": 39907012,
+          "artificial_fixture": false
+        },
+        "mixer_sites": 22,
+        "attention_replacements": 0,
+        "causal_sites": 0,
+        "non_mixer_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+        "strict_load": true,
+        "counts": {
+          "construct": 1,
+          "checkpoint_load": 1,
+          "forward": 0,
+          "backward": 0,
+          "optimizer_step": 0,
+          "cuda_contexts": 0
+        }
+      },
+      "local_backup_rehashed": {
+        "path": "E:\\ResearchBackups\\AdaPoinTr\\OASG_PV_MQ\\2026-12-09_archive_v1\\checkpoints\\M8_C_epoch99_step3900.pth",
+        "bytes": 478872425,
+        "sha256": "2406c84b071e9d6345458a5f75ab0ea4d5a9fa230287f4c01b49569cde0f4d10"
+      },
+      "restore_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_resource_contract_v1\\helper_transport_mrb8dn_v1\\PV1_CB_P4_M8_C_restore_readonly_audit_v1.json",
+        "bytes": 1246,
+        "sha256": "ee49fd9adc543a20731a6c711088d92630180510fee35f13d76394f41bb13129"
+      }
+    },
+    "T8_C": {
+      "record": {
+        "fold": "C",
+        "arm": "T8",
+        "checkpoint_sha256": "8fad2770fab4fd013ff519c47f02e48e35119571902da8e1245531c9218e1859",
+        "state_sha256": "e9591e952a527aeedcc9d87b26c184996e7c9a84f676d2eedf716a5158a08d3d",
+        "optimizer_slots": 295,
+        "optimizer_step": 3900,
+        "construction": {
+          "run_identity": {
+            "variant": "A",
+            "fold": "C",
+            "seed": 2026120801
+          },
+          "historical_B_initial_state_SHA256": "48d7bf2f71ec7f2b163216183e58d300cc9aebc85a54228a8a2fd1919f4fd03b",
+          "shared_initial_state_SHA256": "983be5443eb7f4a89ac930b085a7790ad7a5c4361a30d6ac77fd70935944f853",
+          "shared_tensors": 410,
+          "initializer_sha256": "a445481a3400d4c8ef6d07af164d64430d9fc2c9ec30a80f0d339bb5a636966b",
+          "total_parameters": 39907012,
+          "artificial_fixture": false
+        },
+        "mixer_sites": 22,
+        "attention_replacements": 22,
+        "causal_sites": 8,
+        "non_mixer_preload_sha256": "7c2ac103bd118fa5d32cd4c0171164b996149efb99f973a200bf9f8ae52c23d4",
+        "strict_load": true,
+        "counts": {
+          "construct": 1,
+          "checkpoint_load": 1,
+          "forward": 0,
+          "backward": 0,
+          "optimizer_step": 0,
+          "cuda_contexts": 0
+        }
+      },
+      "local_backup_rehashed": {
+        "path": "E:\\ResearchBackups\\AdaPoinTr\\OASG_PV_MQ\\2026-12-09_archive_v1\\checkpoints\\T8_C_epoch99_step3900.pth",
+        "bytes": 380400033,
+        "sha256": "8fad2770fab4fd013ff519c47f02e48e35119571902da8e1245531c9218e1859"
+      },
+      "restore_audit": {
+        "path": "E:\\Codex\\2026-06-06\\mamba-ccf-c-1-high-resolution\\outputs\\oasg_pv_pv1_cb_20261209_v2\\p4_resource_contract_v1\\helper_transport_mrb8dn_v1\\PV1_CB_P4_T8_C_restore_readonly_audit_v1.json",
+        "bytes": 1246,
+        "sha256": "b005cf2fbe4de2d85565623a969d1d453180f9257db360f151c2d33b3b9b4ee2"
+      }
+    }
+  },
+  "backend": {
+    "D": {
+      "versions": [
+        "2.4.1+cu118",
+        "2.2.6",
+        "1.0.27",
+        "11.8"
+      ],
+      "native_paths": [
+        "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/selective_scan_cuda.cpython-310-x86_64-linux-gnu.so",
+        "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d_cuda.cpython-310-x86_64-linux-gnu.so",
+        "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/_ext.cpython-310-x86_64-linux-gnu.so"
+      ],
+      "mamba_version": "2.3.1",
+      "chamfer": "original directional Chamfer on CUDA via torch.cdist",
+      "cuda_initialized": false
+    },
+    "C": {
+      "versions": [
+        "2.4.1+cu118",
+        "2.2.6",
+        "1.0.27",
+        "11.8"
+      ],
+      "native_paths": [
+        "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/selective_scan_cuda.cpython-310-x86_64-linux-gnu.so",
+        "/opt/conda/envs/adapointr-mamba/lib/python3.10/site-packages/causal_conv1d_cuda.cpython-310-x86_64-linux-gnu.so",
+        "/home/jovyan/adapointr_work/PoinTr/third_party/r1b_pointnet2_cp310_b5ceb6d_v2_20261018/provider/pointnet2_ops/_ext.cpython-310-x86_64-linux-gnu.so"
+      ],
+      "mamba_version": "2.3.1",
+      "chamfer": "original directional Chamfer on CUDA via torch.cdist",
+      "cuda_initialized": false
+    }
+  },
+  "t8_slot_contract": [
+    {
+      "path": "base_model.encoder.blocks.blocks.0.attn.mixer",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.encoder.blocks.blocks.1.attn.mixer",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.encoder.blocks.blocks.2.attn.mixer",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.encoder.blocks.blocks.3.attn.mixer",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.encoder.blocks.blocks.4.attn.mixer",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.encoder.blocks.blocks.5.attn.mixer",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.0.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.0.cond_ssm",
+      "is_causal": true
+    },
+    {
+      "path": "base_model.decoder.blocks.1.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.1.cond_ssm",
+      "is_causal": true
+    },
+    {
+      "path": "base_model.decoder.blocks.2.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.2.cond_ssm",
+      "is_causal": true
+    },
+    {
+      "path": "base_model.decoder.blocks.3.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.3.cond_ssm",
+      "is_causal": true
+    },
+    {
+      "path": "base_model.decoder.blocks.4.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.4.cond_ssm",
+      "is_causal": true
+    },
+    {
+      "path": "base_model.decoder.blocks.5.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.5.cond_ssm",
+      "is_causal": true
+    },
+    {
+      "path": "base_model.decoder.blocks.6.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.6.cond_ssm",
+      "is_causal": true
+    },
+    {
+      "path": "base_model.decoder.blocks.7.self_ssm",
+      "is_causal": false
+    },
+    {
+      "path": "base_model.decoder.blocks.7.cond_ssm",
+      "is_causal": true
+    }
+  ],
+  "scope": "Rehashed frozen logs and four local checkpoints. Matched effective model state digests to historical evidence. Checked source and runtime guard for each slot; stdout contains aggregate counts. No model or CUDA execution in audit.",
+  "stderr_classification": "WSL notices only",
+  "server_writes": 0,
+  "measurement_authorized": false
+}

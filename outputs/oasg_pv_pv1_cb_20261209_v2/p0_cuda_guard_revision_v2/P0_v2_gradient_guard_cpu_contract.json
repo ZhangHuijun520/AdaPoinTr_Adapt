@@ -1,0 +1,30 @@
+{
+  "status": "CPU_GUARD_REGRESSION_PASS",
+  "actual_ada_construction": true,
+  "parameters": 332,
+  "finite_gradients": 324,
+  "allowed_missing": [
+    "base_model.encoder.norm.bias",
+    "base_model.encoder.norm.weight",
+    "base_model.query_ranking.0.bias",
+    "base_model.query_ranking.0.weight",
+    "base_model.query_ranking.2.bias",
+    "base_model.query_ranking.2.weight",
+    "base_model.query_ranking.4.bias",
+    "base_model.query_ranking.4.weight"
+  ],
+  "reject_unexpected_missing": true,
+  "reject_nan": true,
+  "reject_inf": true,
+  "reject_nan_inf_even_for_allowed_names": true,
+  "pcn_missing_policy_unchanged": true,
+  "real_input_count": 0,
+  "cuda_calls": 0,
+  "optimizer_updates": 0,
+  "bindings": {
+    "run_p0_cuda_v2.py": "22db433e740f9390e34af35dd49ff432c193ce50c8b66c2085111cc053edcc04",
+    "gradient_guard.py": "ae47256e919ef3b1df0528399cecfb5eba4e8cfd690f5e51a7a3fe5888f13437",
+    "verify_cpu_guard.py": "d4573736c0ee8ffa69a240271e3e597a985f729e37010e85c722ef908da72490",
+    "freeze_request.py": "0ff537cfd13c816399296ba1f22a424e7154244016b87a4b5e89ad9b7323a976"
+  }
+}

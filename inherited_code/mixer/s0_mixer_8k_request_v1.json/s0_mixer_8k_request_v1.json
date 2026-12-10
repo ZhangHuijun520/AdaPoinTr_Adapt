@@ -1,0 +1,72 @@
+{
+  "status": "PENDING_EXPLICIT_AUTHORIZATION",
+  "hostname": "shu-common-25721452-notebook-v8ot2r-0",
+  "gpu_uuid": "GPU-34a1b996-2bd7-88e6-9dca-164b718caea6",
+  "stage": "/tmp/pv_scale_s0_grad_attr_v8ot2r_v2",
+  "previous_request_sha256": "11e2519da1a8ca353b2694b76b18bc47ddc382879ef35dfa209f69284c66c8ce",
+  "previous_completion_sha256": "e59bc67dc1c7559052db275e264e790381af0e980aba9d0e04e3745db84c73e9",
+  "automatic_retry": false,
+  "schema": "PV_SCALE_S0_MIXER_8K_ONCE_V1",
+  "output": "/home/jovyan/pv_scale_s0_8k_mixer_v1",
+  "limits": {
+    "wall_s": 900,
+    "start_gpu_free_mib": 20480,
+    "reserved_mib": 20000,
+    "min_disk_bytes": 8589934592
+  },
+  "counts": {
+    "session_iterations": 700,
+    "topology_extra_forwards": 2,
+    "dispatch_extra_forwards": 1,
+    "optimizer_steps": 0
+  },
+  "schedule": [
+    [
+      "MIX",
+      3,
+      20,
+      30
+    ],
+    [
+      "NET",
+      3,
+      20,
+      30
+    ],
+    [
+      "F_B",
+      2,
+      5,
+      20
+    ]
+  ],
+  "replay": [
+    {
+      "case": "train__000__bilateral",
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__000__bilateral_8192.npz",
+      "sha256": "90f41c3044029658eccde2d7e3f3182b6aac9f2af5fa3977c7d723af95acec98",
+      "partial_sha256": "1f98b4473120c1aef6af254e1a727915190dae8f3482f0628dcdab52779fae15"
+    },
+    {
+      "case": "train__001__bilateral",
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__001__bilateral_8192.npz",
+      "sha256": "a8afe1793a9338478662b1d9b18df2bedb337dd60c3bf133c1c4284b7a22654e",
+      "partial_sha256": "25bc9831751d053d65baff74d89f9236582673c1b32f4c559e3c5dcffd39acc2"
+    },
+    {
+      "case": "train__002__bilateral",
+      "path": "/home/jovyan/adapointr_work/PoinTr/data/bcsp_geov1_foldd_8192_seed0_v1/points/train__002__bilateral_8192.npz",
+      "sha256": "bc620999c2f1edadf80ec03431a4dd8e85b162818d96f835f1c9544a2d16f6b0",
+      "partial_sha256": "0a924d137d40e33d15a50051e510e70d00945c1385756ee49fac68126ec972b3"
+    }
+  ],
+  "weights": "D2 A shared tensors and Mamba; seed 2026120502 for T SDPA",
+  "loss": "frozen original get_loss",
+  "scope": "8K hot MIX/NET/F+B with dispatch probe; geometry accuracy is outside scope",
+  "cpu_contract_sha256": "2d40cf4470363e08ba60942dda495916b192c421473b3105de066571947df426",
+  "payload": {
+    "run_s0_mixer_8k_v1.py": "2d817e867d8ad9036c4832550ab658ef11c54727f6f5233b69240a750c3ae41d",
+    "attention_8k.py": "e0cf2225942af93f49305650c982bd22afb3c7496d38404641a33f8efaff298f",
+    "launch_s0_mixer_8k_v1.sh": "1f254fad82a3baebcc857e90c80536082950a4b937c6aea299d057bf8a9b1f12"
+  }
+}

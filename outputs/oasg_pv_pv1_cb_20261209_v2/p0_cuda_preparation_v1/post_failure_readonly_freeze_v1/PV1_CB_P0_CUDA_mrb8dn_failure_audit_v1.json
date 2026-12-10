@@ -1,0 +1,262 @@
+{
+  "status": "FORMAL_READONLY_FAILURE_AUDIT_PASS_P0_FAILED",
+  "observed_sha256": "a57ca24064b9bb9116941ea0ef6aba91b3a1cbc893f95b1f8817a3e450c30a45",
+  "attempt_sha256": "604a9f72643ddc844c1dab8a84c88c56762464beefc49538f9cecd51d5bc60b3",
+  "request_sha256": "3b3f6d90a053be90cf703910831873469e8a907063a1ee4bea9a077bd2d5df46",
+  "remote_inventory": {
+    "host": "shu-common-25721452-notebook-mrb8dn-0",
+    "files": {
+      "pcn_port.py": [
+        3690,
+        "97382ca959924396dd5b0aee575f3c83bdf610aff74a4846f38fd9cc4e3125c6"
+      ],
+      "run_p0_cuda.py": [
+        10310,
+        "074b4b0e9b7238e903b1656498702d18909dc813db718496a2f403c3f818c1ae"
+      ],
+      "PV1_CB_P0_CUDA_mrb8dn_request_v1.json": [
+        17148,
+        "3b3f6d90a053be90cf703910831873469e8a907063a1ee4bea9a077bd2d5df46"
+      ],
+      "cb_adapter.py": [
+        4499,
+        "ef9a27d89ee8b167f005deb45d50cd54787929f9c4cc7c20aefd4bfe371b8189"
+      ],
+      "ada_source/LICENSE": [
+        1064,
+        "7c88699a1cec296df7ab48efdbe74bde75091931e23decf92936a83ae859874f"
+      ],
+      "ada_source/cfgs/PCN_models/AdaPoinTr.yaml": [
+        1583,
+        "9a1af78fbb952ffb9562e71c830fb93c97f1623191490b25651c8cd13e29208c"
+      ],
+      "ada_source/models/AdaPoinTr.py": [
+        44247,
+        "051eac4f3071658abfada5d8264c7f65f8e7f607c6650bbc7ba14b3b476c6c73"
+      ],
+      "ada_source/models/Transformer_utils.py": [
+        51790,
+        "61c2904217b526229779645efbe9fd33891c54131fd1a23908db33d3256d2912"
+      ],
+      "ada_source/models/__init__.py": [
+        56,
+        "2e81993a9c994525647b37ec66324d34e2881e4d8ebcfee2a82d7ec159f90d83"
+      ],
+      "ada_source/models/build.py": [
+        325,
+        "dfe785cb29cea44621100fffb1de0c105b641ae5f981d628a3eef4b87c37d6d6"
+      ],
+      "ada_source/utils/config.py": [
+        2368,
+        "511e562c3238b91202e58930b06c912dd0604e035ddc8205c300a88c63108fe2"
+      ],
+      "ada_source/utils/misc.py": [
+        12063,
+        "cfdefeb46dff38f2026e05a4d1a8c257882afd329977b3ee0cfd9018892042a6"
+      ],
+      "ada_source/utils/registry.py": [
+        10823,
+        "e45b34d30984293c4093ea35376496a4f96c75df82a4a6850a1b295fcf147790"
+      ],
+      "ada_source/utils/__init__.py": [
+        56,
+        "2e81993a9c994525647b37ec66324d34e2881e4d8ebcfee2a82d7ec159f90d83"
+      ],
+      "ada_source/utils/logger.py": [
+        4922,
+        "d5ce96284512f59bfe386c857c9e3587fbd9afd605d4140f3383bfe7d0a03f69"
+      ],
+      "extensions/__init__.py": [
+        56,
+        "2e81993a9c994525647b37ec66324d34e2881e4d8ebcfee2a82d7ec159f90d83"
+      ],
+      "extensions/chamfer_dist/__init__.py": [
+        6551,
+        "6456934164750c2d326236effe4827dc37c77a7d6d915d3c28fa65a90a9b1c50"
+      ],
+      "run/attempt.json": [
+        118,
+        "604a9f72643ddc844c1dab8a84c88c56762464beefc49538f9cecd51d5bc60b3"
+      ],
+      "run/completion.json": [
+        3469,
+        "a57ca24064b9bb9116941ea0ef6aba91b3a1cbc893f95b1f8817a3e450c30a45"
+      ]
+    },
+    "dirs": [
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/ada_source",
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/ada_source/cfgs",
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/ada_source/cfgs/PCN_models",
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/ada_source/models",
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/ada_source/utils",
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/extensions",
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/extensions/chamfer_dist",
+      "/home/jovyan/pv1_cb_p0_mrb8dn_v1/run"
+    ],
+    "terminal": {
+      "status": "FAILED",
+      "error": "ValueError: unexpected missing or nonfinite gradients",
+      "request_sha256": "3b3f6d90a053be90cf703910831873469e8a907063a1ee4bea9a077bd2d5df46",
+      "counts": {
+        "forward_train": 7,
+        "forward_eval": 1,
+        "backward": 7,
+        "step": 5
+      },
+      "arms": [
+        {
+          "fold": "C",
+          "arm": "PCN8",
+          "eval_shape": [
+            [
+              1,
+              512,
+              3
+            ],
+            [
+              1,
+              8192,
+              3
+            ]
+          ],
+          "steps": [
+            {
+              "loss": 0.3465226888656616,
+              "parts": {
+                "coarse": 0.3415027856826782,
+                "dense": 0.501990556716919,
+                "alpha": 0.01
+              },
+              "preclip_grad_norm": 1.2172017097473145,
+              "elapsed_s": 0.19439559616148472,
+              "memory": {
+                "allocated": 12191243264,
+                "reserved": 13507756032,
+                "free": 11422007296
+              },
+              "optimizer_slots": 28
+            },
+            {
+              "loss": 0.2981214225292206,
+              "parts": {
+                "coarse": 0.29364073276519775,
+                "dense": 0.44806963205337524,
+                "alpha": 0.01
+              },
+              "preclip_grad_norm": 0.9161075353622437,
+              "elapsed_s": 0.11740183085203171,
+              "memory": {
+                "allocated": 12233564160,
+                "reserved": 13509853184,
+                "free": 11419910144
+              },
+              "optimizer_slots": 28
+            },
+            {
+              "loss": 0.2686590552330017,
+              "parts": {
+                "coarse": 0.2658563256263733,
+                "dense": 0.28027424216270447,
+                "alpha": 0.01
+              },
+              "preclip_grad_norm": 0.7458049654960632,
+              "elapsed_s": 0.11704242508858442,
+              "memory": {
+                "allocated": 12233564160,
+                "reserved": 13509853184,
+                "free": 11419910144
+              },
+              "optimizer_slots": 28
+            },
+            {
+              "loss": 0.24905957281589508,
+              "parts": {
+                "coarse": 0.24702796339988708,
+                "dense": 0.20316025614738464,
+                "alpha": 0.01
+              },
+              "preclip_grad_norm": 0.5832056403160095,
+              "elapsed_s": 0.11800950905308127,
+              "memory": {
+                "allocated": 12233564160,
+                "reserved": 13509853184,
+                "free": 11419910144
+              },
+              "optimizer_slots": 28
+            },
+            {
+              "loss": 0.24061574041843414,
+              "parts": {
+                "coarse": 0.23909105360507965,
+                "dense": 0.15246926248073578,
+                "alpha": 0.01
+              },
+              "preclip_grad_norm": 0.5829840898513794,
+              "elapsed_s": 0.1170032573863864,
+              "memory": {
+                "allocated": 12233564160,
+                "reserved": 13509853184,
+                "free": 11419910144
+              },
+              "optimizer_slots": 28
+            }
+          ],
+          "zero_update": {
+            "loss": 0.3465226888656616,
+            "parts": {
+              "coarse": 0.3415027856826782,
+              "dense": 0.501990556716919,
+              "alpha": 0.01
+            },
+            "preclip_grad_norm": 1.2172017097473145,
+            "elapsed_s": 4.846020597033203,
+            "memory": {
+              "allocated": 12182723584,
+              "reserved": 13459521536,
+              "free": 11470241792
+            },
+            "optimizer_slots": 0
+          }
+        },
+        {
+          "fold": "C",
+          "arm": "Ada8-DN",
+          "eval_shape": null,
+          "steps": []
+        }
+      ],
+      "wall_s": 129.16950652375817
+    },
+    "attempt": {
+      "request_sha256": "3b3f6d90a053be90cf703910831873469e8a907063a1ee4bea9a077bd2d5df46",
+      "automatic_retry": false
+    }
+  },
+  "pcn_c_resource_recalculation": {
+    "time_s": [
+      0.19439559616148472,
+      0.11740183085203171,
+      0.11704242508858442,
+      0.11800950905308127,
+      0.1170032573863864
+    ],
+    "step_1_s": 0.19439559616148472,
+    "step_median_s": 0.11740183085203171,
+    "all_steps_sum_s": 0.6638526185415685,
+    "step_2to5_median_s": 0.11722212797030807,
+    "all_peak_allocated_bytes": 12233564160,
+    "all_peak_reserved_bytes": 13509853184,
+    "minimum_sampled_free_bytes": 11419910144,
+    "calculated_headroom_floor_bytes": 2575722086,
+    "optimizer_slots_per_step": [
+      28,
+      28,
+      28,
+      28,
+      28
+    ],
+    "sampled_values_only": true,
+    "full_run_p95_inferred": false
+  },
+  "diagnostic_reexecution": 0
+}

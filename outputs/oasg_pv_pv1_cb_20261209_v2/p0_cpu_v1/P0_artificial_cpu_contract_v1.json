@@ -1,0 +1,80 @@
+{
+  "status": "CPU_CONTRACTS_VERIFIED",
+  "operator": {
+    "noncoincident_gradient_matches": true,
+    "tie_gradient": [
+      [
+        [
+          0.5,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "coincident_distance": 0.0,
+    "coincident_gradient_finite": true
+  },
+  "arms": {
+    "PCN8": {
+      "params": 5289987,
+      "coarse": 512,
+      "dense": 8192,
+      "children": 16,
+      "loss_cd_pairs": [
+        [
+          512,
+          8192
+        ],
+        [
+          8192,
+          8192
+        ]
+      ],
+      "prediction_input_only": true,
+      "head_gradients_finite": true,
+      "rank_parameters_without_gradient": 0,
+      "official_16k_cpu_output_equivalence": true
+    },
+    "Ada8-DN": {
+      "params": 31707457,
+      "coarse": 256,
+      "dense": 8192,
+      "children": 32,
+      "loss_cd_pairs": [
+        [
+          2048,
+          2048
+        ],
+        [
+          256,
+          8192
+        ],
+        [
+          8192,
+          8192
+        ]
+      ],
+      "prediction_input_only": true,
+      "head_gradients_finite": true,
+      "rank_parameters_without_gradient": 6,
+      "official_16k_cpu_output_equivalence": false
+    }
+  },
+  "torch": "2.5.1",
+  "pointnet2": "synthetic CPU FPS/gather only",
+  "cuda_calls": 0,
+  "updates": 0,
+  "inputs": "Artificial CPU tensors and temporary NPZ, no project data",
+  "bindings": {
+    "cb_adapter.py": "ef9a27d89ee8b167f005deb45d50cd54787929f9c4cc7c20aefd4bfe371b8189",
+    "pcn_port.py": "97382ca959924396dd5b0aee575f3c83bdf610aff74a4846f38fd9cc4e3125c6",
+    "cpu_contract.py": "c31581f43769637592e0ce7e984cadabdf6477ef902ba4cf81c4250269fef3bb",
+    "P0_frozen_sources_v1.json": "fcbc86a61bd16a9da9f1e07e9347fb6126e31654430b276893e77058f75b6a2e"
+  },
+  "pending": [
+    "Pin active CUDA binaries and approved payload paths",
+    "Real CUDA construction and 8-row batch, optimizer allocation",
+    "GDN independent authorization and isolation",
+    "PCN port license explicit grant before redistribution"
+  ]
+}

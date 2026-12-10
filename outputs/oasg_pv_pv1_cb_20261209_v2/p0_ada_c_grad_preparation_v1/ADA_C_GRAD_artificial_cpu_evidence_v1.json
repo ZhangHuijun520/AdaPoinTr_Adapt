@@ -1,0 +1,72 @@
+{
+  "status": "ARTIFICIAL_CPU_EVIDENCE_PASS",
+  "three_original_cd_calls": 3,
+  "identical_loss_and_coordinate_gradients": true,
+  "fixture_gate_failures": [
+    "extra",
+    "nonfinite"
+  ],
+  "captured_states": [
+    {
+      "name": "extra",
+      "expected_missing": false,
+      "state": "missing"
+    },
+    {
+      "name": "finite",
+      "expected_missing": false,
+      "state": "finite",
+      "shape": [
+        2
+      ],
+      "dtype": "torch.float32",
+      "elements": 2,
+      "zero": 0,
+      "nan": 0,
+      "inf": 0,
+      "max_finite_abs": 1.0
+    },
+    {
+      "name": "nonfinite",
+      "expected_missing": false,
+      "state": "nonfinite",
+      "shape": [
+        2
+      ],
+      "dtype": "torch.float32",
+      "elements": 2,
+      "zero": 0,
+      "nan": 1,
+      "inf": 1,
+      "max_finite_abs": 0.0
+    },
+    {
+      "name": "rank",
+      "expected_missing": true,
+      "state": "missing"
+    },
+    {
+      "name": "zero",
+      "expected_missing": false,
+      "state": "zero",
+      "shape": [
+        2
+      ],
+      "dtype": "torch.float32",
+      "elements": 2,
+      "zero": 2,
+      "nan": 0,
+      "inf": 0,
+      "max_finite_abs": 0.0
+    }
+  ],
+  "bindings": {
+    "run_ada_c_grad_once.py": "6064961c68e9574cf5a1a9c90f2050087c1b3c85acf1f16233984cb9f843f3fa",
+    "gradient_evidence.py": "be5b112265afb852d8acd54fc632b2bfe2d23f2abf0f3994e27b95172f823064",
+    "derive_diagnostic.py": "1a25c4afc00edb2a03d074291f2b49169c5edb67ea34c95cf55245a4d0a87a25",
+    "verify_cpu_evidence.py": "e1c5f7217f1cb11a79651678dcf2e9db83f3a933b2fcf6c6ba89d12017797750"
+  },
+  "real_cases": 0,
+  "cuda_calls": 0,
+  "optimizer_steps": 0
+}
